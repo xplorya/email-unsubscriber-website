@@ -1,88 +1,20 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
   import { loadGsap, prefersReducedMotion, revealHeading } from '$lib/utilities/gsap-utils'
+  import {
+    US as us,
+    COMPETITORS as competitors,
+    COMPARISON_FEATURES as features,
+    COMPETITOR_PRICING_AS_OF,
+    COMPETITOR_PRICING_AS_OF_LABEL
+  } from '$lib/utilities/comparison-data'
 
   // TODO: - This section needs work in the features comparison row and the footnote
 
-  interface Competitor {
-    name: string
-    privacy: string
-    pricing: string
-    dataAccess: string
-    features: string
-    persistentAccess: string
-  }
-
-  const us: Competitor = {
-    name: 'Email Unsubscriber',
-    privacy: 'On your device in full isolation',
-    pricing: '€2.99 / 30 days',
-    dataAccess: 'Read-only, <a href="/privacy#how-it-works" target="_blank" rel="noopener noreferrer" class="underline hover:text-(--color-accent)">browser-contained</a>',
-    features: "Unwanted emails detection<br>" +
-      "Real unsubscribing assistance<br>" +
-      "Filtering and cleanup assistance<br>" +
-
-      "Unsubscribe Violation Detection<br>" +
-      "Coupons & discounts<br>" +
-      "Audit Log",
-    persistentAccess: 'No, refresh tokens not utilized by design'
-  }
-
-  const competitors: Competitor[] = [
-    {
-      name: 'Unroll.me',
-      privacy: 'On their cloud',
-      pricing: 'Free (sells data)',
-      dataAccess: 'Full read/write access',
-      features: "Unsubscribing<br>" +
-        "Rollup digest",
-      persistentAccess: 'Yes'
-    },
-    {
-      name: 'Clean Email',
-      privacy: 'On their cloud',
-      pricing: '€11.99 / month',
-      dataAccess: 'Full read/write access',
-      features: "Unsubscribing<br>" +
-        "Auto categories and digests<br>" +
-        "Cleaning rules<br>" +
-        "Sender blocking<br>" +
-        "Email size analysis",
-      persistentAccess: 'Yes'
-    },
-    {
-      name: 'Leave Me Alone',
-      privacy: 'On their cloud',
-      pricing: '€17 / 7 days unlimited<br>Or limited features for €8 / month',
-      dataAccess: 'Full read/write access',
-      features: "Unsubscribing<br>" +
-        "Rollup digests<br>" +
-        "Automatic filtering<br>" +
-        "Curated blocklists<br>" +
-        "Two addresses under one account",
-      persistentAccess: 'Yes'
-    },
-    {
-      name: 'Cleanfox',
-      privacy: 'On their cloud',
-      pricing: 'Free (sells data)',
-      dataAccess: 'Full read/write access',
-      features: "Unsubscribing<br>" +
-        "Bulk deletes<br>" +
-        "Automatic filtering<br>" +
-        "Sources scoring<br>" +
-        "Carbon footprint tracker",
-      persistentAccess: 'Yes'
-    }
-  ]
-
-  const features = [
-    { label: 'Pricing', key: 'pricing' as const },
-    { label: 'Data processing', key: 'privacy' as const },
-    { label: 'Granted Permissions', key: 'dataAccess' as const },
-    { label: 'Persistent Access', key: 'persistentAccess' as const },
-    { label: 'Features', key: 'features' as const },
-  ]
+  // Pricing caveats live in numbered footnotes under the table rather than in
+  // the cells — the notes are sentence-length and the table is already dense.
+  const pricingNotes = [us, ...competitors].filter((entry) => entry.pricingNote)
+  const noteNumber = (entry: (typeof pricingNotes)[number]) => pricingNotes.indexOf(entry) + 1
 
   /* ── GSAP cleanup tracking ─────────────────────────────── */
   let tweens: { kill: () => void }[] = []
@@ -202,6 +134,12 @@
     <p class="mt-4 text-center text-(--color-text-secondary) text-lg max-w-2xl mx-auto">
       See how we stack against others on the things that matter.
     </p>
+    <p class="mt-3 text-center text-(--color-text-secondary) text-sm max-w-2xl mx-auto">
+      EU pricing, checked against each provider's own page on
+      <time datetime={COMPETITOR_PRICING_AS_OF}>{COMPETITOR_PRICING_AS_OF_LABEL}</time>.
+      These pages are geo-localized, so figures differ outside the EU — follow the source
+      link in each Pricing cell to see what you would pay.
+    </p>
 
     <!-- Desktop: full table -->
     <div class="mt-12 sm:mt-16 hidden lg:block overflow-x-auto">
@@ -229,10 +167,19 @@
               </td>
               <td class="featured-column-cell p-4 text-sm font-semibold text-(--color-text) border-b border-(--color-border) {i === features.length - 1 ? 'rounded-b-lg' : ''}">
                 {@html us[feature.key]}
+                {#if feature.key === 'pricing' && us.pricingSource}
+                  <a href={us.pricingSource} class="block mt-1 text-xs font-normal underline text-(--color-text-secondary) hover:text-(--color-accent)">Source</a>
+                {/if}
               </td>
               {#each competitors as comp (comp.name)}
                 <td class="p-4 text-sm text-(--color-text-secondary) border-b border-(--color-border)">
                   {@html comp[feature.key]}
+                  {#if feature.key === 'pricing' && comp.pricingNote}
+                    <sup><a href="#pricing-note-{noteNumber(comp)}" class="ml-0.5 text-(--color-accent-text) no-underline">{noteNumber(comp)}</a></sup>
+                  {/if}
+                  {#if feature.key === 'pricing' && comp.pricingSource}
+                    <a href={comp.pricingSource} target="_blank" rel="noopener noreferrer nofollow" class="block mt-1 text-xs underline hover:text-(--color-accent)">Source</a>
+                  {/if}
                 </td>
               {/each}
             </tr>
@@ -250,7 +197,12 @@
           {#each features as feature (feature.key)}
             <div class="flex justify-between gap-4">
               <dt class="text-sm text-(--color-text-secondary) shrink-0">{feature.label}</dt>
-              <dd class="text-sm font-semibold text-(--color-text) text-right">{@html us[feature.key]}</dd>
+              <dd class="text-sm font-semibold text-(--color-text) text-right">
+                {@html us[feature.key]}
+                {#if feature.key === 'pricing' && us.pricingSource}
+                  <a href={us.pricingSource} class="block text-xs font-normal underline text-(--color-text-secondary) hover:text-(--color-accent)">Source</a>
+                {/if}
+              </dd>
             </div>
           {/each}
         </dl>
@@ -265,7 +217,15 @@
               <div class="flex justify-between gap-4">
                 <dt class="text-sm text-(--color-text-secondary) shrink-0">{feature.label}</dt>
                 <dd class="text-sm text-(--color-text-secondary) text-right">
-                  <p>{@html comp[feature.key]}</p>
+                  <p>
+                    {@html comp[feature.key]}
+                    {#if feature.key === 'pricing' && comp.pricingNote}
+                      <sup><a href="#pricing-note-{noteNumber(comp)}" class="ml-0.5 text-(--color-accent-text) no-underline">{noteNumber(comp)}</a></sup>
+                    {/if}
+                  </p>
+                  {#if feature.key === 'pricing' && comp.pricingSource}
+                    <a href={comp.pricingSource} target="_blank" rel="noopener noreferrer nofollow" class="text-xs underline hover:text-(--color-accent)">Source</a>
+                  {/if}
                 </dd>
               </div>
             {/each}
@@ -273,6 +233,17 @@
         </div>
       {/each}
     </div>
+    {#if pricingNotes.length > 0}
+      <ol class="mt-8 space-y-2 text-xs text-(--color-text-secondary)">
+        {#each pricingNotes as entry, i (entry.name)}
+          <li id="pricing-note-{i + 1}" class="scroll-mt-24">
+            <span class="font-medium text-(--color-text)">{i + 1}. {entry.name}:</span>
+            {entry.pricingNote}
+          </li>
+        {/each}
+      </ol>
+    {/if}
+
     <div class="pt-6 pl-4 pr-2 border-l-2 border-(--color-accent) mt-4 text-(--color-text-secondary) text-sm italic">
       We're not a full-suite mailbox management tool — and that's by design. If something more feature-packed is what matters most to you, the options above might be a better fit for you. However, you should know that most of these extra features that our competitors have (automated bulk deletes, pre-filtering &amp; blacklists, rollups, auto-categorization, etc) are only possible when the service has direct access and write/delete permissions to your mailbox and its full content. That's exactly the reason we don't support many of these features. Our north star is simple: providing a solid, working solution while being the best at ensuring your data stays yours, no matter what.
     </div>

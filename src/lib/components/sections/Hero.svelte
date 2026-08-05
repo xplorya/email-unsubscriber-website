@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
-  import { APP_URL } from '$lib/utilities/constants'
+  import { APP_URL, PRICE } from '$lib/utilities/constants'
   import { captureEvent } from '$lib/utilities/posthog'
   import { loadGsap, prefersReducedMotion } from '$lib/utilities/gsap-utils'
   import { icons } from '$lib/icons'
@@ -173,7 +173,7 @@
       </div>
 
       <p bind:this={pricingNoteEl} class="mt-4 sm:mt-6 text-sm text-(--color-text-secondary)">
-        No monthly or annual plans. Make a one-off payment for 30d of unlimited access. Done.
+        No monthly or annual plans. Make a one-off payment for {PRICE.accessDays}d of unlimited access. Done.
       </p>
     </div>
 

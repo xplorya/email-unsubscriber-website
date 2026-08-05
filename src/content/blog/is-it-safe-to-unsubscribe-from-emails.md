@@ -1,6 +1,7 @@
 ---
 title: "Is it safe to unsubscribe from emails?"
 date: "2026-05-08"
+updated: "2026-08-05"
 excerpt: "About 1 in 644 unsubscribe links are traps. A guide-and-FAQ walkthrough: when clicking is safe, when it isn't, and the safer alternatives."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -10,6 +11,23 @@ coverAlt: "Flat vector illustration of a pointer hand hovering over a cream-pape
 featured: false
 draft: true
 readiness: "Done and published. Frozen"
+faq:
+  - question: "Is it safe to unsubscribe from emails?"
+    answer: "Usually yes. If the message comes from a company you recognize and remember signing up for, clicking unsubscribe is normally safe, and legitimate senders are legally required to honor it. If the sender is unfamiliar, the domain looks wrong, or the message asks for personal information, do not click. Mark it as spam instead."
+  - question: "How many unsubscribe links are actually dangerous?"
+    answer: "A small but real share. A DNSFilter analysis cited by The Wall Street Journal found that roughly 1 in 644 unsubscribe links leads to a malicious site. Most links in mail from companies you recognize are fine. The risk concentrates in messages from senders you never signed up with, which is why those get marked as spam rather than clicked."
+  - question: "Can clicking unsubscribe give you a virus?"
+    answer: "Sometimes. A fake unsubscribe page can lead to a phishing site, a malware download, or a fake browser warning designed to talk you into installing something. The page itself does the work, not the click. A legitimate unsubscribe page never asks for a password, a payment method, or a file download."
+  - question: "Should I unsubscribe or mark emails as spam?"
+    answer: "If you trust the sender, unsubscribe. If you do not recognize the sender, the message already landed in your spam folder, or anything about it feels off, mark it as spam instead. Marking as spam protects you without interacting with any link in the message, and it trains your provider's filter to catch similar mail."
+  - question: "When should you never click an unsubscribe link?"
+    answer: "Avoid it when the sender is unknown, the domain looks misspelled or unrelated to the brand, the email impersonates a company you use, the page asks you to sign in, or your provider already flagged the message as spam. In every one of those cases, mark the email as spam rather than interacting with it."
+  - question: "Why do scammers use fake unsubscribe links?"
+    answer: "Because people trust the word. A fake unsubscribe link can confirm your address is real and monitored, collect your login credentials on a cloned sign-in page, distribute malware, or improve how precisely a spam operation targets you. Years of inbox cleanup have trained people to treat the unsubscribe link as the safe one, which is what makes it useful bait."
+  - question: "How long does a company have to stop emailing me after I unsubscribe?"
+    answer: "Up to 10 business days in the United States. The CAN-SPAM Act gives a commercial sender that window to remove you from its mailing list, so a few more messages in the days right after you click are normal. Past that window, a legitimate company that keeps mailing you is not complying."
+  - question: "What is the safest way to unsubscribe from emails?"
+    answer: "Use your email provider's own unsubscribe button, the one shown near the sender's name at the top of the message, rather than the link buried in the footer. It avoids landing pages, redirects, and tracking, so there is far less exposure to phishing. When that button is missing and you do not recognize the sender, mark the message as spam."
 ---
 
 In most cases, yes.

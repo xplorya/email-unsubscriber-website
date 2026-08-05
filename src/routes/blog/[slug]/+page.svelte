@@ -3,12 +3,13 @@
   import type { Component } from 'svelte'
   import { afterNavigate } from '$app/navigation'
   import { SITE_URL } from '$lib/utilities/constants'
-  import { captureEvent } from '$lib/utilities/posthog'
+  import { captureAnonymousEvent } from '$lib/utilities/posthog'
   import PostHero from '$lib/components/blog/PostHero.svelte'
   import TableOfContents from '$lib/components/blog/TableOfContents.svelte'
   import ShareCluster from '$lib/components/blog/ShareCluster.svelte'
   import BlogPostCta from '$lib/components/blog/BlogPostCta.svelte'
   import PostFaq from '$lib/components/blog/PostFaq.svelte'
+  import PostHowTo from '$lib/components/blog/PostHowTo.svelte'
   import RelatedPosts from '$lib/components/blog/RelatedPosts.svelte'
   import ReadingProgressBar from '$lib/components/blog/ReadingProgressBar.svelte'
 
@@ -42,26 +43,14 @@
     window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
   })
 
-  function isGoogleReferrer(referrer: string): boolean {
-    if (!referrer) return false
-    try {
-      return /(^|\.)google\./.test(new URL(referrer).hostname)
-    } catch {
-      return false
-    }
-  }
-
-  // Fire per post view. Keyed on the slug so it also fires on client-side
-  // blog -> blog navigation, where SvelteKit reuses this component instead of
-  // remounting it (so onMount would only fire for the first post).
+  // Fire per post view (anonymous, fires pre-consent too). Keyed on the slug so
+  // it also fires on client-side blog -> blog navigation, where SvelteKit reuses
+  // this component instead of remounting it (so onMount would only fire for the
+  // first post). Payload is slug-only: the raw referrer is PII-risk and firing
+  // it pre-consent for every visitor is out of bounds; PostHog's built-in
+  // $referring_domain already covers the Google-referrer breakdown.
   $effect(() => {
-    const slug = data.post.slug
-    const referrer = document.referrer
-    captureEvent('blog_view', {
-      slug,
-      referrer,
-      referrer_is_google: isGoogleReferrer(referrer)
-    })
+    captureAnonymousEvent('blog_view', { slug: data.post.slug })
   })
 
   const jsonLd = $derived(
@@ -81,6 +70,9 @@
           }
         : {}),
       datePublished: data.post.date,
+      // Always emit dateModified — answer engines weight recency, and an
+      // unrevised post is legitimately "last modified" on its publish date.
+      dateModified: data.post.updated ?? data.post.date,
       author: { '@type': 'Organization', name: data.post.author },
       publisher: {
         '@type': 'Organization',
@@ -107,6 +99,38 @@
         }).replace(/</g, '\\u003c')
       : null
   )
+
+  // HowTo JSON-LD. Google retired HowTo rich results in 2023; this exists so
+  // ChatGPT / Perplexity / Claude can lift the steps cleanly. Same verbatim-match
+  // contract as the FAQ: the `text` values are what PostHowTo renders on-page.
+  const howToJsonLd = $derived(
+    data.post.howto && data.post.howto.steps.length > 0
+      ? JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: data.post.howto.name ?? data.post.title,
+          description: data.post.excerpt,
+          step: data.post.howto.steps.map((s, i) => ({
+            '@type': 'HowToStep',
+            position: i + 1,
+            name: s.name,
+            text: s.text
+          }))
+        }).replace(/</g, '\\u003c')
+      : null
+  )
+
+  const breadcrumbJsonLd = $derived(
+    JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+        { '@type': 'ListItem', position: 2, name: 'Blog', item: `${SITE_URL}/blog` },
+        { '@type': 'ListItem', position: 3, name: data.post.title, item: canonical }
+      ]
+    }).replace(/</g, '\\u003c')
+  )
 </script>
 
 <svelte:head>
@@ -122,6 +146,7 @@
     <meta property="og:image:alt" content={ogImageAlt} />
   {/if}
   <meta property="article:published_time" content={data.post.date} />
+  <meta property="article:modified_time" content={data.post.updated ?? data.post.date} />
   <meta property="article:author" content={data.post.author} />
   {#each data.post.categories as c (c)}
     <meta property="article:section" content={c} />
@@ -137,6 +162,10 @@
     <meta name="twitter:image:alt" content={ogImageAlt} />
   {/if}
   {@html `<script type="application/ld+json">${jsonLd}</script>`}
+  {@html `<script type="application/ld+json">${breadcrumbJsonLd}</script>`}
+  {#if howToJsonLd}
+    {@html `<script type="application/ld+json">${howToJsonLd}</script>`}
+  {/if}
   {#if faqJsonLd}
     {@html `<script type="application/ld+json">${faqJsonLd}</script>`}
   {/if}
@@ -160,6 +189,9 @@
           <BlogPostCta slug={data.post.slug} />
           <ShareCluster title={data.post.title} url={canonical} />
         </article>
+        {#if data.post.howto && data.post.howto.steps.length > 0}
+          <PostHowTo howto={data.post.howto} fallbackName={data.post.title} />
+        {/if}
         {#if data.post.faq && data.post.faq.length > 0}
           <PostFaq items={data.post.faq} />
         {/if}

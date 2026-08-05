@@ -1,6 +1,7 @@
 ---
 title: "How to stop Google Calendar spam invites"
 date: "2026-06-29"
+updated: "2026-08-05"
 excerpt: "Spam invites auto-add to your Google Calendar, often with phishing links. Set invites to known senders, report the spam, and never tap Decline."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -10,6 +11,19 @@ coverAlt: "Flat vector illustration of a cream calendar grid with a rogue event 
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to stop Google Calendar spam invites"
+  steps:
+    - name: "Open Google Calendar settings"
+      text: "In Google Calendar on the web, click the gear icon at the top right and choose Settings. The invitation control is a single setting, so this one visit covers every invite that arrives from now on."
+    - name: "Open Event settings"
+      text: "In the General tab, click Event settings to expand it. This is where Google keeps the control that decides which invitations attach themselves to your calendar as real events."
+    - name: "Choose Only if the sender is known"
+      text: "Under 'Add invitations to my calendar,' pick 'Only if the sender is known.' An event then auto-adds only when the sender is in your contacts, part of your organization, or someone you have interacted with before."
+    - name: "Report the invites already on your calendar"
+      text: "The setting applies to new invitations only, so clear the rest by hand. Open the event, click More actions, and select Report as spam. Google removes it, deletes the whole series if it recurs, and blocks that organizer from inviting you again."
+    - name: "Never tap Decline"
+      text: "Do not select Accept, Decline, or Maybe on a spam invite. An RSVP sends a response back to the organizer and confirms your address is active, which tends to bring more spam. Reporting removes the event and sends the spammer nothing."
 faq:
   - question: "How do I stop spam invites on Google Calendar?"
     answer: "Open Google Calendar settings, go to the General tab, click Event settings, then Add invitations to my calendar, and choose Only if the sender is known. After that, events auto-add only from your contacts, your organization, or people you have interacted with. The same setting lives in the mobile app under Menu, Settings, General. The change applies to new invitations only."
@@ -65,7 +79,9 @@ You never accepted anything, yet a strange event is sitting on your Google Calen
 
 Because your calendar is set to add invitations from everyone, so any invite attaches itself as a real event before you ever open it. Google Calendar has a single setting that decides which invitations land on your grid. On the permissive option, "From everyone," each invitation becomes an event complete with pop-up reminders, whether or not you know the sender and whether or not the email itself was routed to spam.
 
-Spammers built a whole tactic around that behavior. They blast invitations to scraped address lists, the event auto-adds for anyone still on the open setting, and the reminder does the advertising for them at the time they picked. According to [Google Calendar Help](https://support.google.com/calendar/answer/13159188), Google now sets new personal accounts to "Only if the sender is known," but plenty of older accounts still sit on the old default. If events you never touched keep appearing, that setting is almost always the reason.
+Spammers built a whole tactic around that behavior. They blast invitations to scraped address lists, the event auto-adds for anyone still on the open setting, and the reminder does the advertising for them at the time they picked. Google shipped the countermeasure years ago and left it switched off. The "known senders" option went live on July 20, 2022, and Google's own [Workspace Updates post](https://workspaceupdates.googleblog.com/2022/07/invitations-from-known-senders-only-google-calendar.html) announcing it states that "the default option is to show invitations from everyone." Unless you changed it yourself, that is probably where your account still sits. [Google Calendar Help](https://support.google.com/calendar/answer/13159188) lists three options under the setting, and only two of them keep strangers off your schedule.
+
+One innocent cause is worth ruling out before you blame a spammer. Gmail creates calendar events on its own for flights, train and bus reservations, hotel and restaurant bookings, and ticketed shows, [per Google Calendar Help](https://support.google.com/calendar/answer/6084018). Those come from your own receipts, not a stranger. You switch them off in Settings under **Google Workspace smart features**, by unchecking **Show events from Gmail**.
 
 ## Should I decline a spam calendar invite?
 
@@ -82,7 +98,7 @@ Change one setting so only people you already know can auto-add events to your c
 3. **Find "Add invitations to my calendar."** Google offers three options under this heading.
 4. **Choose "Only if the sender is known."** This adds an event automatically only when the sender is in your contacts, part of your organization, or someone you have interacted with before.
 
-After you save, unknown senders can no longer plant events on your grid. Their invitation arrives as a plain email you can ignore, and nothing shows on your schedule until you decide to add it. There is a stricter third choice, "When I respond to the invitation in email," which adds an event only after you reply to the notification. One caveat from [Google's documentation](https://support.google.com/calendar/answer/13159188): the change applies to new invitations only, so you still need to clear out anything already sitting on your calendar.
+After you save, unknown senders can no longer plant events on your grid. Their invitation arrives as a plain email you can ignore, and nothing shows on your schedule until you decide to add it. There is a stricter third choice, "When I respond to the invitation in email," which adds an event only after you reply to the notification. Two caveats from [Google's documentation](https://support.google.com/calendar/answer/13159188). "Your updated settings only apply to new invitations," so you still have to clear out whatever is already sitting on your calendar. And Google warns that choosing "Only if the sender is known" "might reveal to senders that they aren't in your contacts," which matters more for a recruiter you were hoping to impress than for a spammer.
 
 ## How do I change this on the Android or iPhone app?
 
@@ -102,11 +118,13 @@ According to [Google Calendar Help](https://support.google.com/calendar/answer/1
 
 Some spam events cannot be reported, because reporting only works on events that arrived through Google Calendar itself. Google's help notes that "calendar events created by another provider, app, or service can't be reported as spam," so the button simply will not appear on those. A spammer who pushed the event through a different calendar system slips past the report tool.
 
-When that happens, delete the event, and do not click any link or call any number printed inside it. Then check your calendar list on the left (or in the mobile menu) and uncheck or remove any calendar you do not recognize, since a subscribed rogue calendar can keep repopulating events after you delete them one by one.
+When that happens, delete the event, and do not click any link or call any number printed inside it. Then check your calendar list on the left (or in the mobile menu) and remove any calendar you do not recognize, since a subscribed rogue calendar can keep repopulating events after you delete them one by one. Google's steps for that: open Settings, pick the calendar in the left column, click **Remove calendar**, then **Unsubscribe**, [per Google Calendar Help](https://support.google.com/calendar/answer/37188).
 
 ## Are Google Calendar spam invites dangerous?
 
 They can be, and many are phishing in a calendar wrapper. The event title and description are the payload. A common version claims a payment is pending, a package is held at customs, or your account needs verifying, then drops a link or a phone number right into the reminder. Follow the link and you land on a credential-harvesting page; call the number and you reach a scam call center reading from a script.
+
+The pitch itself is the standard phishing script. The FTC's guidance on [how to recognize and avoid phishing scams](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) lists the same tells: a message that claims "there's a problem with your account or your payment information," or that wants you "to click on a link to make a payment." What the calendar adds is a reminder alarm and the borrowed trust of your own schedule.
 
 The defense is the same one Berkeley IT recommends: do not click links, call numbers, or reply. Report the event and move on. The trap has the same anatomy as a [fake unsubscribe page](/blog/fake-unsubscribe-link-phishing), a trusted-looking prompt hiding a hook, only here it is delivered through your schedule instead of your inbox. Treating every unexpected invite as bait until proven otherwise costs you nothing and closes the whole attack.
 

@@ -15,6 +15,7 @@
     featured: Post | null
     categories: string[]
     categoryCounts: Record<string, number>
+    categorySlugs: Record<string, string>
   }
 
   let { data }: { data: PageData } = $props()
@@ -52,6 +53,43 @@
   const pageDescription =
     'Notes on inbox hygiene, privacy-first engineering, and what we learn running Email Unsubscriber.'
   const canonical = `${SITE_URL}/blog`
+
+  const blogJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    '@id': `${canonical}#blog`,
+    name: 'Email Unsubscriber Blog',
+    description: pageDescription,
+    url: canonical,
+    inLanguage: 'en',
+    publisher: { '@id': `${SITE_URL}#organization` }
+  }).replace(/</g, '\\u003c')
+
+  // Lists every post the page renders server-side; the category chips and search
+  // box only filter client-side, so the crawlable set is the full archive.
+  const itemListJsonLd = $derived(
+    JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: 'Email Unsubscriber blog posts',
+      numberOfItems: data.posts.length,
+      itemListElement: data.posts.map((p, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: p.title,
+        url: `${SITE_URL}/blog/${p.slug}`
+      }))
+    }).replace(/</g, '\\u003c')
+  )
+
+  const breadcrumbJsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Blog', item: canonical }
+    ]
+  }).replace(/</g, '\\u003c')
 </script>
 
 <svelte:head>
@@ -66,6 +104,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={pageDescription} />
+  {@html `<script type="application/ld+json">${blogJsonLd}</script>`}
+  {@html `<script type="application/ld+json">${itemListJsonLd}</script>`}
+  {@html `<script type="application/ld+json">${breadcrumbJsonLd}</script>`}
 </svelte:head>
 
 <section>
@@ -107,6 +148,7 @@
               label={cat}
               count={data.categoryCounts[cat]}
               active={activeCategory === cat}
+              href={data.categorySlugs[cat] ? `/blog/category/${data.categorySlugs[cat]}` : undefined}
               onclick={() => (activeCategory = cat)}
             />
           {/each}

@@ -1,6 +1,7 @@
 ---
 title: "How long can a company keep emailing you after unsubscribing?"
 date: "2026-05-23"
+updated: "2026-08-05"
 excerpt: "The clock is 10 business days under CAN-SPAM, or just 48 hours if the sender is a Gmail or Yahoo bulk mailer. Anything after that is a violation you can report."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -12,13 +13,13 @@ draft: false
 readiness: "Done and published. Frozen"
 faq:
   - question: "How long after unsubscribing should emails stop?"
-    answer: "In the U.S., up to 10 business days under CAN-SPAM, which works out to about two weeks once you count weekends. Gmail and Yahoo require their bulk senders to process a one-click unsubscribe within 48 hours. If a company is still emailing you well past those windows, it has crossed from a legal grace period into a violation."
+    answer: "In the U.S., up to 10 business days under CAN-SPAM, which works out to about two weeks once you count weekends. Google tells Gmail bulk senders to process a one-click unsubscribe within 48 hours, and Yahoo tells its bulk senders to honor unsubscribes within 2 days. If a company is still emailing you well past those windows, it has crossed from a legal grace period into a violation."
   - question: "What does 10 business days mean for unsubscribe requests?"
     answer: "Business days are weekdays only. Weekends and U.S. federal holidays do not count. So 10 business days after a Monday click lands two Fridays later, and a click right before a holiday week stretches the real-world wait even longer. The clock starts when you submit a valid opt-out, not when the sender gets around to reading it."
   - question: "How fast do Gmail and Yahoo require senders to unsubscribe you?"
-    answer: "Within two days. Since February 2024, Gmail and Yahoo require bulk senders (those sending about 5,000 or more messages a day to their users) to support one-click unsubscribe and to process the request within 48 hours. This is a deliverability policy, not a law, but it is stricter and faster than the CAN-SPAM 10-business-day rule."
+    answer: "Within two days. Since February 2024, Google has required senders of more than 5,000 messages a day to Gmail accounts to support one-click unsubscribe, and its sender FAQ puts the turnaround at 48 hours. Yahoo asks its bulk senders to honor unsubscribes within 2 days. This is a deliverability policy, not a law, but it is stricter than the CAN-SPAM 10-business-day rule."
   - question: "Does GDPR have a deadline to stop marketing emails?"
-    answer: "GDPR sets no fixed number of days. Article 7(3) says withdrawing consent must be as easy as giving it, and processing must stop without undue delay. In practice a modern automated system should remove you almost immediately. If a sender makes you log in, fill out a form, or contact support to opt out, that alone can breach the rule."
+    answer: "GDPR sets no fixed number of days. Article 7(3) says withdrawing consent must be as easy as giving it, and processing must stop without undue delay. Article 21(3) adds that once you object to direct marketing, the data must no longer be processed for it. In practice a modern automated system should remove you almost immediately. Extra friction to opt out can breach the rule on its own."
   - question: "Why am I still getting emails three days after unsubscribing?"
     answer: "Three days is still inside every legal grace window, so a delay this short is usually normal, not a violation. Large senders batch their list updates, so a campaign already queued when you unsubscribed can still land. Wait out the window. If it is a Gmail or Yahoo bulk sender, 48 hours is the yardstick; otherwise mark day 10 on your calendar."
   - question: "Is it illegal to email someone after they unsubscribe?"
@@ -67,22 +68,22 @@ Walk through a Monday click. Day one is Tuesday, and you count forward through w
 
 ## When does the 10-day clock actually start?
 
-The clock starts the moment you submit a valid opt-out request, not when the sender feels like processing it. Under CAN-SPAM, a sender cannot make you jump through hoops to get there. They cannot charge a fee, cannot demand any personal detail beyond your email address, and cannot force you through more than a single web page.
+The clock starts the moment you submit a valid opt-out request, not when the sender feels like processing it. Under CAN-SPAM, a sender cannot make you jump through hoops to get there. The FTC's rule, [16 CFR 316.5](https://www.law.cornell.edu/cfr/text/16/316.5), bars a sender from requiring that you "pay any fee, provide any information other than the recipient's electronic mail address and opt-out preferences, or take any other steps except sending a reply electronic mail message or visiting a single Internet Web page."
 
 So a compliant unsubscribe is one click or one short form, and the 10 business days run from that action. If a page instead asks you to log in, re-enter your password, or "confirm your identity," it is either non-compliant or a phishing trap. For how to tell a safe unsubscribe from a dangerous one before you click, see [is it safe to click unsubscribe?](/blog/is-it-safe-to-click-unsubscribe).
 
 ## Do Gmail and Yahoo make senders act faster than the law?
 
-Yes, and by a wide margin. Since February 2024, Gmail and Yahoo have required their bulk senders to support one-click unsubscribe and to process the request within two days. Google's [sender guidelines](https://support.google.com/a/answer/81126) define a bulk sender as one sending close to 5,000 messages or more a day to personal Gmail accounts, and the same page states that senders should fulfill unsubscribe requests within 48 hours.
+Yes, and by a wide margin. Since February 1, 2024, [Google's sender guidelines](https://support.google.com/a/answer/81126) have required anyone sending more than 5,000 messages a day to Gmail accounts to support one-click unsubscribe in marketing mail. Google's companion FAQ [puts the turnaround at 48 hours](https://support.google.com/a/answer/14229414) and lists "unsubscribe requests aren't honored within 48 hours" as a reason a sender loses Gmail delivery support. [Yahoo's Sender Hub](https://senders.yahooinc.com/best-practices/) sets the same clock for its own bulk senders: honor unsubscribes within 2 days. Yahoo publishes no message-count threshold of its own.
 
-This is a deliverability policy, not a statute. Gmail and Yahoo cannot fine anyone. What they can do is route a non-compliant sender's mail to spam, which for a marketer is its own kind of penalty. The [one-click button](/blog/what-is-one-click-unsubscribe) rides on the `List-Unsubscribe` header defined in RFC 8058, and bulk senders had until June 1, 2024 to add it to every promotional message.
+This is a deliverability policy, not a statute. Gmail and Yahoo cannot fine anyone. What they can do is route a non-compliant sender's mail to spam, which for a marketer is its own kind of penalty. The [one-click button](/blog/what-is-one-click-unsubscribe) rides on the `List-Unsubscribe` header defined in [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html), which has your mail client POST `List-Unsubscribe=One-Click` to the sender's endpoint. Bulk senders had until June 1, 2024 to add it to every promotional message.
 
 Here is how the three regimes stack up:
 
 | Criterion | CAN-SPAM (U.S.) | Gmail & Yahoo rules | GDPR (EU / UK) |
 |---|---|---|---|
 | Deadline to stop | 10 business days | 48 hours (one-click) | Without undue delay (no fixed number) |
-| Who it covers | Any commercial email to U.S. recipients | Bulk senders, ~5,000+/day to Gmail or Yahoo | Any marketing to EU or UK residents |
+| Who it covers | Any commercial email to U.S. recipients | Gmail bulk senders (5,000+/day) and Yahoo bulk senders | Any marketing to EU or UK residents |
 | What starts the clock | Your valid opt-out request | Your one-click unsubscribe | Your withdrawal of consent |
 | Enforced by | The FTC | Gmail and Yahoo (deliverability, not law) | National data protection authorities |
 
@@ -91,6 +92,8 @@ Bottom line: if a sender is a Gmail or Yahoo bulk mailer, 48 hours is the honest
 ## How is the deadline different under GDPR?
 
 GDPR names no number of days at all. Instead, [Article 7(3)](https://gdpr-info.eu/art-7-gdpr/) says you may withdraw consent at any time and that withdrawing it must be as easy as giving it was. The cessation of processing has to happen without undue delay, which a modern automated system should read as "almost immediately."
+
+[Article 21(3)](https://gdpr-info.eu/art-21-gdpr/) is blunter. Once you object to processing for direct marketing, "the personal data shall no longer be processed for such purposes." Neither article writes in a grace period. The rule that governs the email itself sits one law over, in [Article 13 of the ePrivacy Directive](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32002L0058), which lets a company market to you by email only with your prior consent, or under a narrow exception for a customer who already bought a similar product and got a free, easy way to object in every message since.
 
 The practical effect is stricter than CAN-SPAM, not looser. A U.S. marketer gets a two-week runway; an EU sender is expected to stop as soon as it technically can. And GDPR polices the friction of leaving, too. If a sender makes you sign in, complete a form, or email support to opt out, that extra friction can breach the "as easy as consent" rule on its own, regardless of how fast they eventually stop.
 

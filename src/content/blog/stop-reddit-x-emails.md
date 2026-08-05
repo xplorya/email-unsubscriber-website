@@ -1,6 +1,7 @@
 ---
 title: "How to stop Reddit and X (Twitter) emails"
 date: "2026-07-03"
+updated: "2026-08-05"
 excerpt: "Reddit and X both hide an email off switch in their settings. Here is the exact path to turn off notification emails in each, step by step."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -10,6 +11,17 @@ coverAlt: "Flat vector illustration of two cream notification cards, one badged 
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to turn off Reddit email notifications"
+  steps:
+    - name: "Open Reddit Settings"
+      text: "Click your profile icon in the top right, then choose Settings. The email controls live in your account settings rather than inside any single notification message."
+    - name: "Open the Emails tab"
+      text: "Select Emails in the settings menu. Do not stop at Notifications, which governs only in-app and push alerts rather than what lands in your inbox. This is the step that trips most people up."
+    - name: "Toggle Unsubscribe from all emails"
+      text: "Switch off the individual categories you no longer want, or scroll down and toggle Unsubscribe from all emails. That one switch stops every optional email at once, while verification and password-reset mail keeps arriving."
+    - name: "Give it a day, then check the switch saved"
+      text: "A message or two right after you save is normal while the change propagates. If mail is still arriving the next day, reopen the Emails tab and confirm the toggle actually stuck."
 faq:
   - question: "How do I stop getting emails from Reddit?"
     answer: "Open Reddit Settings, go to the Emails tab, not the Notifications tab, which only controls in-app alerts, and toggle Unsubscribe from all emails. On the mobile app the path is your profile picture, then Settings, then Account settings for your username, then Manage emails, then the same unsubscribe-from-all switch. Account and verification emails keep arriving."
@@ -77,7 +89,7 @@ Open Reddit's Emails settings and toggle Unsubscribe from all emails. The catch 
 
 On the Reddit mobile app the route is a little deeper: tap your **profile picture** in the top right, open **Settings**, tap **Account settings** for your username, then **Manage emails**, and flip **Unsubscribe from all emails**.
 
-Expected outcome: activity emails, digests, and product prompts stop. Account messages like email verification and password resets keep coming, which Reddit sends regardless. Reddit's own [Managing Your E-mail Preferences](https://support.reddithelp.com/hc/en-us/articles/360053879992-Managing-Your-E-mail-Preferences) help page documents the same toggle.
+Expected outcome: activity emails, digests, and product prompts stop. Reddit's own [Managing Your E-mail Preferences](https://support.reddithelp.com/hc/en-us/articles/360053879992-Managing-Your-E-mail-Preferences) page documents the same toggle and states the exception in plain terms: administrative messages about your account, such as email verification and password resets, keep arriving after you opt out of everything else.
 
 ## How do I turn off X (Twitter) email notifications?
 
@@ -89,7 +101,7 @@ Open X's Email notifications screen and switch off the master toggle at the top.
 
 On the X mobile app: tap your **profile icon**, choose **Settings and privacy**, tap **Notifications**, open **Preferences**, then **Email notifications**, and flip the same master toggle off.
 
-Expected outcome: mention, follow, like, repost, and recap emails all stop. X still sends security and verification email, such as login alerts and password resets, from its own account addresses. X's [help page on email preferences](https://help.x.com/en/managing-your-account/updating-email-preferences) covers the same screen.
+Expected outcome: mention, follow, like, repost, and recap emails all stop. X's [help page on updating email notifications](https://help.x.com/en/managing-your-account/updating-email-preferences) covers the same screen and sets the same limit: you can opt out of most communications, but service announcements and administrative messages may still be sent to you as part of providing the service. Login alerts and password resets arrive from X's own account addresses whatever the toggle says.
 
 ## Reddit vs X: where the email setting lives
 
@@ -110,19 +122,21 @@ Bottom line: on Reddit you flip Unsubscribe from all emails under the Emails tab
 
 Account and security emails ignore your settings by design. On both platforms, password resets, email verification codes, two-factor login alerts, and changes to terms or policy arrive no matter how many toggles you flip, because they protect your account rather than promote activity. Reddit states plainly that administrative messages keep coming even after you opt out of everything else, and X sends its verification and password mail the same way.
 
+The line both platforms draw is the one the rules draw. The FTC's [CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) exempts a message whose primary purpose fits one of five "transactional or relationship" categories, which cover account, membership, and safety information rather than promotion. Google applies the same split to Gmail: its [sender guidelines FAQ](https://support.google.com/a/answer/14229414) says one-click unsubscribe is required only for marketing and promotional messages, and names password resets and confirmations as transactional mail that is excluded.
+
 This floor is deliberate, and it is worth keeping. Those emails are how you learn that someone tried to log into your account or reset your password. The addresses behind them are the ones you should never block or mark as spam, because doing so cuts off your early warning system. Everything else, the mentions and digests and reminders, is fair game to silence.
 
 ## What is the difference between the in-app setting and the unsubscribe link?
 
-The in-app setting is the source off switch; the footer unsubscribe link usually stops one type of email. When you flip the toggle inside Reddit or X, you tell the platform to stop generating whole categories of mail before they are ever sent. When you click **Unsubscribe** at the bottom of a single email, you typically opt out of just that one stream, and the other categories keep arriving from their own controls.
+The in-app setting is the source off switch; the footer unsubscribe link usually stops one type of email. When you flip the toggle inside Reddit or X, you tell the platform to stop generating whole categories of mail before they are ever sent. When you click **Unsubscribe** at the bottom of a single email, you typically opt out of just that one stream, and the other categories keep arriving from their own controls. [X's help page](https://help.x.com/en/managing-your-account/updating-email-preferences) describes exactly that: clicking the unsubscribe link in an email footer unchecks the notification setting for that particular type of notification. Google flags the same limit from the Gmail side, warning that unsubscribing from one message "might only unsubscribe you from a single mailing list from the sender" on its [unsubscribe help page](https://support.google.com/mail/answer/15433283).
 
-Use the footer link when one specific recurring email annoys you and you want it gone in five seconds. Use the in-app setting when you want the whole flood to stop at once. Both platforms attach the standard unsubscribe header too, so many mail apps show their own unsubscribe button at the top of the message without you opening it.
+Use the footer link when one specific recurring email annoys you and you want it gone in five seconds. Use the in-app setting when you want the whole flood to stop at once. Both platforms attach the standard unsubscribe header too, so many mail apps show their own unsubscribe button at the top of the message without you opening it. [Google's sender guidelines](https://support.google.com/a/answer/81126) have required that of anyone sending more than 5,000 messages a day to Gmail accounts since 1 February 2024, using the one-click headers defined in [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html), and platforms the size of Reddit and X clear that bar many times over.
 
 ## Why do I still get Reddit or X emails after turning them off?
 
 Give it up to a day, then check for a toggle you missed. A message or two right after you save is normal, since the change takes time to propagate and a few emails are already queued. More often, you switched off one category and left another on, so the digest stops while the mentions keep coming. Reopen the Emails tab on Reddit or the Email notifications screen on X and confirm the switch actually saved.
 
-If a specific Reddit or X address keeps mailing you past all of that, treat it like any stubborn sender and cut it off at your end. Blocking the sender or filtering it into a folder stops the mail from reaching your inbox even when a source setting misbehaves, and our guide on [how to block an email sender](/blog/how-to-block-email-sender) covers the few taps for Gmail, Outlook, and Apple Mail. Keep block as a last resort here, since it can also hide the account alerts you want to keep.
+If a specific Reddit or X address keeps mailing you past all of that, treat it like any stubborn sender and cut it off at your end. Blocking the sender or filtering it into a folder stops the mail from reaching your inbox even when a source setting misbehaves, and our guide on [how to block an email sender](/blog/how-to-block-email-sender) covers the few taps for Gmail, Outlook, and Apple Mail. Google's [help page on blocking an address](https://support.google.com/mail/answer/8151) spells out what blocking does: every future email from that sender goes to Spam, so nothing is deleted and you can still dig one out. Keep block as a last resort here, since it can also hide the account alerts you want to keep.
 
 ## What about the rest of your inbox?
 

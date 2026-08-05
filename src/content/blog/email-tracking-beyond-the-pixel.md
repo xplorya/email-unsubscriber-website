@@ -1,6 +1,7 @@
 ---
 title: "Email tracking in 2026: how marketers follow you beyond the pixel"
 date: "2026-06-17"
+updated: "2026-08-05"
 excerpt: "Apple broke the open pixel, so marketers moved to click tracking and identity graphs. Here's what still tracks you in email in 2026, and how to reduce it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -62,7 +63,7 @@ You turned off remote images, or you read that Apple killed the open pixel, and 
 
 ## Did Apple kill email tracking?
 
-No. Apple broke one specific tool. Mail Privacy Protection shipped with iOS 15 in September 2021 and pre-fetches every remote image through Apple's proxy, so the open pixel fires for everyone and the open timestamp turns to noise. Apple Mail accounts for roughly half of all email opens, according to [Litmus's email client market share data](https://www.litmus.com/email-client-market-share) (2025), so overnight, half the industry's open reporting became unreliable.
+No. Apple broke one specific tool. Mail Privacy Protection shipped with iOS 15 in September 2021 and pre-fetches every remote image through Apple's proxy, which Apple's own support documentation describes as [hiding your IP address and preventing senders from seeing whether you opened the message](https://support.apple.com/guide/iphone/use-mail-privacy-protection-iphf084865c7/ios). The pixel fires for everyone and the open timestamp turns to noise. Apple Mail accounts for roughly half of all email opens, according to [Litmus's email client market share data](https://www.litmus.com/email-client-market-share) (2025), so overnight, half the industry's open reporting became unreliable.
 
 Marketers did not lose visibility. They changed which signal they trust. Opens dropped from headline metric to background static, and clicks became the number that matters, because Apple's proxy touches images, not links. [Litmus told marketers as much](https://www.litmus.com/blog/apple-mail-privacy-protection-for-marketers) when the change landed: emphasize clicks and conversions instead. The pixel itself, what it is and what it reports, we covered in [the spy-pixel explainer](/blog/tracking-pixels). This piece is about everything that kept working after it broke.
 
@@ -97,7 +98,7 @@ The token in that tracking URL is unique to you. Two people on the same list get
 
 ## Do UTM parameters track me?
 
-Partly, and out in the open. UTM parameters are the tags appended to a link, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`. You can read them yourself in the address bar after you land, trailing the URL as `?utm_source=newsletter&utm_campaign=summer`. They tell the brand's analytics which email and which campaign sent you. They describe the campaign, not the person. The parameter that fingerprints you as an individual is the per-recipient token in the redirect wrapper; the UTM mostly labels the batch you came from.
+Partly, and out in the open. UTM parameters are the tags appended to a link, `utm_source`, `utm_medium`, `utm_campaign`, `utm_content`. [Google Analytics documents each one](https://support.google.com/analytics/answer/1033863) as a campaign label: the source names where the traffic came from, the medium names the channel, the campaign names the specific send. You can read them yourself in the address bar after you land, trailing the URL as `?utm_source=newsletter&utm_campaign=summer`. They tell the brand's analytics which email and which campaign sent you. They describe the campaign, not the person. The parameter that fingerprints you as an individual is the per-recipient token in the redirect wrapper; the UTM mostly labels the batch you came from.
 
 ## How do customer data platforms connect the dots?
 
@@ -107,7 +108,7 @@ From there the profile does inference. It predicts what you will open, click, an
 
 ## Did Apple's Link Tracking Protection fix this?
 
-Only partly. Apple shipped Link Tracking Protection with iOS 17 in September 2023, announced at WWDC that June. In Apple Mail, Messages, and Safari Private Browsing, it strips known user-identifying parameters from links, Facebook's `fbclid`, Google's `gclid`, marketing tokens like `mkt_tok`. [Klaviyo walked marketers through the change](https://www.klaviyo.com/blog/apple-link-tracking-protection) when it landed.
+Only partly. Apple shipped Link Tracking Protection with iOS 17 in September 2023, announced at WWDC that June. In its [own announcement](https://www.apple.com/newsroom/2023/06/apple-announces-powerful-new-privacy-and-security-features/), Apple described the feature as removing "extra information from links users share in Messages and Mail that websites add to URLs in order to track users across other websites," with the same stripping applied in Safari Private Browsing. In practice that means known user-identifying parameters: Facebook's `fbclid`, Google's `gclid`, marketing tokens like `mkt_tok`. [Klaviyo walked marketers through the change](https://www.klaviyo.com/blog/apple-link-tracking-protection) when it landed.
 
 Two gaps keep it from being a cure. It leaves UTM parameters untouched, so campaign-level tracking survives. And it does nothing to the sender's own redirect wrapper: the per-recipient token that names you sits in the tracking domain's path, not in a parameter Apple recognizes. Click a marketing link from Apple Mail and the click still logs as you. Apple narrowed the cross-site tracking that follows you around the web; it did not switch off the email sender's own count.
 
@@ -121,7 +122,9 @@ You cannot turn tracking off from inside a marketing email, but you can starve i
 4. **Use a masked alias for new signups.** A forwarding alias keeps your real address out of the databases the profile is keyed to. [Masked email aliases](/blog/masked-email-aliases-explained) cover which services strip trackers and which just forward.
 5. **Remove the sender entirely.** Every step above fights one message at a time. Unsubscribing ends the relationship, so the tracking stops at the source, on every device you own, for good.
 
-That last move is the one that compounds. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every sender still mailing you, and fires the real one-click opt-out wherever the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. Fewer senders means fewer redirects to click, fewer tokens with your name on them, and less for any profile to stitch together.
+That last move is the one that compounds. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every sender still mailing you, and fires the real one-click opt-out wherever the sender supports it. Fewer senders means fewer redirects to click, fewer tokens with your name on them, and less for any profile to stitch together.
+
+Handing your inbox to a tool in an article about profiling deserves the specifics. We request read-only scopes, so the app cannot send or delete mail. The scan runs on your device, so your email content never reaches our servers, which is the structural reason we cannot build a profile from it: we never receive the messages. We never read, analyze, or monetize your email content. The email access token is never sent to or through our backend either, and the service that performs that exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth), with the full architecture on our [security page](/security).
 
 ## The takeaway
 

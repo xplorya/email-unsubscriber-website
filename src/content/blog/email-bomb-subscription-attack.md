@@ -1,6 +1,7 @@
 ---
 title: "Email bombing: why you're suddenly getting hundreds of signup emails"
 date: "2026-06-25"
+updated: "2026-08-05"
 excerpt: "A sudden flood of newsletter confirmations is often an email bomb: an attacker signing your address up to hundreds of lists to bury a fraud alert."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -123,7 +124,9 @@ You cannot shut off the source, but you can sweep the mail out of sight while it
 3. **Wait it out.** Bombing runs usually taper off within hours or a few days once the bots finish and move on. The filter holds the line until then.
 4. **Block the genuine repeat offenders.** For any single sender that keeps mailing after the wave passes, block the address using the steps in our [block-a-sender guide](/blog/how-to-block-email-sender).
 
-Once the bomb stops and your accounts are secure, you are often left subscribed to a long tail of real newsletters the bots signed you up for. That is the cleanup. Reviewing and leaving them one at a time is slow, which is where a bulk unsubscribe pass helps. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook in your own browser, lists every subscription sender in one place, and sends real one-click opt-outs where the sender supports them. Your email content never reaches our servers; we never read, analyze, or monetize it. For the wider toolkit, our guide to [stopping spam for good](/blog/how-to-stop-spam-emails) maps every method to the right kind of sender.
+Once the bomb stops and your accounts are secure, you are often left subscribed to a long tail of real newsletters the bots signed you up for. That is the cleanup. Reviewing and leaving them one at a time is slow, which is where a bulk unsubscribe pass helps. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook in your own browser, lists every subscription sender in one place, and sends real one-click opt-outs where the sender supports them. Your email content never reaches our servers; we never read, analyze, or monetize it.
+
+Connecting a new app right after an attack deserves a second look, so here is what to check on ours. It requests read-only scopes, so it cannot send or delete mail. It stores no refresh token, so access ends when your session does rather than persisting until you remember to revoke it. The email access token is never sent to or through our backend, and the service that handles the exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). The [security page](/security) has the rest. For the wider toolkit, our guide to [stopping spam for good](/blog/how-to-stop-spam-emails) maps every method to the right kind of sender.
 
 ## Watch out for the fake support call that follows
 
@@ -135,7 +138,7 @@ Their real goal is remote access. The moment you install their software or share
 
 Report it, even if nothing was stolen. Investigators build cases from volume, and a single bombing service often targets many people at once, so your report helps connect a campaign. This is general guidance, not legal advice.
 
-In the United States, file with the FBI Internet Crime Complaint Center at `ic3.gov` and with the Federal Trade Commission at `reportfraud.ftc.gov`. In the EU, contact your national data protection authority; in the UK, the Information Commissioner's Office. If money moved or an account was taken over, tell your bank and the affected service directly, and ask them to flag the account. Keep the timestamps of the flood and any follow-up call as evidence.
+In the United States, file with the [FBI Internet Crime Complaint Center](https://www.ic3.gov/) and with the Federal Trade Commission at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/). In the EU, contact your national data protection authority; in the UK, the Information Commissioner's Office takes [spam-email complaints directly](https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-emails/). If money moved or an account was taken over, tell your bank and the affected service directly, and ask them to flag the account. Keep the timestamps of the flood and any follow-up call as evidence.
 
 ## How do I stop it happening again?
 

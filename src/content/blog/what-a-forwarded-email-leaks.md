@@ -1,6 +1,7 @@
 ---
 title: "What a forwarded email actually leaks about you"
 date: "2026-07-07"
+updated: "2026-08-05"
 excerpt: "Forward an email and more than the text travels: the quoted thread, everyone's addresses, full headers, and re-firing tracking pixels. Here's what leaks and how to stop it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -68,7 +69,7 @@ Each of those leaks in a different way. The quoted thread hands your reader old 
 
 ## What is in an email header, and what does it expose?
 
-The header is the routing log every mail server writes as your message travels, and almost nobody opens it. Each server that handles a message prepends a `Received` line recording when it got the message, the server it came from, and the protocol used. Read from the bottom up, those lines trace the message from its origin to your inbox. The format is set by RFC 5321, the internet standard for how mail moves ([IETF, 2008](https://www.rfc-editor.org/rfc/rfc5321)).
+The header is the routing log every mail server writes as your message travels, and almost nobody opens it. Each server that handles a message prepends a `Received` line recording when it got the message, the server it came from, and the protocol used. Read from the bottom up, those lines trace the message from its origin to your inbox. The `Received` trace is specified by RFC 5321, the internet standard for how mail moves ([IETF, 2008](https://www.rfc-editor.org/rfc/rfc5321)); the `From`, `To`, `Cc`, `Subject`, and `Date` fields sitting above it come from [RFC 5322](https://datatracker.ietf.org/doc/html/rfc5322), the companion standard for message format.
 
 Those lines can carry your IP address, which resolves to a city and an internet provider. Whether they do depends on how you sent the message. Gmail, Outlook.com, Yahoo, and Proton strip your home IP out of anything you compose in their web apps, so a forwarded Gmail message shows Google's server IPs rather than yours. Mail sent from a desktop client over SMTP, or from many corporate servers, still stamps the originating IP into the header. When you forward that message, you forward its full header history along with it, so the routing trail and any IP inside it travel to your new recipient too.
 
@@ -76,7 +77,7 @@ Those lines can carry your IP address, which resolves to a city and an internet 
 
 Yes, and this is the leak that bites people most often. When you forward, your mail app reproduces the original From, To, and Cc lines as part of the quoted body. Everyone you forward to can then read the full list of who was on the thread. Bcc recipients from the original message are the exception, since they were hidden and stay hidden, though an earlier reply that says "looping in Sam" can still give them away.
 
-Regulators treat this as a real breach, not a nuisance. In May 2016 the UK Information Commissioner's Office fined an NHS trust £180,000 after the 56 Dean Street sexual-health clinic sent a newsletter that placed 781 patients' addresses in the To field instead of Bcc, revealing to each recipient that the others had attended an HIV clinic ([Digital Health, 2016](https://www.digitalhealth.net/2016/05/56-dean-street-fined-180000-by-ico/)). The mistake keeps recurring. In 2024 the ICO fined the Central YMCA £7,500 for a near-identical Cc blunder that exposed 264 people on an HIV support programme, and published fresh guidance urging bulk senders to drop Cc for a Bcc-safe method ([ICO, 2024](https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/news/ico-publishes-new-guidance-on-sending-bulk-communications-by-email/)). Forward a group email to one more person and you can hand a stranger the same list.
+Regulators treat this as a real breach, not a nuisance. In May 2016 the UK Information Commissioner's Office fined an NHS trust £180,000 after the 56 Dean Street sexual-health clinic sent a newsletter that placed 781 patients' addresses in the To field instead of Bcc, revealing to each recipient that the others had attended an HIV clinic ([Digital Health, 2016](https://www.digitalhealth.net/2016/05/56-dean-street-fined-180000-by-ico/)). The ICO still cites the Chelsea and Westminster fine years later, in a [2024 statement](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2024/04/information-commissioner-persistent-sensitive-information-breaches-failing-people-living-with-hiv/) naming repeated Bcc mistakes as an ongoing failure toward people living with HIV. The mistake keeps recurring. In 2024 the ICO fined the Central YMCA £7,500 for a near-identical Cc blunder that exposed 264 people on an HIV support programme, and published fresh guidance urging bulk senders to drop Cc for a Bcc-safe method ([ICO, 2024](https://ico.org.uk/for-organisations/advice-for-small-organisations/news-blogs-and-events/news/ico-publishes-new-guidance-on-sending-bulk-communications-by-email/)). Forward a group email to one more person and you can hand a stranger the same list.
 
 ## Do tracking pixels fire again when you forward an email?
 
@@ -99,7 +100,7 @@ Six habits keep a forward from carrying more than you mean. Run through them bef
 3. **Use Bcc for more than one recipient.** Put every address in the Bcc field and nobody sees the full list. This is the single move that would have prevented both ICO cases above.
 4. **Block remote images first.** Turn off automatic image loading in your mail client, or forward as plain text, so tracking pixels cannot fire on the new reader.
 5. **Paste the text instead of forwarding.** When only the words matter, copy them into a fresh email. That drops the old headers, the address lines, and any embedded trackers in one step.
-6. **Open the headers when the stakes are high.** For a message you are unsure about, view the original and check what the `Received` lines and any IP fields expose before you pass it on.
+6. **Open the headers when the stakes are high.** For a message you are unsure about, view the original and check what the `Received` lines and any IP fields expose before you pass it on. In Gmail that is More, then Show original, a route [Google documents on its own help page](https://support.google.com/mail/answer/29436).
 
 The outcome is a forward that carries your note and the point you meant to make, and nothing hiding in the wrapper around it.
 

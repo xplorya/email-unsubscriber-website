@@ -1,6 +1,7 @@
 ---
 title: "How to spot AI phishing emails in 2026"
 date: "2026-06-21"
+updated: "2026-08-05"
 excerpt: "AI-written phishing erased the old giveaways: typos, clumsy grammar, generic greetings. Here is the 2026 playbook for spotting emails that now read clean."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -109,7 +110,7 @@ It can, and the unsubscribe link is a favorite disguise. Attackers count on a re
 
 Fewer senders means fewer messages to misjudge. Every list you are on is another envelope you have to sort real from fake each morning, and AI has made that judgment harder across all of them. You cannot un-invent AI phishing, but you can cut the volume of mail you screen and the number of footer links you are tempted to open. The stakes behind that clutter are real, and our roundup of [what spam and phishing actually cost](/blog/cost-of-spam-and-phishing) puts numbers on them.
 
-The habits that help are the dull ones. Give out fewer real addresses. Report hostile mail as phishing rather than just deleting it, so your provider learns to catch the next one. And get off the legitimate lists you no longer read, which is the slow part once years of subscriptions have piled up. Our guide to [stopping spam emails for good](/blog/how-to-stop-spam-emails) covers the full routine.
+The habits that help are the dull ones. Give out fewer real addresses. Report hostile mail as phishing rather than just deleting it, so your provider learns to catch the next one, and forward it to [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) if you are in the U.S. so the campaign can be tracked. And get off the legitimate lists you no longer read, which is the slow part once years of subscriptions have piled up. Our guide to [stopping spam emails for good](/blog/how-to-stop-spam-emails) covers the full routine.
 
 Doing that last step by hand is tedious, and every footer link you open is one more roll of the dice. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inside your own browser, lists every subscription sender, and fires the real one-click unsubscribe wherever a sender supports it, which keeps you off footer landing pages entirely. It does not read your mail for phishing, and it is not a spam filter. It shrinks the pile you have to watch. The scan runs on your device, and we never read, analyze, or monetize your email content.
 

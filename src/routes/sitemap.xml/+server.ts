@@ -1,5 +1,6 @@
 import { SITE_URL } from '$lib/utilities/constants'
 import { getAllPosts } from '$lib/blog/posts'
+import { getCategoryHubs, getPostsByCategory } from '$lib/blog/categories'
 
 export const prerender = true
 
@@ -8,19 +9,38 @@ const STATIC_LASTMOD: Record<string, string> = {
   '/privacy': '2026-05-01',
   '/terms': '2026-05-01',
   '/security': '2026-05-01',
-  '/blog': '2026-05-07'
+  '/blog': '2026-05-07',
+  '/pricing': '2026-08-05',
+  '/pricing.md': '2026-08-05'
 }
 
 const FALLBACK_LASTMOD = '2026-05-07'
 
 const pageModules = import.meta.glob('/src/routes/**/+page.svelte')
+// Document endpoints like `/pricing.md` are `+server.ts` routes, invisible to the
+// page glob. Globbing them too keeps new ones from silently falling out.
+const endpointModules = import.meta.glob('/src/routes/**/+server.ts')
+
+/** Crawler plumbing, not indexable documents. */
+const EXCLUDED_PATHS = new Set(['/sitemap.xml'])
 
 function discoverStaticPaths(): string[] {
-  const paths = Object.keys(pageModules)
-    .map((file) => file.replace(/^\/src\/routes/, '').replace(/\/\+page\.svelte$/, ''))
+  const paths = [
+    ...Object.keys(pageModules).map((file) => file.replace(/\/\+page\.svelte$/, '')),
+    ...Object.keys(endpointModules).map((file) => file.replace(/\/\+server\.ts$/, ''))
+  ]
+    .map((file) => file.replace(/^\/src\/routes/, ''))
     .map((path) => (path === '' ? '/' : path))
-    .filter((path) => !path.includes('['))
+    .filter((path) => !path.includes('[') && !EXCLUDED_PATHS.has(path))
   return Array.from(new Set(paths)).sort()
+}
+
+/** Newest `updated ?? date` across a set of posts — a hub is as fresh as its freshest post. */
+function newestLastmod(posts: { date: string; updated?: string }[]): string {
+  return posts.reduce((newest, p) => {
+    const stamp = p.updated ?? p.date
+    return stamp > newest ? stamp : newest
+  }, FALLBACK_LASTMOD)
 }
 
 export function GET() {
@@ -32,9 +52,15 @@ export function GET() {
       loc: `${SITE_URL}${path === '/' ? '' : path}`,
       lastmod: STATIC_LASTMOD[path] ?? FALLBACK_LASTMOD
     })),
+    // Category hubs live under a dynamic `[slug]` route, so `discoverStaticPaths`
+    // filters them out — they have to be enumerated explicitly.
+    ...getCategoryHubs().map((hub) => ({
+      loc: `${SITE_URL}/blog/category/${hub.slug}`,
+      lastmod: newestLastmod(getPostsByCategory(hub.label))
+    })),
     ...posts.map((p) => ({
       loc: `${SITE_URL}/blog/${p.slug}`,
-      lastmod: p.date
+      lastmod: p.updated ?? p.date
     }))
   ]
 

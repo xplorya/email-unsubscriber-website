@@ -119,6 +119,8 @@ Match the tool to the one thing you care about most, and the choice gets easy.
 - **If you want free and simple on a single Gmail account,** start with Gmail's built-in Manage subscriptions. No app, no new access, no cost.
 - **If you want a full cleanup suite with rules and digests** and you accept cloud storage plus a subscription, pick Clean Email or Leave Me Alone.
 - **If privacy is the whole point and you refuse to hand over standing access,** choose a browser-only, read-only tool like Email Unsubscriber and pay once.
-- **If you are in the EU,** skip Unroll.me entirely; it does not serve you, and a GDPR-aligned alternative is the only working option.
+- **If you are in the EU,** skip Unroll.me entirely; as of 2026 it still does not serve you, and a GDPR-aligned alternative is the only working option.
+
+For the same comparison widened past Unroll.me's replacements to every mainstream tool, our roundup of the [best unsubscribe apps](/blog/best-unsubscribe-app) ranks them by what each one is genuinely best for.
 
 Whatever you choose, spend two minutes on its privacy policy first. The Unroll.me story is a reminder that a free inbox tool has to make money somewhere, and when it holds your mail, the tempting source is the mail itself. If a sender keeps emailing you after you unsubscribe through any of these tools, [your rights when an unsubscribe fails](/blog/your-rights-when-unsubscribe-fails) explains what the law actually requires of them.

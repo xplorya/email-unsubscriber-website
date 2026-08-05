@@ -11,6 +11,19 @@ export interface FaqItem {
   answer: string
 }
 
+export interface HowToStep {
+  /** Short imperative label, rendered as the step heading + JSON-LD `HowToStep.name`. */
+  name: string
+  /** Plain-text instruction. Rendered verbatim in the page AND in HowTo JSON-LD. */
+  text: string
+}
+
+export interface HowTo {
+  /** Headline for the step list. Defaults to the post title. */
+  name?: string
+  steps: HowToStep[]
+}
+
 export interface Post {
   /** Required frontmatter: post title (used in h1 + meta). */
   title: string
@@ -18,6 +31,8 @@ export interface Post {
   slug: string
   /** ISO date string (YYYY-MM-DD). */
   date: string
+  /** ISO date of the last substantive revision. Absent until a post is actually revised. */
+  updated?: string
   /** Short marketing excerpt shown on cards + og:description. */
   excerpt: string
   /** Author name. Defaults to "Email Unsubscriber Team". */
@@ -36,6 +51,8 @@ export interface Post {
   draft?: boolean
   /** Optional Q&A pairs. Renders a visible FAQ section + FAQPage JSON-LD. */
   faq?: FaqItem[]
+  /** Optional authored step list. Renders a visible ordered list + HowTo JSON-LD. */
+  howto?: HowTo
   /** Human-readable reading time (written by remark-reading-time). */
   readingTime: string
   /** Compiled Svelte component exported from the .md file. */

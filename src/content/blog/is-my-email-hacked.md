@@ -1,6 +1,7 @@
 ---
 title: "Is your email account hacked? Signs and what to do"
 date: "2026-06-28"
+updated: "2026-08-05"
 excerpt: "The warning signs your email is compromised, from sent mail you never wrote to hidden forwarding rules, plus the recovery steps to take in order."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -92,10 +93,10 @@ The second is a filter. A filter can automatically mark certain messages as read
 Work through these steps in order. Each one closes a door, and the order matters, because a step done out of sequence can be undone by the attacker.
 
 1. **Change your password from a device you trust.** Do this from a computer or phone you have scanned for malware. Google, Microsoft, and the FTC all warn that if a keylogger is running on your device, your new password is stolen the instant you type it. Clean the device first, then set a long, unique password.
-2. **Turn on two-factor authentication.** With a second factor, your password alone stops being enough to log in. Google calls this [2-Step Verification](https://support.google.com/accounts/answer/6294825); Microsoft calls it two-step verification. Use an authenticator app or a security key rather than SMS where you can.
+2. **Turn on two-factor authentication.** With a second factor, your password alone stops being enough to log in. Google calls this [2-Step Verification](https://support.google.com/accounts/answer/185839); Microsoft calls it two-step verification. Use an [authenticator app or a security key](https://support.google.com/accounts/answer/6103523) rather than SMS where you can.
 3. **Sign out every other session.** In your account's security settings, review the list of signed-in devices and sign out everything you do not recognize. On Google this lives under Security and Your devices; on Microsoft, under your account's sign-in activity. A password change signs out most sessions, but confirm it by hand.
 4. **Hunt for forwarding rules and filters.** Open your mail settings and remove any auto-forwarding address and any filter you did not create. This is the step people skip, and it is the one that lets an attacker keep reading your mail after everything else looks fixed.
-5. **Review connected apps.** [Revoke any third-party app](/blog/revoke-google-account-app-access) or service you do not recognize or no longer use. App access tokens survive a password change, so a connected app is a back door that a new password does not close.
+5. **Review connected apps.** [Revoke any third-party app](/blog/revoke-google-account-app-access) or service you do not recognize or no longer use. App access tokens survive a password change, so a connected app is a back door that a new password does not close. This is also the reason to care whether an app stores a refresh token: an app holding one can mint fresh access tokens for months without you present, while an app that stores none loses access when your session expires.
 6. **Check whether your address is in a breach.** Run your address through Have I Been Pwned to see which breaches exposed it, then change the password anywhere you reused the old one.
 
 Then warn your contacts, and check your recovery email and phone number to make sure the attacker did not swap them for their own.
@@ -124,9 +125,11 @@ If your address shows up, treat every password you reused across sites as compro
 
 Close the door the attacker used, then make the account harder to open next time. Most email accounts fall to one of two things: a password exposed in a breach, or a phishing message that tricked you into typing your login on a fake page. Two-factor authentication defends against both, because a stolen password alone no longer gets anyone in.
 
-Phishing is the harder problem, because a convincing fake is designed to bypass your judgment. Modern lures read clean, with correct spelling and your real name, so the old tells no longer help. Our guide to [spotting AI phishing emails](/blog/ai-phishing-emails) covers what to check instead, starting with the sender's real address and where a link actually points. A visit to our [security overview](/security) explains how read-only, in-browser design limits what any single tool can expose.
+Phishing is the harder problem, because a convincing fake is designed to bypass your judgment. Modern lures read clean, with correct spelling and your real name, so the old tells no longer help. Our guide to [spotting AI phishing emails](/blog/ai-phishing-emails) covers what to check instead, starting with the sender's real address and where a link actually points.
 
-Shrinking your inbox lowers the risk too. Fewer senders means fewer footer links to misjudge and fewer messages to sort real from fake each morning. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inside your own browser, lists every subscription sender, and fires the real one-click unsubscribe where a sender supports it, which keeps you off sketchy landing pages. The scan runs on your device, and we never read, analyze, or monetize your email content. It is not a spam filter and it will not undo a hack, but a smaller inbox is a smaller target. Our full routine for [stopping spam for good](/blog/how-to-stop-spam-emails) covers the rest.
+While you are auditing connected apps, apply the same standard to any tool you add next, ours included. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inside your own browser, lists every subscription sender, and fires the real one-click unsubscribe where a sender supports it, which keeps you off sketchy landing pages. It requests read-only scopes, so it cannot send or delete mail. It stores no refresh token, so access ends with your session rather than sitting on our servers waiting to be revoked. The email access token is never sent to or through our backend, and the service that handles the token exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) if you want to check that claim rather than accept it. Our [security page](/security) covers the rest, including the CASA Tier 2 assessment Google requires of apps using restricted Gmail scopes.
+
+Shrinking your inbox lowers the risk too. Fewer senders means fewer footer links to misjudge and fewer messages to sort real from fake each morning. The scan runs on your device, and we never read, analyze, or monetize your email content. It is not a spam filter and it will not undo a hack, but a smaller inbox is a smaller target. Our full routine for [stopping spam for good](/blog/how-to-stop-spam-emails) covers the rest.
 
 ## The takeaway
 

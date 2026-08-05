@@ -1,6 +1,7 @@
 ---
 title: "What is a no-reply email address (and why you can't reply)"
 date: "2026-07-06"
+updated: "2026-08-05"
 excerpt: "A no-reply email address sends automated mail but ignores your replies. Here is why you can't reply, why companies use it, and how to opt out anyway."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -68,6 +69,8 @@ A no-reply email address is an unmonitored mailbox a company sends from but neve
 
 Companies attach these addresses to the mail a machine sends without a person behind it: password resets, order receipts, shipping updates, appointment reminders, newsletters, and account notifications. The message reaches you fine. The channel back to the sender stays closed. That closed return path is the whole point of the address, and it is why the reply you send has nowhere to go.
 
+Nothing in the email standard forces that choice. [RFC 5322](https://www.rfc-editor.org/rfc/rfc5322.html), the 2008 specification that defines email's header fields, describes the `From:` field as the mailbox of whoever is responsible for writing the message, and says a `Reply-To:` field "indicates the address(es) to which the author of the message suggests that replies be sent". A company that wants your replies to land somewhere staffed can point `Reply-To:` at a real support inbox in one line. A no-reply sender aims both fields at a mailbox nobody opens.
+
 ## Why can't you reply to a no-reply email?
 
 You can't reply because nobody, and often nothing, is listening at the other end. When you hit reply, one of two things happens to your message.
@@ -86,23 +89,27 @@ The other common reason is routing. Support teams want questions to arrive throu
 
 ## Is a no-reply address bad for the company sending it?
 
-Mostly yes, and deliverability experts have spent years saying so. The word noreply does not trip spam filters on its own. According to email deliverability firm Validity, mailbox providers have no rule that junks a message just because it comes from a noreply address. The damage is indirect and slower.
+Mostly yes, and deliverability experts have spent years saying so. The word noreply does not trip spam filters on its own. Email deliverability firm Validity put it flatly in a [2019 post on the practice](https://www.validity.com/blog/to-reply-or-no-reply-that-is-the-question/): "Mailbox providers do not have any filtering rules set up to place your email into the spam folder if 'noreply' is used." The damage is indirect and slower.
 
-A reply is one of the strongest signals a subscriber can send. Validity notes that a reply tells Gmail or Outlook the message was wanted, which helps future mail from that sender reach the inbox. A no-reply address throws that signal away. A reader who cannot reply to say "stop" often reaches for the spam button instead, and complaints hurt a sender's reputation far more than a reply ever would. The company trades a small convenience for weaker engagement, more complaints, and a colder relationship with the people it emails.
+A reply is one of the strongest signals a subscriber can send. Validity's write-up calls a reply "a strong positive signal of engagement from the subscriber, showing mailbox providers that your message was indeed desired", which helps future mail from that sender reach the inbox. A no-reply address throws that signal away. A reader who cannot reply to say "stop" often reaches for the spam button instead, and complaints hurt a sender's reputation far more than a reply ever would. The company trades a small convenience for weaker engagement, more complaints, and a colder relationship with the people it emails.
 
 ## Is it legal to send from a no-reply email address?
 
 Sending from a no-reply address is legal in the US and the EU, as long as the company still gives you a working way to opt out. A no-reply From line is fine. A no-way-out message is not.
 
-In the United States, the CAN-SPAM Act requires every marketing email to carry a clear opt-out mechanism and a valid physical mailing address, and to honor opt-outs within 10 business days. The opt-out can be a link or a form. It cannot be nothing. In the EU, Article 7(3) of the GDPR says withdrawing consent must be as easy as giving it, so a sender who took one click to sign you up cannot demand a phone call to let you leave.
+In the United States, the FTC's [CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) requires every marketing email to carry "a clear and conspicuous explanation of how the recipient can opt out", to include a valid physical postal address, and to honor an opt-out request within 10 business days. The mechanism has to keep working for at least 30 days after the message goes out, and the sender cannot make you do more than send a reply email or visit a single web page to use it. The opt-out can be a link or a form. It cannot be nothing.
 
-Mailbox providers add their own rules on top of the law. Since February 2024, Google's sender guidelines require bulk senders, those mailing 5,000 or more messages a day to Gmail accounts, to include a one-click List-Unsubscribe header on marketing mail and to process opt-outs within 48 hours. That header is what powers the [List-Unsubscribe header](/blog/list-unsubscribe-header-explained) behind Gmail's top-bar unsubscribe link. This is general information, not legal advice, but the pattern holds across all three: no-reply is allowed, silence is not.
+In the EU, [Article 7(3) of the GDPR](https://gdpr-info.eu/art-7-gdpr/) says "It shall be as easy to withdraw as to give consent", so a sender who took one click to sign you up cannot demand a phone call to let you leave. Neither law orders a company to read replies. [Article 12(2)](https://gdpr-info.eu/art-12-gdpr/) obliges a controller to facilitate the exercise of your data protection rights, which means a working route has to exist somewhere, not that the route has to be the From line.
+
+Mailbox providers add their own rules on top of the law. Since 1 February 2024, [Google's sender guidelines](https://support.google.com/a/answer/81126) have required bulk senders, those mailing more than 5,000 messages a day to Gmail accounts, to support one-click unsubscribe on marketing and subscribed messages, using the `List-Unsubscribe-Post` and `List-Unsubscribe` headers defined in [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html). That header pair is what puts the unsubscribe link in Gmail's top bar, and our guide to the [List-Unsubscribe header](/blog/list-unsubscribe-header-explained) takes it apart. Google's [sender guidelines FAQ](https://support.google.com/a/answer/14229414) tells senders to fulfill those requests within 48 hours, counts a slower sender among the ones it will not help when delivery goes wrong, and says enforcement on non-compliant traffic started ramping up in November 2025.
+
+Microsoft followed with its own [requirements for high-volume senders](https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730). From 5 May 2025, a domain sending more than 5,000 messages a day to Outlook.com accounts has to pass SPF, DKIM, and DMARC or watch its mail land in Junk. This is general information, not legal advice, but the pattern holds across all of it: no-reply is allowed, silence is not.
 
 ## How do I unsubscribe from a no-reply email?
 
 Use the unsubscribe link, never the reply button. The reply goes nowhere. The unsubscribe route is the one the sender is required to keep open. Here is where to find it.
 
-1. **Check the top of the message first.** In Gmail, a small Unsubscribe link sits next to the sender's name at the top of any message carrying a List-Unsubscribe header. Outlook and Apple Mail show a similar prompt. One click sends the opt-out for you.
+1. **Check the top of the message first.** In Gmail, a small Unsubscribe link sits next to the sender's name at the top of any message carrying a List-Unsubscribe header. Click it, confirm in the pop-up, and the opt-out goes out for you, which is the flow [Google's help page](https://support.google.com/mail/answer/15433283) documents. Outlook and Apple Mail show a similar prompt. Google adds a caveat worth knowing: unsubscribing from one email "might only unsubscribe you from a single mailing list from the sender", so a brand that runs several lists can keep mailing you from the others.
 2. **Scroll to the footer if there is no top link.** Legitimate marketing mail carries an unsubscribe or "manage preferences" link in the fine print at the bottom. Click it and confirm on the page that opens.
 3. **Do not reply to ask for removal.** A reply to a no-reply address is not a valid opt-out, and the sender will not see it, so nothing changes.
 
@@ -120,7 +127,7 @@ Combine two moves: unsubscribe to leave the list, then block or filter if the ma
 
 Unsubscribe first, using the link at the top or bottom of the message. Give it the sender's processing window, a couple of days for a bulk sender under the Gmail rules. If the mail keeps arriving after that, [block the sender](/blog/how-to-block-email-sender) in your mail app, which reroutes their future messages to spam or trash on your side without needing their cooperation. For obvious junk you never signed up for, marking it as spam is often a better first move than either, and our guide to [unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam) covers which button fits which sender.
 
-Doing this across years of no-reply senders is the slow part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook in your browser, lists every subscription sender in one place, and fires real one-click unsubscribes where the sender supports them, so you clear a backlog of noreply@ mail in one sitting. Your email content never reaches our servers, and its "still emailing" filter flags any sender that keeps mailing after you left, so you know exactly which addresses to block.
+Doing this across years of no-reply senders is the slow part. If you want to compare the options first, our guide to the [best unsubscribe apps](/blog/best-unsubscribe-app) weighs them on price and privacy, and [whether unsubscribe apps are safe](/blog/are-email-unsubscribe-apps-safe) explains the access to check before you connect one. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook in your browser, lists every subscription sender in one place, and fires real one-click unsubscribes where the sender supports them, so you clear a backlog of noreply@ mail in one sitting. Your email content never reaches our servers, and its "still emailing" filter flags any sender that keeps mailing after you left, so you know exactly which addresses to block.
 
 ## The takeaway
 

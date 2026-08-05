@@ -1,6 +1,7 @@
 ---
 title: "Burner email addresses: when a throwaway inbox makes sense"
 date: "2026-06-21"
+updated: "2026-08-05"
 excerpt: "A burner email is a throwaway address you use once and abandon. When a disposable inbox actually helps, the tools that make one, and where it breaks."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -98,7 +99,7 @@ A burner also quietly absorbs the marketing that follows. The promos and the [op
 
 Never use a burner for anything you might need again. This is the mistake that catches people out. A burner is built to disappear, so the moment a site needs to reach you a second time, the address is already gone.
 
-Three limits bite in practice. First, account recovery breaks completely. If you register a real account with a temp address and later need a password reset, the reset email goes to an inbox you no longer control, and you are locked out with no way back in. Second, the public-inbox problem. On most temp services anyone who knows the address can read it, so never route anything sensitive through a burner, whether that is a verification code, a receipt, or a document you care about. Third, a burner does nothing for the mail you already get. It protects the next signup and cannot touch the two hundred senders already mailing your real address.
+Three limits bite in practice. First, account recovery breaks completely. If you register a real account with a temp address and later need a password reset, the reset email goes to an inbox you no longer control, and you are locked out with no way back in. Google says as much in its [guide to setting up recovery options](https://support.google.com/accounts/answer/183723): pick an address you use regularly, because that is where the reset, the storage warning, and the suspicious-activity notice will land. Second, the public-inbox problem. On most temp services anyone who knows the address can read it, so never route anything sensitive through a burner, whether that is a verification code, a receipt, or a document you care about. Third, a burner does nothing for the mail you already get. It protects the next signup and cannot touch the two hundred senders already mailing your real address.
 
 So skip the burner for your bank, your primary shopping accounts, work tools, anything with a payment method attached, and any login you expect to keep.
 
@@ -122,10 +123,10 @@ They sit on a spectrum from casual to durable, and the right pick depends on whe
 | Often blocked by sites | Rarely | Rarely | Frequently |
 | Best for | Sorting and filtering | Signups you may keep | One-shot, throwaway use |
 
-Bottom line: reach for plus-addressing when you just want to label where mail came from, [which Gmail and Outlook both do natively](/blog/plus-addressing-gmail). Reach for a [masked forwarding alias](/blog/masked-email-aliases-explained) when you want the mail but not your real address exposed, and you might use the account again. Reach for a burner only when you are certain you will never need that inbox after today.
+Bottom line: reach for plus-addressing when you just want to label where mail came from, [which Gmail and Outlook both do natively](/blog/plus-addressing-gmail). Reach for a [masked forwarding alias](/blog/masked-email-aliases-explained) when you want the mail but not your real address exposed, and you might use the account again. Apple's [Hide My Email](https://support.apple.com/guide/icloud/set-up-hide-my-email-mm9d9012c9e8/icloud) and DuckDuckGo's [Email Protection](https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection) both work this way, generating a random address that forwards to the inbox you actually read. Reach for a burner only when you are certain you will never need that inbox after today.
 
 ## What a burner can't do for the inbox you already have
 
-A burner is forward-looking. It guards the next signup and does nothing about the senders already sitting in your real inbox. If you have been handing out your real address for years, those newsletters, promos, and abandoned-cart reminders keep arriving, and no throwaway address reaches back in time to stop them.
+A burner is forward-looking. It guards the next signup and does nothing about the senders already sitting in your real inbox. If you have been handing out your real address for years, those newsletters, promos, and abandoned-cart reminders keep arriving, and no throwaway address reaches back in time to stop them. The [FTC's own advice for getting less spam](https://consumer.ftc.gov/how-get-less-spam-your-email) splits the same way: guard where you share your address going forward, and separately opt out of, block, or report the mail already reaching you.
 
 That backlog needs a different tool. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender still mailing you, and opts you out for real. The scan runs on your device, we never read, analyze, or monetize your email content, and there is nothing to cancel afterwards because it is a [one-off payment](/#pricing). Clear the senders you already have, then let burners and aliases keep the new ones out. The two jobs are separate, and doing both is what keeps an inbox quiet for good.

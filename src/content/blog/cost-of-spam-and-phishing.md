@@ -1,6 +1,7 @@
 ---
 title: "The real cost of spam and phishing in 2026"
 date: "2026-06-16"
+updated: "2026-08-05"
 excerpt: "A sourced roundup of what spam and phishing actually cost: $16.6B in 2024 FBI losses, $2.77B in business email compromise, and the time and energy the rest of us pay."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety", "Your Inbox"]
@@ -113,8 +114,8 @@ For everyone else, the everyday cost is quieter. It is the minutes triaging junk
 
 Shrink the surface. Fewer senders in your inbox means fewer messages to misjudge and fewer minutes lost sorting them. Three habits do most of the work:
 
-1. **Never authenticate from an email link.** No real unsubscribe or account page asks for your password or payment details. If one does, close the tab. When you are unsure a link is genuine, our [30-second check for unsubscribe links](/blog/is-this-unsubscribe-link-safe) sorts the real ones from the traps.
-2. **Report, do not just delete.** Marking a hostile message as phishing teaches your provider to catch the next one. Deleting it silently teaches it nothing.
+1. **Never authenticate from an email link.** No real unsubscribe or account page asks for your password or payment details. If one does, close the tab. The [FTC's guidance on recognizing phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams) gives the same rule, along with what to do if a link already downloaded something. When you are unsure a link is genuine, our [30-second check for unsubscribe links](/blog/is-this-unsubscribe-link-safe) sorts the real ones from the traps.
+2. **Report, do not just delete.** Marking a hostile message as phishing teaches your provider to catch the next one. Deleting it silently teaches it nothing. [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) asks people to forward the message onward too, so the campaign behind it can be traced.
 3. **Get off the lists you no longer want.** Every legitimate sender you remove is one less message to scan and one less footer link to second-guess.
 
 Doing that last step by hand across years of accumulated senders is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. You can [run it on your own inbox](https://app.email-unsubscriber.com) and clear the backlog in one sitting instead of one message at a time.

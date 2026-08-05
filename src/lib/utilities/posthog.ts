@@ -3,8 +3,8 @@
  *
  * Mirrors the webapp module but never handles PII: no email, no HMAC hashing,
  * no identify(). Privacy posture matches the webapp:
- * - Pre-consent: origin-scoped localStorage (anonymous error tracking, no
- *   cross-subdomain cookie).
+ * - Pre-consent: origin-scoped localStorage (anonymous error tracking + the
+ *   allowlisted anonymous marketing events below, no cross-subdomain cookie).
  * - Post-consent: a cross-subdomain cookie on `.email-unsubscriber.com` so the
  *   anonymous device_id is shared with the webapp and the blog -> app funnel
  *   joins into a single person.
@@ -12,6 +12,11 @@
 
 import posthog from 'posthog-js'
 import { isAnalyticsAllowed } from './consent'
+
+// Marketing events allowed to fire anonymously (pre-consent) via
+// captureAnonymousEvent. Scope guard: keeps the pre-consent surface to a small,
+// PII-free set of counters — never $pageview, never anything identifying.
+const ANONYMOUS_EVENTS = new Set(['blog_view', 'blog_cta_click'])
 
 const API_KEY = 'phc_DeIlxY4LmAu2Y52R3TWc2Nr7Nd5IiKCa07GC1NZDmsX'
 const API_HOST = 'https://eta.email-unsubscriber.com' // custom proxy to mitigate adblockers
@@ -79,5 +84,25 @@ export function captureEvent(event: string, properties?: Record<string, unknown>
     posthog.capture(event, properties)
   } catch (error) {
     console.error('[PostHog] Failed to capture event:', error)
+  }
+}
+
+/**
+ * Capture an allowlisted anonymous marketing event regardless of consent state.
+ * Fires whenever PostHog is initialized; pre-consent that is the origin-scoped
+ * localStorage device_id with no cross-subdomain cookie, matching the anonymous
+ * error-tracking posture. Only events in ANONYMOUS_EVENTS are permitted, and
+ * their props must stay non-PII — this path bypasses the consent gate.
+ */
+export function captureAnonymousEvent(event: string, properties?: Record<string, unknown>): void {
+  try {
+    if (!initialized) return
+    if (!ANONYMOUS_EVENTS.has(event)) {
+      console.error(`[PostHog] captureAnonymousEvent rejected non-allowlisted event: ${event}`)
+      return
+    }
+    posthog.capture(event, properties)
+  } catch (error) {
+    console.error('[PostHog] Failed to capture anonymous event:', error)
   }
 }

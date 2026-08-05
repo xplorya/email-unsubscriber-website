@@ -1,6 +1,7 @@
 ---
 title: "How to recall or unsend an email"
 date: "2026-07-02"
+updated: "2026-08-05"
 excerpt: "Gmail's Undo Send cancels a message before it leaves. Outlook's recall only works inside one organization and often fails. Here is what actually works."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -10,6 +11,17 @@ coverAlt: "Flat vector illustration of a cream envelope reeled back mid-flight b
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to unsend an email in Gmail"
+  steps:
+    - name: "Watch the bottom-left corner"
+      text: "Right after you send, Gmail shows a Message sent bar with Undo and View message. The default cancellation window is five seconds, so the bar disappears fast and you have to catch the mistake quickly."
+    - name: "Click Undo"
+      text: "Click Undo before the timer runs out. Gmail cancels the send and reopens the message as a draft. The recipient never sees anything, because the message was never delivered in the first place."
+    - name: "Resend or discard"
+      text: "Correct the typo, add the attachment, or change the recipient, then send again. Throw the draft away instead if you decided against the message entirely."
+    - name: "Widen the window before you need it"
+      text: "Open Settings, click See all settings, stay on the General tab, and set the Undo Send send cancellation period to 30 seconds. Scroll to the bottom and click Save Changes, or the setting will not stick."
 faq:
   - question: "Can you unsend an email after it has been sent?"
     answer: "Only within a short window, and only in some cases. Gmail and Outlook.com hold a message for a few seconds after you press Send, so an Undo button can cancel it before it leaves. Outlook's recall tries to delete a message that already arrived, but it works only inside one Microsoft 365 organization. Once a message reaches an outside provider, nothing pulls it back."

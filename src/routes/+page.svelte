@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte'
-  import { SITE_URL } from '$lib/utilities/constants'
+  import { SITE_URL, PRICE } from '$lib/utilities/constants'
   import { captureEvent } from '$lib/utilities/posthog'
   import Hero from '$lib/components/sections/Hero.svelte'
   import HowItWorks from '$lib/components/sections/HowItWorks.svelte'
@@ -27,8 +27,9 @@
     description: pageDescription,
     offers: {
       '@type': 'Offer',
-      price: '2.99',
-      priceCurrency: 'EUR',
+      url: `${SITE_URL}/pricing`,
+      price: PRICE.amount,
+      priceCurrency: PRICE.currency,
       availability: 'https://schema.org/InStock'
     },
     publisher: { '@id': `${SITE_URL}#organization` }

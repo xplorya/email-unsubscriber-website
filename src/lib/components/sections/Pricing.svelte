@@ -1,9 +1,14 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
   import { loadGsap, prefersReducedMotion, revealHeading } from '$lib/utilities/gsap-utils'
-  import { APP_URL } from '$lib/utilities/constants'
+  import { APP_URL, PRICE } from '$lib/utilities/constants'
   import { icons } from '$lib/icons'
   import StepConnector from '$lib/components/StepConnector.svelte'
+
+  // `h1` on the standalone /pricing route, `h2` as a homepage section.
+  let { headingTag = 'h2' }: { headingTag?: 'h1' | 'h2' } = $props()
+
+  const headingClass = 'text-3xl sm:text-4xl font-bold text-center text-(--color-text)'
 
   const referralSteps = [
     {
@@ -25,10 +30,6 @@
       icon: icons.wallet
     }
   ] as const
-
-  /** Placeholder price — update with the real value */
-  const PRICE = '€2.99'
-  const PRICE_USD = '$3.49'
 
   const ourPricingProposition = [
     {
@@ -124,9 +125,11 @@
 
 <section id="pricing" class="section-fade-top bg-(--color-bg-secondary) py-16 sm:py-20 lg:py-24 px-4 sm:px-6 lg:px-8">
   <div class="max-w-7xl mx-auto">
-    <h2 use:revealHeading class="text-3xl sm:text-4xl font-bold text-center text-(--color-text)">
-      Pricing
-    </h2>
+    {#if headingTag === 'h1'}
+      <h1 use:revealHeading class={headingClass}>Pricing</h1>
+    {:else}
+      <h2 use:revealHeading class={headingClass}>Pricing</h2>
+    {/if}
     <p class="mt-4 text-center text-(--color-text-secondary) text-lg max-w-2xl mx-auto">
       It doesn't get any simpler.
     </p>
@@ -139,13 +142,13 @@
       <div bind:this={cardWrapperEl} class="relative z-10 max-w-md">
         <div class="card-elevated rounded-2xl border-2 border-(--color-border) border-t-4 border-t-(--color-accent) p-8 sm:p-10 text-center" style="background: linear-gradient(to bottom, var(--color-accent-gradient-from), var(--color-bg))">
           <p class="text-5xl sm:text-6xl font-bold text-(--color-text)">
-            {PRICE}
+            {PRICE.display}
           </p>
           <p class="mt-2 text-lg font-medium text-(--color-accent-text)">
             One-Off Payment
           </p>
           <p class="mt-4 text-(--color-text-secondary)">
-            One price. Full Access for 30 days. Unlimited usage. No strings attached.
+            One price. Full Access for {PRICE.accessDays} days. Unlimited usage. No strings attached.
           </p>
 
           <a

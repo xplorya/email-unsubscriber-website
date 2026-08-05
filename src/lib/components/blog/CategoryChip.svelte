@@ -3,32 +3,67 @@
     label: string
     count?: number
     active?: boolean
+    /** Renders the chip as a crawlable link to the category hub instead of a button. */
+    href?: string
+    /** Link chips only. `page` on hub pages, `true` for the in-place filter on /blog. */
+    ariaCurrent?: 'page' | 'true'
     onclick?: () => void
   }
 
-  let { label, count, active = false, onclick }: Props = $props()
+  let { label, count, active = false, href, ariaCurrent = 'true', onclick }: Props = $props()
+
+  const base =
+    'chip inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] sm:min-h-0 rounded-full border text-sm font-medium whitespace-nowrap transition-[background,color,border-color,box-shadow,transform] duration-150 focus:outline-none no-underline'
+
+  // A link chip with an `onclick` filters in place when JS is running; without
+  // JS — or on a modifier/middle click — the browser follows it to the hub.
+  function handleLinkClick(event: MouseEvent) {
+    if (!onclick) return
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return
+    event.preventDefault()
+    onclick()
+  }
 </script>
 
-<button
-  type="button"
-  {onclick}
-  aria-pressed={active}
-  class="chip inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[44px] sm:min-h-0 rounded-full border text-sm font-medium whitespace-nowrap transition-[background,color,border-color,box-shadow,transform] duration-150 focus:outline-none"
-  class:chip-active={active}
-  class:chip-idle={!active}
->
+{#snippet body()}
   <span>{label}</span>
   {#if count !== undefined}
-    <span
-      class="count-badge text-[0.7rem] px-1.5 py-[1px] rounded-full font-medium"
-      class:active
-    >
+    <span class="count-badge text-[0.7rem] px-1.5 py-[1px] rounded-full font-medium" class:active>
       {count}
     </span>
   {/if}
-</button>
+{/snippet}
+
+{#if href}
+  <a
+    {href}
+    onclick={handleLinkClick}
+    aria-current={active ? ariaCurrent : undefined}
+    class={base}
+    class:chip-active={active}
+    class:chip-idle={!active}
+  >
+    {@render body()}
+  </a>
+{:else}
+  <button
+    type="button"
+    {onclick}
+    aria-pressed={active}
+    class={base}
+    class:chip-active={active}
+    class:chip-idle={!active}
+  >
+    {@render body()}
+  </button>
+{/if}
 
 <style>
+  .chip {
+    color: inherit;
+    text-decoration: none;
+  }
+
   .chip-idle {
     background: transparent;
     border-color: var(--color-border);

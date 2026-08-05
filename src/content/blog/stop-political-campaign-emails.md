@@ -1,6 +1,7 @@
 ---
 title: "How to stop political campaign texts and emails"
 date: "2026-06-30"
+updated: "2026-08-05"
 excerpt: "Political email escapes CAN-SPAM and many mass texts sidestep the TCPA, so opt-outs are voluntary. Here is the practical playbook that makes them stop."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -10,6 +11,17 @@ coverAlt: "Flat vector illustration of a smartphone sending a STOP reply that si
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to stop political campaign emails"
+  steps:
+    - name: "Click the unsubscribe link if there is one"
+      text: "Most campaigns include one voluntarily, and honoring it is the fastest clean exit when they do. Political email sits outside CAN-SPAM, so no law requires the link or sets a deadline for acting on it."
+    - name: "Mark the message as spam"
+      text: "In Gmail or Outlook, reporting spam trains the filter to divert similar senders before they reach you. This is the tool that does the real work when the email carries no unsubscribe link at all."
+    - name: "Build a filter"
+      text: "Create a rule that sends any future mail from that address straight to trash. A filter runs on your own account rather than the sender's, so it works even on committees that never offer an opt-out."
+    - name: "Check the preference page"
+      text: "Some campaign platforms run several lists at once, so a manage-preferences screen can switch off more than a single unsubscribe link would. Look for that link before you assume one click covered everything."
 faq:
   - question: "How do I stop political campaign texts?"
     answer: "Reply STOP to the message. The FCC treats STOP, QUIT, END, REVOKE, OPT-OUT, CANCEL, and UNSUBSCRIBE as valid opt-outs, and most legitimate campaigns honor them. If texts keep coming, forward them to 7726 so your carrier can flag the sender, block the number on your phone, and file a complaint at fcc.gov/complaints. A new number from the same campaign may still reach you."
@@ -76,13 +88,17 @@ No. CAN-SPAM regulates only commercial email. The [FTC's CAN-SPAM compliance gui
 
 The consequence is concrete. A political campaign is not legally required to include an unsubscribe link, and it is not bound by the 10-business-day deadline that a retailer must meet. The link you often see in campaign email is there by choice, not by mandate. When a committee honors it, you are relying on their good practice, not on the FTC.
 
-One edge case flips this. If a message's main purpose is selling merchandise, a campaign store pushing hats and shirts for example, that email can qualify as commercial and pull CAN-SPAM back into play. For the wider map of how these rules differ by region, and how the EU treats political mail more strictly, see [unsubscribe laws by country](/blog/unsubscribe-laws-by-country).
+One edge case flips this. If a message's main purpose is selling merchandise, a campaign store pushing hats and shirts for example, that email can qualify as commercial and pull CAN-SPAM back into play.
+
+Other rules still reach campaign email, just not the ones you want. The [FEC requires a disclaimer](https://www.fec.gov/help-candidates-and-committees/advertising-and-disclaimers/) on any run of more than 500 substantially similar emails sent by a political committee, so a mass fundraising blast has to identify who paid for it. That line tells you which committee actually owns the list, which is the name to filter on.
+
+Cross the Atlantic and the balance flips. The [ICO's guidance for UK voters](https://ico.org.uk/for-the-public/your-data-and-elections/political-campaigning-practices-direct-marketing/) says a party, candidate, or referendum campaigner may email or text you only where you consented to that kind of contact, and must give you an easy way to opt out of every message. For the wider map of how these rules differ by region, see [unsubscribe laws by country](/blog/unsubscribe-laws-by-country).
 
 ## Do political text messages violate the TCPA?
 
 Often they do not, because of how the messages are sent. The TCPA requires your prior express consent before a business texts your cell phone using an autodialer or a prerecorded voice. Campaigns learned to route around that requirement.
 
-The workaround is peer-to-peer texting. A campaign loads a voter file, writes a script, and pays people to click send for each recipient one at a time. The FCC has said that a platform requiring a person to manually send each individual message is not an autodialer, so the consent rule does not attach. The Supreme Court narrowed the definition further in its [2021 Facebook v. Duguid decision](https://www.oyez.org/cases/2020/19-511), which held that an autodialer must use a random or sequential number generator. Political texts target a curated list of real voters, so they escape on that ground too.
+The workaround is peer-to-peer texting. A campaign loads a voter file, writes a script, and pays people to click send for each recipient one at a time. The [FCC's guidance for voters](https://www.fcc.gov/consumers/guides/political-campaign-robocalls-and-robotexts-rules) draws the line in two sentences: "Political text messages sent to a mobile phone using an autodialer require the called party's prior express consent. Messages sent manually can be sent without prior consent." The Supreme Court narrowed the definition further in [Facebook v. Duguid](https://www.supremecourt.gov/opinions/20pdf/19-511_p86b.pdf), decided April 1, 2021, which held that an autodialer must use a random or sequential number generator. Political texts target a curated list of real voters, so they escape on that ground too.
 
 The result is a gray area rather than a clear violation. A text blasted by a genuine autodialer without consent breaks the TCPA. A text a worker sent by hand from a voter list usually does not, even though it lands in your pocket looking identical.
 
@@ -90,11 +106,11 @@ The result is a gray area rather than a clear violation. A text blasted by a gen
 
 Work through these steps in order. Each one narrows the flow, and the first one handles most reputable senders on its own.
 
-1. **Reply STOP.** The FCC recognizes STOP, QUIT, END, REVOKE, OPT-OUT, CANCEL, and UNSUBSCRIBE as valid opt-out words. Send one and a compliant campaign stops texting that number.
+1. **Reply STOP.** The FCC's 2024 robocall rule names [stop, quit, end, revoke, opt out, cancel, and unsubscribe](https://www.federalregister.gov/documents/2024/03/05/2024-04587/strengthening-the-ability-of-consumers-to-stop-robocalls) as words that count as a reasonable revocation of consent on their own. Send one and a compliant campaign stops texting that number.
 2. **Do not engage otherwise.** Replying "who is this" or "wrong number" tells the sender a real person reads the line, which can invite more. STOP is the only reply worth sending.
 3. **Forward the text to 7726.** Those digits spell SPAM. Your carrier uses the report to identify and filter abusive senders across its network.
 4. **Block the number.** Blocking stops that specific sender regardless of whether they honor opt-outs, though a new number can still reach you.
-5. **File an FCC complaint.** For senders who ignore a STOP, submit an informal complaint at fcc.gov/complaints with dates, the sending number, and screenshots.
+5. **File an FCC complaint.** For senders who ignore a STOP, submit an informal complaint at the [FCC complaint center](https://consumercomplaints.fcc.gov/) with dates, the sending number, and screenshots.
 
 After this sequence, the honest campaigns drop off quickly and the persistent ones become easier to block and report. Expect a trickle from new numbers, since a fresh sending line costs a campaign almost nothing.
 
@@ -117,9 +133,9 @@ That sharing is where a browser opt-out signal helps at the margin. It will not 
 
 ## Can I report or take legal action if they will not stop?
 
-You have real channels, though they favor the SMS side. Forward stubborn texts to 7726 and file at fcc.gov/complaints, which forwards your report to the sender, who then has 30 days to respond. For a text sent with an autodialer or prerecorded voice without consent, the TCPA lets you sue for $500 per message, or up to $1,500 if the violation was willful. Peer-to-peer texts sent by hand usually fall outside that hook, so they are far harder to pursue.
+You have real channels, though they favor the SMS side. Forward stubborn texts to 7726 and file at the FCC complaint center. Set your expectations at the door: the FCC states that it [does not resolve individual unwanted-call or text complaints](https://consumercomplaints.fcc.gov/hc/en-us/articles/115002234203-Consumer-Complaint-Center-FAQ) and instead uses them to inform policy and as the basis of enforcement actions against senders breaking its rules. For a text sent with an autodialer or prerecorded voice without consent, [47 U.S.C. 227(b)(3)](https://www.law.cornell.edu/uscode/text/47/227) lets you sue for $500 per message, and a court may treble that to $1,500 for a willful or knowing violation. Peer-to-peer texts sent by hand usually fall outside that hook, so they are far harder to pursue.
 
-Two limits are worth knowing up front. The National Do Not Call Registry does not cover political calls or texts, a point the [FCC's own guidance on campaign calls and texts](https://www.fcc.gov/rules-political-campaign-calls-and-texts) confirms, so registering your number does nothing against them. And the FCC's 2024 order (FCC 24-24) that requires senders to [honor a revocation within 10 business days](https://www.fcc.gov/document/tcpa-rules-revoking-consent-unwanted-robocallsrobotexts), with the core rule effective April 11, 2025, applies to messages that needed consent in the first place. For the manual texts that never needed it, honoring your STOP stays a matter of the sender's own policy.
+Two limits are worth knowing up front. The National Do Not Call Registry does not cover political calls or texts, a point the [FCC's own guidance on campaign calls and texts](https://www.fcc.gov/consumers/guides/political-campaign-robocalls-and-robotexts-rules) confirms, so registering your number does nothing against them. And the FCC's 2024 robocall order, which requires callers to honor a revocation "within a reasonable time from the date that the request is made, not to exceed 10 business days," [took effect on April 11, 2025](https://www.federalregister.gov/documents/2024/10/11/2024-23605/strengthening-the-ability-of-consumers-to-stop-robocalls) and applies to messages that needed consent in the first place. For the manual texts that never needed it, honoring your STOP stays a matter of the sender's own policy.
 
 ## Where an unsubscribe tool helps, and where it does not
 

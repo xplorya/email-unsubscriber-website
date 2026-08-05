@@ -1,6 +1,7 @@
 ---
 title: "What happens if you click a phishing link?"
 date: "2026-07-04"
+updated: "2026-08-05"
 excerpt: "Clicking a phishing link rarely hands over your account by itself. What you do next decides whether it stays that way. Here is the first-response checklist."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -86,8 +87,8 @@ Work through these in order. Most people only need the first step and the last o
 2. **Disconnect if a download started.** If a file began downloading or a page pushed an installer at you, turn on airplane mode or pull the Wi-Fi. Cutting the connection stops malware from calling home or pulling down a second stage while you sort out the device.
 3. **Change any password you typed, from a device you trust.** Use a phone or computer you did not click from and have scanned for malware. Google, Microsoft, and the FTC all warn that a keylogger on the affected device steals your new password the moment you type it. Start with your email password, since your inbox resets everything else.
 4. **Turn on two-factor authentication.** With a second factor set, a stolen password alone no longer opens the account. This is the single most useful thing you can do after a credential slip.
-5. **Scan the device.** Run a full scan with reputable security software, not a quick one, and remove anything it flags. Do this while offline if a download ran.
-6. **Report the phishing message.** Use Report phishing in your email app, then report the scam to the FTC.
+5. **Scan the device.** Run a full scan with reputable security software, not a quick one, and remove anything it flags. Do this while offline if a download ran. The UK's National Cyber Security Centre gives the [same first instruction](https://www.ncsc.gov.uk/collection/phishing-scams/what-to-do) for anyone who opened a suspicious link or installed something it offered: open your antivirus software and run a full scan.
+6. **Report the phishing message.** Use Report phishing in your email app, then report the scam to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/).
 
 Done in that order, you close the credential door and the malware door before either one becomes a real problem.
 
@@ -97,7 +98,7 @@ This is the case that rewards speed, so move now. The attacker may try your stol
 
 Change the password on the real site first, from a device you trust. If you used that same password anywhere else, change it there too, because attackers assume you reused it and check. Turn on two-factor authentication while you are in the settings. Then watch the account for sign-ins you do not recognize, new forwarding rules, or filters you did not create, which are the footprints of someone who got in and wants to stay. Our guide to spotting whether [your email account is hacked](/blog/is-my-email-hacked) walks through that cleanup in full, including the hidden forwarding rules a password change does not remove.
 
-If you entered card details, call your bank or card issuer and tell them the number may be compromised. They can watch for fraud or reissue the card. If you handed over other personal information, such as a Social Security number, the FTC's IdentityTheft.gov gives a tailored recovery plan for what you lost.
+If you entered card details, call your bank or card issuer and tell them the number may be compromised. They can watch for fraud or reissue the card. If you handed over other personal information, such as a Social Security number, the FTC's [IdentityTheft.gov](https://www.identitytheft.gov/) gives a tailored recovery plan for what you lost.
 
 ## What if a file downloaded or a page told me to install something?
 
@@ -109,7 +110,7 @@ Disconnect the device from the internet first. Then run a full antivirus or anti
 
 Report it in two places: your email provider and the authorities. Both make the next attempt less likely to land, for you and for other people.
 
-In your email app, use Report phishing or Report spam rather than just deleting the message. That trains your provider's filter and pulls copies out of other inboxes. In the United States, report the scam to the FTC at ReportFraud.ftc.gov, and if you gave out personal information, use IdentityTheft.gov for step-by-step recovery. [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing), the U.S. cyber agency, also asks people to forward phishing messages so it can track and disrupt the campaigns behind them. Reporting takes a minute and it is the part most people skip.
+In your email app, use Report phishing or Report spam rather than just deleting the message. That trains your provider's filter and pulls copies out of other inboxes. In the United States, report the scam to the FTC at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/), and if you gave out personal information, use [IdentityTheft.gov](https://www.identitytheft.gov/) for step-by-step recovery. [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing), the U.S. cyber agency, also asks people to forward phishing messages so it can track and disrupt the campaigns behind them. In the UK, the National Cyber Security Centre runs its own [scam-email reporting service](https://www.ncsc.gov.uk/collection/phishing-scams/report-scam-email) and publishes the forwarding address there. Reporting takes a minute and it is the part most people skip.
 
 ## How worried should I be if I only clicked and typed nothing?
 
@@ -122,6 +123,8 @@ Do two small things anyway. Keep an eye on the accounts that matter for a week o
 Fewer messages to judge means fewer chances to click the wrong one. Every list you are on is another envelope you have to sort real from fake each morning, and modern phishing reads clean, with correct spelling and your real name, so the old giveaways no longer help. Our guide to [spotting AI phishing emails](/blog/ai-phishing-emails) covers what to check instead, starting with the sender's real address and where a link actually points.
 
 Shrinking the pile is the slow, dull part, and every footer link you open by hand is one more roll of the dice. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inside your own browser, lists every subscription sender, and fires the real one-click unsubscribe wherever a sender supports it, which keeps you off footer landing pages entirely. The scan runs on your device, and we never read, analyze, or monetize your email content. It is not a spam filter and it will not undo a phishing click, but a smaller inbox is a smaller target.
+
+If you have just been phished, connecting anything new to your inbox deserves scrutiny, so here is what to check on ours rather than take on trust. We request read-only scopes, so the app cannot send or delete mail. We store no refresh token, so access ends with your session instead of persisting until you revoke it. The email access token is never sent to or through our backend, and the service that performs that exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). The [security page](/security) covers the rest.
 
 ## The takeaway
 

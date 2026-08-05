@@ -1,6 +1,7 @@
 ---
 title: "The unsubscribe confirmation email scam"
 date: "2026-07-03"
+updated: "2026-08-05"
 excerpt: "An unsolicited 'you've been unsubscribed' email is bait. Here's why the confirmation click is the trap, and what to do instead of clicking it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -62,21 +63,25 @@ An email lands in your inbox: "You have been unsubscribed. Click here to confirm
 
 Because a spammer sent it to you on purpose, not because a list actually removed you. A legitimate confirmation only ever follows an action you took a moment earlier. You clicked unsubscribe, so the sender confirms it. When a confirmation arrives with no action behind it, the sequence is backwards, and that reversal is the tell.
 
-The scam works by borrowing the shape of a routine message. You have seen real "you're unsubscribed" pages before, so the wording feels familiar and safe. The attacker counts on that familiarity to carry you past the one odd detail, which is that you never started this. Security writers at BleepingComputer flagged the pattern back in a [2019 report](https://www.bleepingcomputer.com/news/security/beware-of-emails-asking-you-to-confirm-your-unsubscribe-request/) on emails that simply say "Please confirm your Unsubscribe" with no indication of what you are unsubscribing from. The blank subject is not sloppiness. It is the design.
+The scam works by borrowing the shape of a routine message. You have seen real "you're unsubscribed" pages before, so the wording feels familiar and safe. The attacker counts on that familiarity to carry you past the one odd detail, which is that you never started this. Lawrence Abrams at BleepingComputer flagged the pattern in an [August 2019 report](https://www.bleepingcomputer.com/news/security/beware-of-emails-asking-you-to-confirm-your-unsubscribe-request/) on emails that simply say "Please confirm your Unsubscribe" with no indication of what you are unsubscribing from. The blank subject is not sloppiness. It is the design.
+
+The FTC names the same move in its consumer guidance on [recognizing phishing](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams): these messages tell a story to trick you into clicking a link or opening an attachment. A removal you never requested is a short, cheap story, and it costs the sender nothing to tell it a million times.
 
 ## Why is the confirmation email itself the trap?
 
 Because the sender does not care whether you get "removed." The sender cares whether you click, and the click is the product. Two things happen the moment you do, and they can happen at the same time.
 
-First, the click confirms your address is live. Spammers blast messages at millions of guessed and scraped addresses, and most of those never load. When you interact with one, you tell the sender a real person reads this inbox on a real device. According to BleepingComputer's write-up, that confirmed address gets added to lists of active accounts that are resold for higher-value scams. Your reward for confirming the unsubscribe is more mail, not less.
+First, the click confirms your address is live. Spammers blast messages at millions of guessed and scraped addresses, and most of those never load. When you interact with one, you tell the sender a real person reads this inbox on a real device. According to BleepingComputer's write-up, that confirmed address gets added to lists of active accounts that are resold for higher-value scams. Google documents the same tactic from the receiving side: its [Gmail help page on spam warnings](https://support.google.com/mail/answer/1366858) explains that spammers send emails with no content at all to work out which addresses are real. Your reward for confirming the unsubscribe is more mail, not less.
 
-Second, the confirm button can lead somewhere hostile. It may load a cloned login page that harvests your password, or a fake "verify you are human" prompt that talks you into installing malware yourself. A [2025 DNSFilter analysis reported by *The Wall Street Journal*](https://www.wsj.com/tech/cybersecurity/unsubscribe-email-security-38b40abf) found that roughly 1 in 644 unsubscribe links leads to a malicious site. The destination behind a fake confirmation button is where that risk lives. We take that page apart in [how phishing hides behind fake unsubscribe links](/blog/fake-unsubscribe-link-phishing).
+Second, the confirm button can lead somewhere hostile. It may load a cloned login page that harvests your password, or a fake "verify you are human" prompt that talks you into installing malware yourself. A [2025 DNSFilter analysis reported by *The Wall Street Journal*](https://www.wsj.com/tech/cybersecurity/unsubscribe-email-security-38b40abf) found that roughly 1 in 644 unsubscribe links leads to a malicious site. The destination behind a fake confirmation button is where that risk lives, and we take that page apart in [how phishing hides behind fake unsubscribe links](/blog/fake-unsubscribe-link-phishing). The category is not a fringe one either. The FBI's [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) counted 191,561 phishing and spoofing complaints across email, text, and phone, more than any other crime type the Internet Crime Complaint Center tracked that year.
 
 ## Does a legitimate unsubscribe ever send a confirmation you have to click?
 
 No. This is the single cleanest way to separate the real thing from the fake. When a legitimate unsubscribe finishes, the work is already done, so nothing you receive afterward needs a second click to complete it.
 
-The most common modern unsubscribe is silent. When you tap the Unsubscribe button your mail app shows at the top of a message, your client sends a quiet request straight to the sender under the RFC 8058 one-click standard. No web page opens, and no confirmation email comes back. Some senders that still use an old-style web form show a plain "you have been removed" page after you submit, and a few send a short courtesy note by email. In every honest case, the removal already happened. The message tells you it is done. It does not ask you to act again to make it true.
+The most common modern unsubscribe is silent. When you tap the Unsubscribe button your mail app shows at the top of a message, your client sends a quiet request straight to the sender under the one-click standard. [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html), the 2017 specification behind that button, states that the unsubscription "has to work without manual intervention, and in particular without requiring that software attempt to interpret the contents of a confirmation page." The standard leaves no room for a second click, because nobody is meant to be in the loop after the first one. Since 1 February 2024, [Google's sender guidelines](https://support.google.com/a/answer/81126) have required anyone sending more than 5,000 messages a day to Gmail accounts to support that one-click unsubscribe on marketing mail, so the silent version is now the norm for large senders.
+
+Some senders that still use an old-style web form show a plain "you have been removed" page after you submit, and a few send a short courtesy note by email. In every honest case, the removal already happened. The message tells you it is done. It does not ask you to act again to make it true.
 
 Hold that rule up against the scam and the gap is obvious. A confirmation that demands one more click before your removal "takes effect" is not confirming anything. It is manufacturing a reason for you to click.
 
@@ -105,11 +110,11 @@ The bottom line: if a message arrived without you doing anything, hides what you
 
 ## What should I do when one lands in my inbox?
 
-Do less, not more. The safest response to a fake confirmation is the one that sends no signal back.
+Do less, not more. The safest response to a fake confirmation is the one that sends no signal back. CISA gives the same instruction in its [Recognize and Report Phishing](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) guidance for any message you suspect: report it with the report-spam button, then delete it without replying or clicking on any link, "including any 'unsubscribe' link".
 
 1. **Do not click the confirm button.** The click is the entire goal of the email. Denying it costs the attacker the confirmation and the possible phishing visit in one move.
 2. **Do not reply.** A reply is another way of proving a human reads the address. Legitimate bulk senders never process opt-outs through replies to a confirmation, so a message that asks you to reply is a scam by definition.
-3. **Mark it as spam.** Use your email client's "Report spam" or "Report phishing" option. That trains your provider's filter and pulls similar messages out of other inboxes, and it sends nothing back to the sender. You cannot be phished by a spam-marking action.
+3. **Mark it as spam.** Use your email client's "Report spam" or "Report phishing" option. In Gmail, it sits in the three-dot More menu next to Reply, and Google's page on [avoiding and reporting phishing](https://support.google.com/mail/answer/8253) walks through the steps. Reporting trains your provider's filter and pulls similar messages out of other inboxes, and it sends nothing back to the sender. You cannot be phished by a spam-marking action.
 4. **Block the sender if it repeats.** For an address that keeps trying, block it outright so future attempts never reach you.
 
 If you already clicked and only saw a page, close the tab and you are almost certainly fine. If you typed a password anywhere, change it now and turn on two-factor authentication. Our guide on [whether it is safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) covers the recovery steps in full.
@@ -119,6 +124,8 @@ If you already clicked and only saw a page, close the tab and you are almost cer
 Shrink the real inbox so the fakes stand out. When your inbox is buried under hundreds of genuine newsletters and promos, a fraudulent "you've been unsubscribed" email blends into the noise, and blending in is exactly what it needs. A clean inbox does the opposite. An unexpected confirmation in a quiet inbox looks wrong immediately.
 
 Clearing the legitimate clutter by hand is slow, and every footer link you open is one more small gamble. A tool that reads each sender's unsubscribe headers and fires the safe one-click request wherever it is supported keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest so you know which ones only offer an old-style link. The scan runs on your device, so your email content never reaches our servers, and you [pay once](/#pricing) instead of renting the cleanup.
+
+Handing your inbox to a cleanup tool deserves the same suspicion as the confirmation email, so check ours rather than trust it. The mailbox scopes are read-only, the email access token never travels to our backend, and we issue no refresh token, so the session expires in about an hour. Our [security page](/security) lists the ADA CASA Tier 2 validation and the FluidAttacks assessment, and the [auth service is open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) if you would rather read the code.
 
 ## The takeaway
 

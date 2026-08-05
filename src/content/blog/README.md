@@ -11,7 +11,7 @@
 ## Creating a new post — workflow
 
 1. `cd website/src/content/blog/`
-2. `cp hello-world.md my-new-slug.md` (easier than starting blank).
+2. `cp <any-recent-post>.md my-new-slug.md` (easier than starting blank).
 3. Update frontmatter (see schema below). `title`, `date`, `excerpt`, `categories` are required.
 4. Write body in standard markdown.
 5. **Update the `cover-generation-prompt` HTML comment block** at the top of the post (sits between the frontmatter and the body — see "Cover generation prompt block" below). Only the `Subject:` line changes per post; the rest is the locked style block from `website/.design/DESIGN.md` §14.10. Copy the whole block into your image generator, save the output as `website/static/blog/covers/my-new-slug.webp` (WebP preferred; PNG OK), and reference it in frontmatter as `cover: "/blog/covers/my-new-slug.webp"`. **Also write a `coverAlt:`** — one sentence describing what's actually drawn in the image, not the post topic. It drives `<img alt>`, `og:image:alt`, `twitter:image:alt`, and the JSON-LD `image.description` for SEO / GEO / accessibility. See the "coverAlt" section below.
@@ -22,6 +22,7 @@
 ---
 title: "My post title"                  # REQUIRED. Shown as <h1> and in og:title.
 date: "2026-04-20"                      # REQUIRED. ISO YYYY-MM-DD. Drives sort order.
+updated: "2026-07-14"                   # Optional. ISO YYYY-MM-DD. See §updated.
 excerpt: "One-sentence summary."        # REQUIRED. Shown on cards + og:description.
 author: "Email Unsubscriber Team"       # Optional. Defaults to team name.
 categories: ["Privacy"]                 # REQUIRED. ≥1. First is the primary.
@@ -31,6 +32,11 @@ coverAlt: "Flat vector illustration of …"  # Optional but STRONGLY recommended
 featured: false                         # Optional. Marks as the listing hero.
 draft: false                            # Optional. true = excluded from build.
 readiness: "Ready for review"           # Optional but recommended.
+howto:                                  # Optional. Renders a visible step list + HowTo JSON-LD. See §HowTo schema.
+  name: "How to stop Shein marketing emails"
+  steps:
+    - name: "Open any Shein email"
+      text: "Plain-text step, 20-60 words, derived from the post body."
 faq:                                    # Optional. Renders a visible FAQ section + FAQPage JSON-LD. See §FAQ schema.
   - question: "A real question a reader would type?"
     answer: "Plain-text answer, 40-80 words, derived from the post body."
@@ -81,6 +87,50 @@ Rules:
 - **`answer`** — **plain text only** (no markdown, no links, no HTML). It's rendered verbatim in the page and in JSON-LD; markdown would show as literal characters and break the JSON-LD text match. **40-80 words.** Long enough to stand alone, short enough to quote.
 - **Derive answers strictly from the post body.** The FAQ is a recap. Never introduce a claim, statistic, or citation that isn't already supported in the article.
 - **No duplicate questions** — the accordion keys on the question string.
+
+## `updated:` (freshness signal)
+
+Optional. ISO `YYYY-MM-DD`. Set it **only when you actually revise a published post** — new data, corrected claim, reworked section. Never set it on a new post, and never bump it for a typo fix.
+
+When present it drives four things:
+
+| Consumer | Effect |
+|---|---|
+| `Article` JSON-LD `dateModified` | The signal AI answer engines weight most for recency. Falls back to `date` when `updated` is absent, so the field is always emitted. |
+| `<meta property="article:modified_time">` | Social + crawler metadata. Same fallback. |
+| Post hero | Renders a visible `Updated <date>` line — but only when `updated` differs from `date`. |
+| `sitemap.xml` `<lastmod>` | `updated ?? date`. Also rolls up: a category hub's `<lastmod>` is the newest stamp among its posts. |
+
+Rules:
+
+- **`updated` must be ≥ `date`.** An earlier date is nonsense and will render a confusing hero line.
+- **`date` never changes.** Sort order, the URL, and `datePublished` all stay pinned to the original publish date.
+- **Don't backfill it across the archive.** A site where every post claims the same recent modification date reads as automated and devalues the signal. Set it post by post, as revisions actually happen.
+
+## HowTo schema (`howto:` frontmatter)
+
+Optional. When present, the post renders a visible numbered step list above the FAQ **and** emits `HowTo` JSON-LD alongside the `Article` JSON-LD. Both are built from the same `howto:` block, so the visible text and the structured data always match.
+
+```yaml
+howto:
+  name: "How to stop Shein marketing emails"   # Optional. Defaults to the post title.
+  steps:
+    - name: "Open any Shein email"
+      text: "Find a recent Shein message and scroll to the footer, where the unsubscribe link sits below the address block."
+    - name: "Use the one-click unsubscribe"
+      text: "Gmail and Outlook show a native Unsubscribe control next to the sender name whenever the sender supports the one-click header."
+    # ...3-8 steps total
+```
+
+Rules:
+
+- **Only add it to genuinely procedural posts.** If the article isn't "here is how you do X", skip the block. A HowTo on an explainer is noise.
+- **3-8 steps.** Fewer than 3 isn't a procedure; more than 8 means the post should be split.
+- **`name`** — short and imperative ("Open the sender's email", not "Opening emails"). Doubles as the visible step heading and JSON-LD `HowToStep.name`.
+- **`text`** — **plain text only** (no markdown, no links, no HTML). Rendered verbatim on the page and in JSON-LD. **20-60 words**, self-contained enough to follow without the surrounding prose.
+- **Derive steps strictly from the post body**, same as the FAQ. The step list is a summary of what the article already explains, never new instructions.
+
+Why bother when Google retired HowTo rich results in 2023: this block is aimed at ChatGPT, Perplexity, and Claude, which lift ordered steps out of structured data far more reliably than out of prose. The visible list is also the fastest path for a reader who just wants the procedure.
 
 ## Quick Answer styling
 
@@ -166,6 +216,7 @@ Every post embeds a `cover-generation-prompt` HTML comment block between the fro
 - [ ] **Title** is short + literal. No clickbait, no capitalized "Our", "The Ultimate", etc.
 - [ ] **Excerpt** is one sentence, ≤160 chars — shows on cards + used verbatim as `og:description`.
 - [ ] **Categories** chosen from existing set (`Privacy & Safety`, `Your Rights`, `Guides`, `Tools`, `Your Inbox`, `Behind the Scenes`, `AI & I`, `Product`, `Changelog`, `News`). Add a new one only if posts across ≥2 future pieces would share it. First entry = primary (drives the card badge + related-post matching), so pick it deliberately.
+    - Every category with at least one post also gets a crawlable hub page at `/blog/category/<slug>`. Slugs are declared explicitly in `src/lib/blog/categories.ts` — adding a new category means adding an entry there (slug + intro + meta description) or the category will filter on `/blog` but get no hub.
     - Categories mirror the content-strategy clusters (`docs/content-strategy/topic-backlog.md`): A→`Privacy & Safety`, B→`Your Rights`, C+D→`Guides`, E→`Tools`, F→`Your Inbox`, G→`Behind the Scenes`, H→`AI & I` (H3, a deliverability-news item, is `News`), I→`Privacy & Safety`/`Your Inbox`, J→`Privacy & Safety`, K→`Your Inbox`.
     - `AI & I` = how AI (Gemini in Gmail, Apple Intelligence, generative marketing AI) changes the reader's own inbox experience. Reader-first "what this means for me" framing, never marketer-advice.
     - `News` = milestones, compliance wins, PR-worthy announcements (keep these short; link to deep-dive blog post when the topic has substance).

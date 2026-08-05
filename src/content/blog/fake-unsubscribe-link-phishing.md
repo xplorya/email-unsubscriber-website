@@ -1,6 +1,7 @@
 ---
 title: "Fake unsubscribe links: how phishing hides behind opt-out pages"
 date: "2026-06-03"
+updated: "2026-08-05"
 excerpt: "A fake unsubscribe page mimics a sender's opt-out to steal your password. Here's how the scam is built, how to spot the page, and what to do if you clicked."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -92,7 +93,7 @@ Read the page, not the promise. Five signals separate a real opt-out from a trap
 
 - **The domain does not match the sender.** Read the address bar. If the email claims to be from your bank but the page lives at `secure-verify-mailer.xyz`, walk away. Lookalike domains swap a letter or bolt on extra words (`paypal-account-support.com`).
 - **The page asks for a password.** A genuine unsubscribe confirms one thing, that you want out. It never needs you to log in. A login box on an unsubscribe page is the single loudest warning sign.
-- **The page asks for payment or personal details.** Card numbers, your address, your date of birth. None of it belongs in an opt-out. Under U.S. law a sender cannot demand any of it to unsubscribe you.
+- **The page asks for payment or personal details.** Card numbers, your address, your date of birth. None of it belongs in an opt-out. The [FTC's CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) is explicit that a sender may not charge a fee or require any personally identifying information beyond an email address to honor an opt-out.
 - **Something tries to download.** An unsubscribe click should never hand you a file or an "update." Do not open or run anything a page pushes at you.
 - **The tone is urgent or threatening.** "Your account will be suspended in 24 hours." Real unsubscribe flows are calm and dull. Manufactured panic is a manipulation, not a deadline.
 
@@ -106,7 +107,7 @@ Move fast, and how far you go depends on what you typed.
 2. **Change any password you entered.** If you typed a password, change it on the real site now, and change it anywhere you reused the same one. Attackers try stolen passwords across many services within minutes.
 3. **Turn on two-factor authentication.** With 2FA active, a stolen password alone cannot open the account. This is the single most useful thing you can do after a credential slip.
 4. **Scan your device if a download ran.** If you downloaded or ran anything the page offered, run a full antivirus scan and watch for unexpected behavior.
-5. **Report the message as phishing.** Use the "Report phishing" or "Report spam" option in your email client. That trains your provider's filter and pulls similar messages out of other people's inboxes.
+5. **Report the message as phishing.** Use the "Report phishing" or "Report spam" option in your email client. That trains your provider's filter and pulls similar messages out of other people's inboxes. [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing), the U.S. cyber agency, also asks people to forward phishing messages onward so it can track the campaigns behind them.
 
 Done in order, these steps shut the door before a harvested password becomes a hijacked account.
 
@@ -114,13 +115,13 @@ Done in order, these steps shut the door before a harvested password becomes a h
 
 Because there is no page to fake. A native [one-click unsubscribe](/blog/what-is-one-click-unsubscribe) is the button your email app shows at the top of a message, next to the sender's name. When you tap it, your client sends a quiet request straight to the sender under the RFC 8058 standard. No browser tab opens. No landing page loads.
 
-That single difference removes the entire phishing surface. A fake unsubscribe scam depends on getting you onto a web page it controls. The top-bar button never leaves your inbox, so there is nothing for an attacker to imitate. RFC 8058 also requires the message to carry a valid DKIM signature, a cryptographic proof of who sent it, which is why genuine one-click buttons almost never appear on spam. The footer link in the message body carries none of that protection, and it is exactly where fake opt-outs live.
+That single difference removes the entire phishing surface. A fake unsubscribe scam depends on getting you onto a web page it controls. The top-bar button never leaves your inbox, so there is nothing for an attacker to imitate. [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058) also requires the message to carry a valid DKIM signature covering the `List-Unsubscribe` and `List-Unsubscribe-Post` headers, a cryptographic proof of who sent it, which is why genuine one-click buttons almost never appear on spam. The footer link in the message body carries none of that protection, and it is exactly where fake opt-outs live.
 
 ## How do you avoid fake unsubscribe pages for good?
 
 Build two habits and you sidestep nearly every trap. First, prefer your email app's top-bar unsubscribe button over any link buried in the footer. Second, when a message is from a stranger or already sitting in spam, [mark it as spam](/blog/unsubscribe-vs-mark-as-spam) instead of clicking anything. You cannot be phished by a spam-marking action.
 
-When years of subscriptions have piled up, clicking through them one at a time is slow, and every footer link you open is another small roll of the dice. A tool that reads the unsubscribe headers and fires the safe RFC 8058 request for every sender that supports it keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest with a caution note so you know which ones only offer an old-style link. The scan runs on your device, so your email content never reaches our servers.
+When years of subscriptions have piled up, clicking through them one at a time is slow, and every footer link you open is another small roll of the dice. A tool that reads the unsubscribe headers and fires the safe RFC 8058 request for every sender that supports it keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest with a caution note so you know which ones only offer an old-style link. It requests read-only access, so it cannot send or delete mail, and the scan runs on your device, so your email content never reaches our servers. Handing inbox access to any app is its own decision, so the [security page](/security) sets out what we can and cannot see, and the service that handles the sign-in token is [open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) if you would rather read it than believe it.
 
 ## The takeaway
 

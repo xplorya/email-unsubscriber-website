@@ -1,6 +1,7 @@
 ---
 title: "Why unsubscribing can get you more spam (and when it won't)"
 date: "2026-06-10"
+updated: "2026-08-05"
 excerpt: "Unsubscribing from junk can confirm your address is live and bring more spam. Here's when it backfires, when it's safe, and how to tell before you click."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -82,7 +83,7 @@ That is why the flood after unsubscribing from junk usually looks new rather tha
 
 Unsubscribing is safe and effective when you recognize the sender and can remember signing up. The newsletter from a shop you ordered from, the app that mails a weekly digest, the airline you hold an account with: these are legitimate senders running real lists, and the unsubscribe link does exactly what it says.
 
-The law backs you here. Under the U.S. [CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), a commercial sender must honor your opt-out within 10 business days, and it cannot charge a fee or make you log in to leave. [The FTC's own guidance](https://consumer.ftc.gov/how-get-less-spam-your-email) is to opt out of unwanted marketing from real companies, then report any that keeps mailing you past that window at ReportFraud.ftc.gov. A few more messages in the days right after you click are normal processing, not a broken button.
+The law backs you here. Under the U.S. [CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), a commercial sender must honor your opt-out within 10 business days, and it cannot charge a fee or make you log in to leave. [The FTC's own guidance](https://consumer.ftc.gov/how-get-less-spam-your-email) is to opt out of unwanted marketing from real companies, then report any that keeps mailing you past that window at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/). A few more messages in the days right after you click are normal processing, not a broken button.
 
 ## How do I tell a real sender from a spammer before I click?
 
@@ -106,11 +107,11 @@ Blocking stops the messages from reaching you whether or not the sender ever car
 
 ## Why doesn't the top-bar unsubscribe button carry this risk?
 
-Because there is no footer link and no page to load. The unsubscribe button your email app shows at the top of a message, next to the sender's name, is backed by the RFC 8058 [one-click standard](/blog/what-is-one-click-unsubscribe). Tapping it sends a quiet, structured request straight to the sender's endpoint. No browser tab opens, so an attacker has nothing to imitate.
+Because there is no footer link and no page to load. The unsubscribe button your email app shows at the top of a message, next to the sender's name, is backed by the [one-click standard](/blog/what-is-one-click-unsubscribe) defined in [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058). Tapping it sends a quiet, structured request straight to the sender's endpoint. No browser tab opens, so an attacker has nothing to imitate.
 
-That button also almost never appears on real spam, because RFC 8058 requires the message to carry a valid DKIM signature, a cryptographic proof of who actually sent it. Genuine bulk senders sign their mail. Spammers spoofing a brand usually cannot. So when your client offers the top-bar button, you are looking at a sender that already cleared a bar most junk never reaches.
+That button also almost never appears on real spam, because RFC 8058 states that the `List-Unsubscribe` and `List-Unsubscribe-Post` headers "MUST be covered by the signature" of a valid DKIM-Signature header field, a cryptographic proof of who actually sent it. Genuine bulk senders sign their mail, and Google's [email sender guidelines](https://support.google.com/a/answer/81126) have required it of anyone sending 5,000 messages a day to Gmail since February 2024. Spammers spoofing a brand usually cannot. So when your client offers the top-bar button, you are looking at a sender that already cleared a bar most junk never reaches.
 
-When years of subscriptions have piled up, checking each footer link by hand is slow, and every one you open is another small roll of the dice. [Email Unsubscriber](/) reads the unsubscribe headers for every sender in your Gmail or Outlook and fires the safe one-click request wherever the sender supports it, so you stay off landing pages entirely. The scan runs in your own browser and your email content never reaches our servers, and a "still emailing" filter flags the senders who ignore you so you know exactly which ones to block. You can [run it on your own inbox](https://app.email-unsubscriber.com) and review the full list before you touch a thing.
+When years of subscriptions have piled up, checking each footer link by hand is slow, and every one you open is another small roll of the dice. [Email Unsubscriber](/) reads the unsubscribe headers for every sender in your Gmail or Outlook and fires the safe one-click request wherever the sender supports it, so you stay off landing pages entirely. It asks for read-only access, so it cannot send or delete mail, the scan runs in your own browser so your email content never reaches our servers, and a "still emailing" filter flags the senders who ignore you so you know exactly which ones to block. The [security page](/security) explains the rest, down to why the email access token never passes through our backend. You can [run it on your own inbox](https://app.email-unsubscriber.com) and review the full list before you touch a thing.
 
 ## The takeaway
 

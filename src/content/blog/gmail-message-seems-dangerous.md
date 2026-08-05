@@ -1,6 +1,7 @@
 ---
 title: "Why Gmail says \"this message seems dangerous\""
 date: "2026-07-02"
+updated: "2026-08-05"
 excerpt: "Gmail's red \"this message seems dangerous\" banner means it scored the mail as likely phishing. Here is what triggers it, what the colors mean, and what to do."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -64,11 +65,11 @@ You open an email and a red bar is sitting across the top of it: *This message s
 
 It means Gmail's automated filters classified the message as high-risk and put a red banner in front of the content to slow you down. The warning is a score, not a verdict. Gmail did not read the message and prove it is a scam. It added up danger signals, the total crossed a threshold, and the banner is the result.
 
-Those filters catch an enormous amount. According to [Google's Safety Center](https://safety.google/products/gmail/), Gmail blocks more than 99.9% of spam, phishing, and malware before it reaches you. The banner appears in the sliver that gets through the automated blocks but still looks risky enough to flag. So the warning is Gmail telling you it is not confident enough to filter the message out entirely, but not comfortable letting it through silently either.
+Those filters catch an enormous amount. According to [Google's Safety Center](https://safety.google/products/gmail/), Gmail blocks more than 99.9% of spam, phishing, and malware before it reaches you. The pressure on that filter is real. The FBI's [2025 Internet Crime Report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf) logged 191,561 phishing and spoofing complaints across email, text, and phone, more than any other crime type the Internet Crime Complaint Center tracked that year. The banner appears in the sliver that gets through the automated blocks but still looks risky enough to flag. So the warning is Gmail telling you it is not confident enough to filter the message out entirely, but not comfortable letting it through silently either.
 
 ## What do the different Gmail warning colors mean?
 
-The color signals how worried Gmail is. Red is the strongest warning, yellow is a caution, and a red question mark where the sender's photo should be is a quieter nudge to check who sent the mail. As of 2026, the mapping looks like this.
+The color signals how worried Gmail is. Red is the strongest warning, yellow is a caution, and a red question mark where the sender's photo should be is a quieter nudge to check who sent the mail. Google's [Gmail help page on spam warnings](https://support.google.com/mail/answer/1366858) sorts them by what its filters could not settle: an address that "looks very similar to the email address of a known sender", a message that "may be a trick to get you to share personal information", or a sender Gmail "can't confirm". As of 2026, the mapping looks like this.
 
 | What you see | Rough severity | What Gmail is telling you |
 |---|---|---|
@@ -82,14 +83,14 @@ Gmail sometimes uses the header "Be careful with this message" on more than one 
 
 Several signals stack up, and the red banner appears when enough of them land at once. No single one is usually enough on its own.
 
-- **Failed authentication.** The sender's domain does not pass SPF, DKIM, or DMARC, so Gmail cannot prove the mail is really from who it claims. Our guide to [SPF, DKIM, and DMARC](/blog/spf-dkim-dmarc-explained) explains what those checks are and why a gap in them makes any message look suspect.
+- **Failed authentication.** The sender's domain does not pass SPF, DKIM, or DMARC, so Gmail cannot prove the mail is really from who it claims. Since 1 February 2024, [Google's sender guidelines](https://support.google.com/a/answer/81126) have told every sender to set up SPF or DKIM, and required senders of more than 5,000 messages a day to Gmail accounts to run all three. Google's [sender guidelines FAQ](https://support.google.com/a/answer/14229414) says it began ramping up enforcement on non-compliant traffic in November 2025, so a sender who skipped the setup now stands out more than before. Our guide to [SPF, DKIM, and DMARC](/blog/spf-dkim-dmarc-explained) explains what those checks are and why a gap in them makes any message look suspect.
 - **Spoofing or a lookalike sender.** The address impersonates a known contact or brand, sometimes with a swapped character like a zero for the letter O, or a display name that hides a different real address.
 - **Reports from other recipients.** When many people mark similar messages as phishing, Gmail generalizes and flags the pattern for everyone who receives it.
 - **A suspicious link.** The message points to a domain on a blocklist, a redirect chain, or a page that does not match the sender it claims to be.
 - **A risky attachment.** Certain file types, or files Gmail associates with malware, raise the score sharply.
 - **Pressure and credential prompts.** Urgent deadlines, threats to close your account, and requests for a password or payment are classic phishing shapes, and Gmail weighs them.
 
-The polished writing of a modern scam does not lower any of these signals, which is why a warning can sit on top of an email that reads perfectly. We cover that shift in [how to spot AI phishing emails](/blog/ai-phishing-emails), where the grammar is clean but the plumbing underneath still gives the sender away.
+The polished writing of a modern scam does not lower any of these signals, which is why a warning can sit on top of an email that reads perfectly. CISA makes the same point in its [Recognize and Report Phishing](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) guidance: poor grammar and misspellings used to be a common sign, but in the era of AI some phishing emails now have perfect grammar and spelling, so you have to read the other signals instead. We cover that shift in [how to spot AI phishing emails](/blog/ai-phishing-emails), where the grammar is clean but the plumbing underneath still gives the sender away.
 
 ## Is a flagged message always dangerous?
 
@@ -104,10 +105,10 @@ So read the banner as a question, not an answer. Gmail is asking you to confirm 
 Treat the message as hostile until you have verified otherwise, then follow these steps in order.
 
 1. **Do not click, download, or reply.** [Google's own advice](https://support.google.com/mail/answer/8253) is to avoid clicking links, downloading attachments, or entering personal information when you see a warning. Start there.
-2. **Read the real sender address.** Tap or click the display name to reveal the actual email address behind it, then read the domain one character at a time. A bank warning from `secure-alerts@paypa1-team.com` is not from your bank.
+2. **Read the real sender address.** Tap or click the display name to reveal the actual email address behind it, then read the domain one character at a time. A bank warning from `secure-alerts@paypa1-team.com` is not from your bank. The FTC's [guide to recognizing phishing](https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams) adds the rule that settles most of these: a real company will not email or text you a link to update your payment information.
 3. **Verify out of band if it matters.** If the message claims to be from a company or a person you deal with, look up their real number or website yourself and confirm there. Do not trust any contact detail printed inside a flagged message.
 4. **Report it as phishing.** Open the message, click the three-dot More menu next to Reply, and choose Report phishing. That alerts Google and moves the message to spam.
-5. **Only click Looks safe if you are certain.** If you have confirmed the sender and the warning is a false positive, use the banner's Looks safe option or Report not phishing. This also teaches Gmail to judge similar mail better next time.
+5. **Only click Looks safe if you are certain.** If you have confirmed the sender and the warning is a false positive, use the banner's Looks safe option or Report not phishing. Google documents that pair on its help page for the ["This message could be a scam" warning](https://support.google.com/mail/answer/1074268), where Looks safe dismisses the banner and Report this suspicious message flags the account as possibly compromised. Either choice teaches Gmail to judge similar mail better next time.
 
 The outcome you want is simple. A real threat gets reported and removed, and a wrongly flagged message gets confirmed and cleared, without you ever typing a password into a page you reached from the email.
 
@@ -123,7 +124,9 @@ Usually the sender never fully set up authentication, so Gmail hedges every mess
 
 There is a second cause worth naming. Some of the mail that keeps getting flagged is graymail: newsletters and promotions you technically opted into and now never open. Gmail sees the low engagement, grows suspicious of the sender, and starts hedging. If you no longer read that sender, the clean fix is not to train Gmail to trust a borderline source. It is to leave the list, so the mail stops arriving at all.
 
-Doing that across years of signups is the tedious part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inside your own browser, lists every subscription sender in one place, and fires the real one-click unsubscribe wherever a sender supports it. It is not a spam filter and it does not scan your mail for phishing. It shrinks the pile of borderline senders you have to keep judging every morning. The scan runs on your device, and we never read, analyze, or monetize your email content.
+Doing that across years of signups is the tedious part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook inside your own browser, lists every subscription sender in one place, and fires the real one-click unsubscribe wherever a sender supports it. It is not a spam filter and it does not scan your mail for phishing. It shrinks the pile of borderline senders you have to keep judging every morning. The scan runs on your device, and we never read, analyze, or monetize your email content.
+
+An article about not trusting things in your inbox should hold itself to the same test. The mailbox scopes are read-only, the email access token never reaches our backend, and no refresh token is issued, so the session expires in about an hour. Our [security page](/security) carries the ADA CASA Tier 2 validation and the FluidAttacks assessment behind that.
 
 ## The takeaway
 

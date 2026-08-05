@@ -1,6 +1,7 @@
 ---
 title: "How to stop YouTube notification emails"
 date: "2026-07-03"
+updated: "2026-08-05"
 excerpt: "Turn off YouTube email notifications at the source. Open Settings, Notifications on youtube.com and switch off the Email notifications Permission toggle."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -10,6 +11,19 @@ coverAlt: "Flat vector illustration of a cream settings card with a large master
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to turn off YouTube email notifications"
+  steps:
+    - name: "Open YouTube settings"
+      text: "Sign in to youtube.com, click your profile picture in the top-right corner, then choose Settings. The signed-in address youtube.com/account_notifications opens the same page directly if you would rather skip the menu."
+    - name: "Go to Notifications"
+      text: "In the left menu, click Notifications. The page splits into general push settings and an Email notifications section lower down, and only the second one governs what lands in your inbox."
+    - name: "Turn off the Permission toggle"
+      text: "In the Email notifications section, find the master switch labeled 'Send me emails about my YouTube activity and updates I requested' and turn it off. That one toggle flips every optional category off together."
+    - name: "Or clear categories one by one"
+      text: "Under Your preferences, leave the master toggle on and switch off only the categories you dislike, such as recommended videos, channel activity, or product updates, while keeping comment replies if you still want them."
+    - name: "Check your Google Account preferences"
+      text: "If promotional YouTube mail keeps arriving after every YouTube toggle is off, open your Google Account, click Data & privacy, and under 'Emails from Google services' click Manage email preferences. Same account, different panel."
 faq:
   - question: "How do I stop YouTube from sending me emails?"
     answer: "Change YouTube's own notification settings rather than deleting each email. On youtube.com, click your profile picture, choose Settings, then Notifications. Scroll to the Email notifications section and turn off the Permission toggle labeled Send me emails about my YouTube activity and updates I requested. That single switch silences every optional email category at once. Security and legal emails still arrive."
@@ -20,9 +34,9 @@ faq:
   - question: "Why did YouTube stop sending new video upload emails?"
     answer: "YouTube discontinued the per-upload subscription emails in August 2020. According to the company, reported by Social Media Today in 2020, fewer than 0.1 percent of those notification emails were ever opened, so it moved new-video alerts to app push and the Subscriptions feed. That is why most YouTube email today is channel activity, comment replies, recommendations, and digests, not upload alerts."
   - question: "Why do I still get YouTube emails after turning them off?"
-    answer: "Usually the change has not propagated yet, or you switched off one category and left another on. A few queued emails can also land in the hours after you save. If the message is an account, security, or legal notice, no setting controls it. Some YouTube marketing also ties to your Google Account, so check there if promotional mail continues."
+    answer: "Usually the change has not propagated yet, or you switched off one category and left another on. A few queued emails can also land in the hours after you save, and Gmail warns that it can take a few days for a sender to process an unsubscribe. If the message is an account, security, or legal notice, no setting controls it. For Google-wide marketing, open your Google Account, then Data and privacy, then Manage email preferences."
   - question: "Which YouTube emails can you never turn off?"
-    answer: "Account, security, legal, and privacy emails. Password resets, sign-in alerts from new devices, two-step verification codes, terms-of-service updates, and privacy notices arrive regardless of your toggles because they protect your account. This floor is deliberate and matches the carve-out every major service keeps. Everything else in the Email notifications section is optional and yours to switch off."
+    answer: "Account, security, legal, and privacy emails. Password resets, sign-in alerts from new devices, two-step verification codes, terms-of-service updates, and privacy notices arrive regardless of your toggles because they protect your account. Google states it sends some service announcements you cannot opt out of, and the FTC's CAN-SPAM guidance exempts transactional mail from the opt-out requirement. Everything else in the Email notifications section is optional and yours to switch off."
   - question: "How do I stop YouTube emails on my phone?"
     answer: "The YouTube app's Notifications screen mainly controls push alerts, not email. To change email preferences, open youtube.com in a mobile browser, sign in, and go to Settings, then Notifications, then the Email notifications section. Turn off the Permission toggle there. The change syncs to your account, so email stops on every device signed in to the same profile."
 ---
@@ -74,7 +88,7 @@ That makes YouTube mail a clear case of [graymail](/blog/what-is-graymail), the 
 Open your YouTube notification settings and switch off the Email notifications permission. YouTube keeps every optional email under one section, so you can quiet the whole stream without opening a single message. As of 2026 the desktop path looks like this, though YouTube reshuffles these labels from time to time:
 
 1. **Open Settings.** Sign in to youtube.com, click your **profile picture** in the top-right corner, then choose **Settings**.
-2. **Go to Notifications.** In the left menu, click **Notifications**. The page splits into general (push) settings and an **Email notifications** section lower down.
+2. **Go to Notifications.** In the left menu, click **Notifications**. The page splits into general (push) settings and an **Email notifications** section lower down. YouTube's [guide to managing notifications](https://support.google.com/youtube/answer/3382248) describes the same two blocks: under General you pick mobile and desktop alerts, and under Email notifications you choose which emails you want.
 3. **Turn off the Permission toggle.** In the Email notifications section, find the master switch labeled **"Send me emails about my YouTube activity and updates I requested"** and turn it off. That one toggle flips every optional category off together.
 4. **Or turn off categories one by one.** Under **Your preferences**, leave the master toggle on and switch off only the categories you dislike, such as recommendations or channel activity, while keeping the ones you want.
 
@@ -103,11 +117,15 @@ Open youtube.com in your phone's browser, sign in, and follow the same path: **S
 
 YouTube is a Google product, so a slice of its mail is governed by your broader Google Account rather than the YouTube notifications page. General product updates, creator announcements, and marketing-style emails can trace back to the account-level communication preferences Google keeps for all its services. If promotional YouTube mail keeps arriving after you clear every YouTube toggle, that is the place to check next.
 
-The quickest way to catch these is the email itself. Every optional YouTube email carries an **Unsubscribe** link in its footer, and it opts you out of that specific type without touching the rest. Many mail apps also read the unsubscribe header YouTube attaches and show their own control at the top of the message, which our guide on [unsubscribing without opening an email](/blog/unsubscribe-without-opening-email) walks through. Either click lands you at the right off switch faster than digging through two settings screens.
+Google documents the route in its help page on [managing emails from Google services](https://support.google.com/accounts/answer/12979594): open your Google Account, click **Data & privacy** on the left, and under "Emails from Google services" click **Manage email preferences**. Same account, different panel from YouTube's.
+
+The quickest way to catch these is the email itself. Every optional YouTube email carries an **Unsubscribe** link in its footer, and YouTube's own help page says that link lets you unsubscribe from certain types of email or from all emails from YouTube. Many mail apps also read the `List-Unsubscribe` header YouTube attaches and show their own control at the top of the message, which our guide on [unsubscribing without opening an email](/blog/unsubscribe-without-opening-email) walks through. That control follows [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html), the 2017 standard behind one-click unsubscribe, which [Google's own sender guidelines](https://support.google.com/a/answer/81126) have required of every 5,000-a-day bulk sender since February 2024. Either click lands you at the right off switch faster than digging through two settings screens.
 
 ## Which YouTube emails can you never turn off?
 
-Account, security, legal, and privacy emails ignore your preferences on purpose. Password resets, sign-in alerts from a new device, two-step verification codes, terms-of-service updates, and privacy notices arrive no matter how many toggles you flip, because they protect your account rather than promote activity. That is normal, it is legal, and it is the same carve-out every major service keeps.
+Account, security, legal, and privacy emails ignore your preferences on purpose. Password resets, sign-in alerts from a new device, two-step verification codes, terms-of-service updates, and privacy notices arrive no matter how many toggles you flip, because they protect your account rather than promote activity. Google says as much on its email-preferences help page: it sends some emails, like service announcements, that you cannot opt out of.
+
+The law backs that up. The [FTC's CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) treats a message as transactional or relationship mail when its primary purpose is confirming a transaction, giving warranty or security information, or notifying you of a change to your account, and those messages sit outside most of the Act, including the opt-out requirement. It is the same carve-out every major service keeps.
 
 Do not try to defeat these with a filter or a block. The senders behind them, addresses in the `youtube.com` and `google.com` families, are the ones you want reaching you the moment something changes on your account. Everything else in the Email notifications section is optional and yours to silence.
 
@@ -115,13 +133,15 @@ Do not try to defeat these with a filter or a block. The senders behind them, ad
 
 Three reasons cover almost every case. The setting has not propagated yet, and a few already-queued emails land in the hours after you save. You turned off one category and left another on, so the recommendations stop while the comment replies keep coming. Or the message is an account, security, or Google Account marketing email that the YouTube page alone does not control.
 
-If a specific YouTube address keeps mailing you past all of that, treat it like any stubborn sender and cut it off at your end. Blocking the sender or filtering it into a folder stops the mail from reaching your inbox even when a source toggle misbehaves, and our guide on [how to block an email sender](/blog/how-to-block-email-sender) covers the few taps for Gmail, Outlook, and Apple Mail. Keep block as a last resort here, since it can also hide the security alerts you want, so reach for it only after the settings route fails.
+Give it a couple of days before you decide it failed. Gmail's own help on [managing your subscriptions](https://support.google.com/mail/answer/15621070) warns that "it can take a few days for the sender to unsubscribe you," and Google's [sender guidelines FAQ](https://support.google.com/a/answer/14229414) asks any bulk sender to fulfill an unsubscribe request within 48 hours.
+
+If a specific YouTube address keeps mailing you past all of that, treat it like any stubborn sender and cut it off at your end. [Gmail Help](https://support.google.com/mail/answer/8151) explains that blocking a sender routes all their future mail to Spam, and Google notes on the subscriptions page that blocking does not unsubscribe you from the list. Filtering it into a folder works the same way, and our guide on [how to block an email sender](/blog/how-to-block-email-sender) covers the few taps for Gmail, Outlook, and Apple Mail. Keep block as a last resort here, since it can also hide the security alerts you want, so reach for it only after the settings route fails.
 
 ## What about the rest of your inbox?
 
 YouTube is one sender among dozens. Fixing its settings quiets a loud voice, and then the retailer newsletters, the abandoned-cart nudges, and the app updates you forgot you agreed to are still there. That refill is the pattern behind [why your inbox has more newsletters than it used to](/blog/why-your-inbox-has-more-newsletters): you clear the inbox, and it fills back up from senders you never audited in one place.
 
-Settings pages like YouTube's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or personal Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and you pay [once](/#pricing) rather than monthly. YouTube's own toggles are still the right fix for YouTube; the app is for everything without a settings page.
+Settings pages like YouTube's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. Rather than clearing them one sender at a time, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every subscription at once. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or personal Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and you pay [once](/#pricing) rather than monthly. YouTube's own toggles are still the right fix for YouTube; the app is for everything without a settings page.
 
 ## The takeaway
 

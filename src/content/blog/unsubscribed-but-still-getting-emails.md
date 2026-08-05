@@ -1,6 +1,7 @@
 ---
 title: "Unsubscribed but still getting emails? 7 reasons why (and fixes)"
 date: "2026-05-25"
+updated: "2026-08-05"
 excerpt: "You unsubscribed and the emails keep coming. Here are the seven reasons why you still get emails after unsubscribing, and the exact fix for each."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -14,7 +15,7 @@ faq:
   - question: "Why do I still get emails after I unsubscribed?"
     answer: "Usually one of seven reasons. The sender is inside its legal 10-business-day processing window, you left one of several lists it runs, the mail is transactional rather than marketing, the unsubscribe silently failed, the sender ignores opt-outs, you confirmed a live address to a spammer, or the mail comes from a different sender than you think."
   - question: "How long does it take to stop getting emails after unsubscribing?"
-    answer: "Up to 10 business days under the U.S. CAN-SPAM Act, which is roughly two weeks of legitimate continued sending after a clean unsubscribe. Large senders to Gmail and Yahoo have to move faster: since February 2024 both require bulk senders to honor an opt-out within 48 hours. Past those windows, continued email is a violation."
+    answer: "Up to 10 business days under the U.S. CAN-SPAM Act, which is roughly two weeks of legitimate continued sending after a clean unsubscribe. Big senders move faster. Google tells bulk senders to fulfill an unsubscribe within 48 hours, and Yahoo's Sender Hub tells its bulk senders to honor unsubscribes within 2 days. Past those windows, continued email is a violation."
   - question: "Why do I get more spam after unsubscribing?"
     answer: "Clicking unsubscribe inside a spam message can confirm that your address is live and monitored. Spammers ignore the request itself and instead promote your address to higher-value lists or resell it, so the volume goes up. For unrecognized junk, mark it as spam instead of clicking anything inside it."
   - question: "Do I still get receipts and order emails after I unsubscribe?"
@@ -76,7 +77,7 @@ Use this table to match what you're seeing to the likely cause and the next move
 
 A legitimate sender has up to 10 business days to process your request, so a few more emails right after you click are normal. That window comes from the U.S. [CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), which gives commercial senders 10 business days to honor an opt-out. Ten business days is close to two calendar weeks once you count weekends, and our guide to [how long a company can legally email you after you unsubscribe](/blog/how-long-after-unsubscribe-can-they-email-you) breaks down the exact business-day math.
 
-Big senders have to move faster. Since February 2024, Google and Yahoo require any bulk sender (more than 5,000 messages a day to their users) to honor a one-click unsubscribe within 48 hours, per [Google's sender guidelines](https://support.google.com/a/answer/14229414). So a major retailer that keeps mailing you two weeks later has blown past both clocks.
+Big senders have to move faster. Since February 1, 2024, [Google's sender guidelines](https://support.google.com/a/answer/81126) have required anyone sending more than 5,000 messages a day to Gmail accounts to put one-click unsubscribe in every marketing message. Google's companion FAQ [sets the turnaround at 48 hours](https://support.google.com/a/answer/14229414) and lists "unsubscribe requests aren't honored within 48 hours" as a reason a sender loses Gmail delivery support. [Yahoo's Sender Hub](https://senders.yahooinc.com/best-practices/) says the same thing in five words: honor unsubscribes within 2 days. So a major retailer still mailing you two weeks later has blown past every clock in the room.
 
 What to do: write down the date you clicked. If the emails stop within the window, the system worked. If they don't, you've moved from a grace period into a violation, and the later sections apply.
 
@@ -90,7 +91,7 @@ What to do: look for a "manage preferences" or "email settings" link instead of 
 
 Order confirmations, shipping updates, password resets, and account statements keep coming because they are transactional mail, and unsubscribing was never meant to stop them. CAN-SPAM treats a message by its primary purpose. If that purpose is facilitating a transaction or updating you on one, the sender does not have to offer an opt-out at all.
 
-There is one exception worth checking. If a "receipt" is mostly a wall of recommended products with an order number buried at the bottom, its primary purpose is commercial, and the law says it must carry a working unsubscribe. When a promotional email hides behind a transactional label, you can treat it as marketing and opt out.
+There is one exception worth checking. If a "receipt" is mostly a wall of recommended products with an order number buried at the bottom, its primary purpose is commercial, and the law says it must carry a working unsubscribe. The FTC's rule spells out the test: under [16 CFR 316.3](https://www.law.cornell.edu/cfr/text/16/316.3), a mixed message counts as commercial if the subject line reads like an ad, or if the transactional part does not appear at the beginning of the body. When a promotional email hides behind a transactional label, you can treat it as marketing and opt out.
 
 What to do: for genuine receipts, nothing. You agreed to those when you bought something. For promo mail wearing a receipt costume, use the unsubscribe it's legally required to include.
 
@@ -98,17 +99,17 @@ What to do: for genuine receipts, nothing. You agreed to those when you bought s
 
 Sometimes the request just fails. A sender pushes a broken update, the unsubscribe page errors out, or the confirmation step quietly doesn't register, and you walk away thinking you're off the list when you never left it. This is less common than the other causes, but it happens, and there's no confirmation email to tell you it failed.
 
-What to do: use your email client's own unsubscribe button, the one that shows up at the top of the message next to the sender's name, not the link buried in the footer. That button is backed by the [one-click unsubscribe standard](/blog/what-is-one-click-unsubscribe) and sends a structured request straight to the sender, which is harder to break than a web form. If that isn't available, retry the footer link and screenshot the confirmation page in case you need it later.
+What to do: use your email client's own unsubscribe button, the one that shows up at the top of the message next to the sender's name, not the link buried in the footer. That button is backed by the [one-click unsubscribe standard](/blog/what-is-one-click-unsubscribe), [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html), published in January 2017. Your mail client posts a short request straight to the address in the sender's `List-Unsubscribe` header. No web form sits in the middle, so there is less to break. If that isn't available, retry the footer link and screenshot the confirmation page in case you need it later.
 
 ## What if the sender just ignores my unsubscribe request?
 
 Some senders receive your opt-out and keep mailing anyway. Once you're past the 10-business-day window and you've confirmed you left every list, a sender that's still emailing you is non-compliant, and no amount of re-clicking fixes a company that has decided not to listen.
 
-What to do: block the sender at your email provider. Every major provider supports per-sender or per-domain blocking, and it stops the messages regardless of whether the sender ever honors your request. Then, if you can identify the sender, report it. The FTC (U.S.) and national Data Protection Authorities (EU) build cases from accumulated complaints. Our guide to [your rights when unsubscribe doesn't stop the emails](/blog/your-rights-when-unsubscribe-fails) covers the reporting steps, the evidence to keep, and the penalties senders actually pay.
+What to do: block the sender at your email provider. Gmail keeps the control next to the Reply arrow: open the message, click **More**, then [Block "sender"](https://support.google.com/mail/answer/8151), and everything from that address goes to Spam from then on. Every major provider has an equivalent, and it stops the messages regardless of whether the sender ever honors your request. Then, if you can identify the sender, report it. The FTC (U.S.) and national Data Protection Authorities (EU) build cases from accumulated complaints. Our guide to [your rights when unsubscribe doesn't stop the emails](/blog/your-rights-when-unsubscribe-fails) covers the reporting steps, the evidence to keep, and the penalties senders actually pay.
 
 ## Why did I get more emails after I unsubscribed?
 
-Clicking unsubscribe inside a spam message can backfire, because the click tells the spammer your address is live and someone reads it. Real spammers were never going to honor the request. They treat the unsubscribe link as a tripwire: click it, and your address gets promoted to a higher-value list or resold, which is why the flood gets worse instead of better.
+Clicking unsubscribe inside a spam message can backfire, because the click tells the spammer your address is live and someone reads it. [CISA says it plainly](https://www.cisa.gov/news-events/news/reducing-spam): clicking a link in a spam message confirms your address is valid, and an unsubscribe option in junk mail "is often just a method for collecting valid addresses that are then targeted for other spam." Real spammers were never going to honor the request. They treat the unsubscribe link as a tripwire: click it, and your address gets promoted to a higher-value list or resold, which is why the flood gets worse instead of better.
 
 What to do: for anything you don't recognize, mark it as spam rather than clicking anything inside it. Marking as spam sends no signal back to the sender, and it trains your provider's filter to catch similar mail. Save the unsubscribe link for senders you actually recognize. Our guide to [whether it's safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) breaks down how to tell a safe link from a trap in about 30 seconds.
 
@@ -120,7 +121,7 @@ What to do: if you can't reconstruct how you ended up on the list and the sender
 
 ## What if one specific store keeps emailing no matter what?
 
-A few senders are worse than the rest, and you already know their names. Fast-fashion and marketplace apps like Temu and Shein mail several times a day, run a stack of overlapping lists, and often re-add your address after a purchase or an app update. Leaving one campaign barely dents the flow.
+A few senders are worse than the rest, and you already know their names. Fast-fashion and marketplace apps like Temu and Shein run a stack of overlapping lists and often re-add your address after a purchase or an app update. Leaving one campaign barely dents the flow.
 
 What to do: work the full preference center instead of the footer link, and clear every stream the sender exposes. If the account keeps re-adding you after you buy something, block the sending domain at your provider so new campaigns never reach the inbox. Our playbook for [stopping Temu and Shein emails for good](/blog/stop-temu-shein-emails) walks the per-sender steps for the worst repeat offenders. Once the new mail stops, [clearing the promotions already piled up in Gmail](/blog/delete-all-promotions-gmail) gets the backlog off your screen in one pass.
 
@@ -131,10 +132,10 @@ Work the escalation in order, and stop as soon as the emails do:
 1. **Wait the window.** Mark the date you clicked and give a legitimate sender its 10 business days.
 2. **Leave every list.** Open the preference center and clear all of the sender's streams, not just the one in the footer.
 3. **Use the native button.** Prefer your email client's top-bar unsubscribe over the link in the body.
-4. **Block the sender.** For anyone still mailing you past the window, block at the provider level so the messages stop reaching you.
-5. **Report the holdouts.** File with the FTC or your DPA, with headers and timestamps. Our [step-by-step guide to reporting a company that ignores your unsubscribe](/blog/how-to-report-a-company-that-ignores-unsubscribe) walks the filing process form by form, and the [rights guide](/blog/your-rights-when-unsubscribe-fails) covers the penalties senders actually pay.
+4. **Block the sender.** For anyone still mailing you past the window, block at the provider level so the messages stop reaching you. The FTC's own consumer advice is the same: [mark it as spam and block the address or the whole domain](https://consumer.ftc.gov/articles/how-get-less-spam-your-email).
+5. **Report the holdouts.** File at [reportfraud.ftc.gov](https://reportfraud.ftc.gov) or with your DPA, with headers and timestamps. Our [step-by-step guide to reporting a company that ignores your unsubscribe](/blog/how-to-report-a-company-that-ignores-unsubscribe) walks the filing process form by form, and the [rights guide](/blog/your-rights-when-unsubscribe-fails) covers the penalties senders actually pay.
 
-If you're doing this across years of accumulated senders, one at a time is a long afternoon. That's the job [Email Unsubscriber](/) was built for: it scans your Gmail or Outlook in your own browser, lists every subscription sender in one place, and sends real unsubscribe requests using the one-click standard where senders support it. Your email content never reaches our servers, and there's a "still emailing" filter that flags the senders who ignore you so you know exactly who to block. You can [try it on your own inbox](https://app.email-unsubscriber.com/) and see the full list before you do anything.
+If you're doing this across years of accumulated senders, one at a time is a long afternoon. Before you pick a tool, our roundup of the [best unsubscribe apps](/blog/best-unsubscribe-app) weighs them on price and data handling, and [whether unsubscribe apps are safe](/blog/are-email-unsubscribe-apps-safe) covers the access to check before you connect one. That's the job [Email Unsubscriber](/) was built for: it scans your Gmail or Outlook in your own browser, lists every subscription sender in one place, and sends real unsubscribe requests using the one-click standard where senders support it. Your email content never reaches our servers, and there's a "still emailing" filter that flags the senders who ignore you so you know exactly who to block. You can [try it on your own inbox](https://app.email-unsubscriber.com/) and see the full list before you do anything.
 
 ## The takeaway
 

@@ -53,3 +53,5 @@ User-agent: PetalBot
 Disallow: /
 
 Sitemap: https://email-unsubscriber.com/sitemap.xml
+
+# Agent-readable summary: https://email-unsubscriber.com/llms.txt

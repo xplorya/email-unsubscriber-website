@@ -1,6 +1,7 @@
 ---
 title: "Can opening an email give you a virus?"
 date: "2026-07-01"
+updated: "2026-08-05"
 excerpt: "In an updated mail app, opening an email almost never installs anything. The risk starts when you open an attachment, click a link, or enable macros."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -95,7 +96,7 @@ A few habits cover the rest:
 
 In rare cases, yes, and the reading pane counts as opening. A small class of attacks called zero-click exploits does not need you to click anything. A crafted message triggers a bug in the mail client's rendering engine the instant it is displayed, including in the preview pane, and runs code from there.
 
-These are real but uncommon, and they depend on an unpatched flaw. Microsoft patched one such Outlook vulnerability, CVE-2024-30103, in its June 2024 update. In its advisory, Microsoft flagged that "Preview Pane is an attack vector," meaning the message could execute as it rendered, with no click required ([SecurityWeek](https://www.securityweek.com/microsoft-patches-zero-click-outlook-vulnerability-that-could-soon-be-exploited/), June 2024). The vulnerability carried a CVSS severity score of 8.8.
+These are real but uncommon, and they depend on an unpatched flaw. Microsoft patched one such Outlook vulnerability, [CVE-2024-30103](https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2024-30103), in its June 2024 update. In its advisory, Microsoft flagged that "Preview Pane is an attack vector," meaning the message could execute as it rendered, with no click required. The vulnerability carried a CVSS severity score of 8.8, and the researchers at Morphisec who reported it argued it deserved a higher rating precisely because it needed no user interaction ([SecurityWeek](https://www.securityweek.com/microsoft-patches-zero-click-outlook-vulnerability-that-could-soon-be-exploited/), June 2024).
 
 The pattern to take from that is not fear, it is maintenance. Zero-click bugs are found, disclosed, and patched, usually fast. An updated mail client and operating system closes the window an attacker would need. If you keep your software current, the reading pane is not a live threat sitting in your inbox; it is a hole that gets filled before most people ever encounter it.
 
@@ -112,12 +113,12 @@ So the cost of opening unknown mail is not infection. It is visibility. You told
 Handle a suspicious message with a short, repeatable routine:
 
 1. **Do not touch anything inside it.** No links, no attachments, no reply, no "unsubscribe" on mail you do not recognize.
-2. **Turn off automatic image loading** for unknown senders. In Gmail, Settings, General, Images, choose "Ask before displaying external images." That blocks the tracking-pixel ping.
-3. **Report it as phishing or spam,** which protects you and trains your provider's filter, then delete it.
+2. **Turn off automatic image loading** for unknown senders. In Gmail, Settings, General, Images, choose "Ask before displaying external images," a setting [Google documents on its own help page](https://support.google.com/mail/answer/145919). That blocks the tracking-pixel ping.
+3. **Report it as phishing or spam,** which protects you and trains your provider's filter, then delete it. [CISA](https://www.cisa.gov/secure-our-world/recognize-and-report-phishing) asks people to forward phishing mail onward so it can track the campaign behind it.
 4. **Keep your mail app and operating system updated.** This is your only defense against the rare zero-click bug, and it is a real one.
-5. **If you already clicked or opened something,** change any password you may have typed and run a malware scan. Do not assume the worst from a plain open, but do act on a click.
+5. **If you already clicked or opened something,** change any password you may have typed and run a malware scan. The [FTC's guidance on phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams) is blunt about the scan: if you think a link or attachment downloaded harmful software, update your security software and run one. Do not assume the worst from a plain open, but do act on a click.
 
-The most durable fix is to have fewer risky messages arriving in the first place. Every marketing sender you clear out is one less attachment to misjudge and one less footer link to tap by mistake. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) scans your inbox in your browser and helps you unsubscribe for real, so the volume that trains you to click on autopilot shrinks. A smaller inbox is a smaller target.
+The most durable fix is to have fewer risky messages arriving in the first place. Every marketing sender you clear out is one less attachment to misjudge and one less footer link to tap by mistake. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) scans your inbox in your browser and helps you unsubscribe for real, so the volume that trains you to click on autopilot shrinks. It asks for read-only access, which means it cannot open an attachment, send mail as you, or delete anything, and the scan runs on your device rather than on our servers. The [security page](/security) lays that out in full. A smaller inbox is a smaller target.
 
 ## The bottom line
 

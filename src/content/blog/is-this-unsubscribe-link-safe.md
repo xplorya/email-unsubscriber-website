@@ -1,6 +1,7 @@
 ---
 title: "Is this unsubscribe link safe? A 60-second checklist"
 date: "2026-06-09"
+updated: "2026-08-05"
 excerpt: "You have one unsubscribe link in front of you and 60 seconds to decide. Three checks tell you whether to click it or mark the email as spam instead."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -74,6 +75,8 @@ Run these three checks in order. Each one takes about 20 seconds, and any single
 2. **Compare that domain to the sender (20 to 40 seconds).** Find the real domain in the address you just previewed and check it against the sender's From address. A newsletter from `nytimes.com` should point somewhere on `nytimes.com`, not `nytimes-mailer.xyz`. A mismatch ends the check here.
 3. **Refuse any request beyond confirmation (40 to 60 seconds).** A real opt-out asks for nothing but a yes. If the page or the email wants your password, your card, a download, or acts urgent and threatening, close it. None of that belongs in an unsubscribe.
 
+U.S. law backs that third check. The [FTC's CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) says a sender may not charge a fee, require any personally identifying information beyond an email address, or make you take any step other than sending a reply or visiting a single page to opt out. A login box on an unsubscribe page is therefore either non-compliant or fake.
+
 Pass all three and the link is almost certainly safe to click. Fail any one and you have your answer: leave the link alone and mark the message as spam.
 
 ## How do you read where an unsubscribe link actually goes?
@@ -105,21 +108,21 @@ Some emails do not earn the checklist, and running it on them wastes the minute 
 - **It impersonates a brand you use** but the tone, formatting, or address feels off from their usual mail.
 - **It demands a login, payment, or urgent action.** That is not a marketing email behaving normally.
 
-Marking as spam does two useful things at once. It teaches your provider's filter to catch similar messages, and it sends no signal back to the sender that a real person read the mail. You cannot be phished by a spam-marking action, which is why it is the safe default whenever the checklist would otherwise be a coin flip. Our [decision guide on unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam) walks through where each button belongs.
+Marking as spam does two useful things at once. It teaches your provider's filter to catch similar messages, and it sends no signal back to the sender that a real person read the mail. You cannot be phished by a spam-marking action, which is why it is the safe default whenever the checklist would otherwise be a coin flip. The [FTC's consumer guidance on getting less spam](https://consumer.ftc.gov/how-get-less-spam-your-email) gives the same instruction: mark it as junk, block the sender, and report it rather than engaging with the message. Our [decision guide on unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam) walks through where each button belongs.
 
 ## What can the checklist not tell you?
 
 The checklist confirms where a link goes, not whether the sender deserves your trust. A domain can match the From address perfectly and the sender can still be a low-grade list broker who treats your click as proof your address is worth reselling. Matching the domain rules out the phishing page. It does not rule out [the address-confirmation problem](/blog/more-spam-after-unsubscribing) on a sender you had no reason to trust in the first place.
 
-This is the reason strangers get marked as spam rather than checked. According to a DNSFilter analysis reported by *The Wall Street Journal* in 2025, roughly 1 in 644 unsubscribe links leads to a malicious site, and the FBI's Internet Crime Complaint Center logged 193,407 phishing and spoofing complaints in its [2024 annual report](https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf), the most of any crime category that year. The checklist shrinks your exposure to that traffic. It does not erase it. If you have already clicked something that turned out to be a fake page, our guide on [how fake unsubscribe links work](/blog/fake-unsubscribe-link-phishing) covers exactly what to do next.
+This is the reason strangers get marked as spam rather than checked. According to a DNSFilter analysis reported by [*The Wall Street Journal*](https://www.wsj.com/tech/cybersecurity/unsubscribe-email-security-38b40abf) in 2025, roughly 1 in 644 unsubscribe links leads to a malicious site, and the FBI's Internet Crime Complaint Center logged 193,407 phishing and spoofing complaints in its [2024 annual report](https://www.ic3.gov/AnnualReport/Reports/2024_IC3Report.pdf), the most of any crime category that year. The checklist shrinks your exposure to that traffic. It does not erase it. If you have already clicked something that turned out to be a fake page, our guide on [how fake unsubscribe links work](/blog/fake-unsubscribe-link-phishing) covers exactly what to do next.
 
 ## Is there a way to skip the check every time?
 
-Yes. Use the Unsubscribe button your mail app shows at the top of the message, near the sender's name, rather than the link buried in the footer. That top button never opens a web page. When you tap it, your email client sends a quiet request straight to the sender under the RFC 8058 one-click standard, so there is no destination to inspect and no page for an attacker to fake.
+Yes. Use the Unsubscribe button your mail app shows at the top of the message, near the sender's name, rather than the link buried in the footer. That top button never opens a web page. When you tap it, your email client sends a quiet request straight to the sender under the one-click standard defined in [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058), so there is no destination to inspect and no page for an attacker to fake.
 
-Gmail and Yahoo have required this one-click header from bulk senders who mail more than 5,000 messages a day to their users since February 2024, so the top button now appears on most legitimate marketing mail. When it is there, prefer it. When it is missing, the sender either lacks the volume to qualify or has not kept up with modern standards, and you fall back to the footer link and the checklist above. For the full mechanics, see our explainer on [what one-click unsubscribe does](/blog/what-is-one-click-unsubscribe).
+Gmail and Yahoo have required this one-click header from bulk senders since February 2024. Google's [email sender guidelines](https://support.google.com/a/answer/81126) put the threshold at 5,000 messages a day to Gmail accounts and apply it to marketing and subscribed mail, so the top button now appears on most legitimate marketing mail. When it is there, prefer it. When it is missing, the sender either lacks the volume to qualify or has not kept up with modern standards, and you fall back to the footer link and the checklist above. For the full mechanics, see our explainer on [what one-click unsubscribe does](/blog/what-is-one-click-unsubscribe).
 
-Running that judgment across years of piled-up senders by hand is slow, and every footer link you open is one more roll of the dice. A tool that reads each sender's unsubscribe headers and fires the safe one-click request wherever it is supported keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest with a caution note so you know which ones only offer an old-style link. The scan runs on your device, so your email content never reaches our servers.
+Running that judgment across years of piled-up senders by hand is slow, and every footer link you open is one more roll of the dice. A tool that reads each sender's unsubscribe headers and fires the safe one-click request wherever it is supported keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest with a caution note so you know which ones only offer an old-style link. It asks for read-only access, so it cannot send or delete anything, and the scan runs on your device, so your email content never reaches our servers. The [security page](/security) sets out the rest of the architecture if you would rather check than take our word for it.
 
 ## The takeaway
 

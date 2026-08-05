@@ -1,4 +1,5 @@
 import { getAllPosts, getFeaturedPost, getAllCategories, getCategoryCounts } from '$lib/blog/posts'
+import { getCategorySlugMap } from '$lib/blog/categories'
 import type { Post } from '$lib/blog/types'
 
 export const prerender = true
@@ -10,11 +11,14 @@ export function load(): {
   featured: Post | null
   categories: string[]
   categoryCounts: Record<string, number>
+  /** Label → hub slug. Categories missing from the map render as filter-only chips. */
+  categorySlugs: Record<string, string>
 } {
   return {
     posts: getAllPosts(),
     featured: getFeaturedPost(),
     categories: getAllCategories(),
-    categoryCounts: getCategoryCounts()
+    categoryCounts: getCategoryCounts(),
+    categorySlugs: getCategorySlugMap()
   }
 }

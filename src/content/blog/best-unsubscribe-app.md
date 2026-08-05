@@ -13,6 +13,8 @@ readiness: "Ready for review"
 faq:
   - question: "What is the best email unsubscribe app in 2026?"
     answer: "There is no single best app. Clean Email is the strongest full-featured suite and works with the most providers. Leave Me Alone offers pay-as-you-go real unsubscribes. Email Unsubscriber scans in your browser and charges once. Gmail's built-in Manage subscriptions is the best free choice for a single Gmail account. Pick by what you value most."
+  - question: "What is an unsubscribe app?"
+    answer: "An unsubscribe app scans your inbox, lists every sender you are subscribed to, and sends the opt-out requests for you, so you clear many subscriptions in one pass instead of hunting footer links one by one. The better unsubscribers use the sender's real one-click signal where it exists rather than just filtering mail out of sight. They differ mainly in where they run and how they make money."
   - question: "What is the best free unsubscribe app?"
     answer: "For a single Gmail account, Gmail's own Manage subscriptions view is the best free option because it adds no third party. Cleanfox is a free mobile app, but it funds itself by selling aggregated data from your inbox. Leave Me Alone gives you 10 free unsubscribes before it asks for payment. Free never automatically means safe."
   - question: "Is Clean Email or Leave Me Alone better?"
@@ -62,6 +64,10 @@ You want your inbox cleared out this weekend, and a search for the best unsubscr
 
 Each tool trades one thing for another. A free cloud service buys convenience with your data, a paid suite buys features with a subscription, and a browser tool buys privacy by giving up breadth. The best app is the one whose trade-off you would actually accept, so this guide names each trade plainly and then hands you a pick per situation.
 
+## What is an unsubscribe app?
+
+An unsubscribe app scans your inbox, lists every sender you are subscribed to, and sends the opt-out requests for you, so you clear many subscriptions in one pass instead of hunting footer links one by one. A good unsubscriber uses the sender's real one-click signal where it exists, rather than just filtering mail out of sight. The apps below differ mainly in where they run and how they make money.
+
 ## What makes an unsubscribe app the best for you?
 
 Four things separate these tools, and price is only one of them. Sort by these and the field narrows fast.
@@ -110,7 +116,7 @@ Fair is fair about the limits. Because we hold no persistent access, we cannot o
 
 Gmail's own tool is the sensible first stop for many people, and it costs nothing. In July 2025 Google launched a [Manage subscriptions view](https://blog.google/products-and-platforms/products/gmail/new-manage-subscriptions-unsubscribe/) that lists your active senders by frequency and unsubscribes you in one click, with no extra app to install and no new permission to grant. Because the only company involved is Google, which already hosts your mail, no outside party reads your inbox.
 
-Its limits are what push heavier users toward dedicated apps. It works only in Gmail, so an Outlook mailbox is out. It handles one sender at a time, it has no violation detection for senders who keep mailing after you opt out, and it keeps no audit log of what you cleared. For a plain cleanup on a single Gmail account, though, it is free and adds no one new to your inbox.
+Its limits are what push heavier users toward dedicated apps. It works only in Gmail, so an Outlook mailbox is out. It handles one sender at a time, it has no violation detection for senders who keep mailing after you opt out, and it keeps no audit log of what you cleared. For a plain cleanup on a single Gmail account, though, it is free and adds no one new to your inbox. Our [Gmail mass-unsubscribe walkthrough](/blog/mass-unsubscribe-gmail) covers that panel and its manual companions step by step.
 
 ## Cleanfox: best free mobile app, with a data trade-off
 

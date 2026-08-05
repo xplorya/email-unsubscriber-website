@@ -1,6 +1,7 @@
 ---
 title: "What is your email address actually worth?"
 date: "2026-06-14"
+updated: "2026-08-05"
 excerpt: "Your email address sells for a fraction of a cent in bulk yet earns marketers $36+ per dollar. What a subscriber is really worth, and how to lower yours."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety", "Your Inbox"]
@@ -84,13 +85,13 @@ Confirmation also makes an address resellable. The moment you prove you are a li
 
 ## Why do marketers fight so hard to keep you subscribed?
 
-Because losing you means losing every future dollar that address would earn them. A subscriber is a channel a brand can bill against for years. So the unsubscribe link shrinks to gray footer type, the opt-out becomes a five-step "are you sure" gauntlet, and some senders quietly keep mailing past the point they are allowed to. Under U.S. law they cannot: [a company has ten business days to stop after you opt out](/blog/how-long-after-unsubscribe-can-they-email-you), and consent under GDPR must be as easy to withdraw as it was to give. That friction is a deliberate business decision.
+Because losing you means losing every future dollar that address would earn them. A subscriber is a channel a brand can bill against for years. So the unsubscribe link shrinks to gray footer type, the opt-out becomes a five-step "are you sure" gauntlet, and some senders quietly keep mailing past the point they are allowed to. Under U.S. law they cannot: the [FTC's CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) gives a company [ten business days to stop after you opt out](/blog/how-long-after-unsubscribe-can-they-email-you) and forbids charging a fee or demanding details beyond your address. In Europe, Article 7(3) of the GDPR says it must be as easy to withdraw consent as it was to give it, a rule the European Data Protection Board expands on in its [Guidelines 05/2020 on consent](https://www.edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-052020-consent-under-regulation-2016679_en). That friction is a deliberate business decision. None of this is legal advice.
 
 ## How do you make your address worth less to them?
 
 You have two moves: give out fewer real addresses, and remove yourself from the lists you are already on. [Masked email aliases](/blog/masked-email-aliases-explained) let you hand every store a different throwaway address that forwards to your real inbox, so a leak or a resale burns the alias instead of you. For the mail already arriving, unsubscribing does more than clear the inbox. It takes you off a real sender's list, and it stops feeding them the opens and clicks that keep your address priced as premium inventory.
 
-Doing that across years of accumulated senders by hand is slow, every unfamiliar footer link carries its own small risk, and not every unsubscribe tool is trustworthy: [some want more inbox access than the job needs](/blog/are-email-unsubscribe-apps-safe). [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. A "still emailing" filter flags the senders who ignore you, so you can [run it on your own inbox](https://app.email-unsubscriber.com) and see exactly who has been keeping you on the books.
+Doing that across years of accumulated senders by hand is slow, every unfamiliar footer link carries its own small risk, and not every unsubscribe tool is trustworthy: [some want more inbox access than the job needs](/blog/are-email-unsubscribe-apps-safe). [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. It requests read-only scopes, so it cannot send or delete mail. The scan runs on your device, so your email content never reaches our servers, and we never read, analyze, or monetize it. Since this post is about who profits from your address, it is fair to say how we do: a [one-off payment](/#pricing), and the architecture that makes the alternative impossible is published on our [security page](/security). A "still emailing" filter flags the senders who ignore you, so you can [run it on your own inbox](https://app.email-unsubscriber.com) and see exactly who has been keeping you on the books.
 
 ## The takeaway
 

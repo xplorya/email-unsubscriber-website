@@ -1,6 +1,7 @@
 ---
 title: "Is it safe to click unsubscribe?"
 date: "2026-04-30"
+updated: "2026-08-05"
 excerpt: "Roughly 1 in 644 unsubscribe links leads to a malicious site. Here's how to tell the safe ones from the traps in under 30 seconds."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -23,6 +24,8 @@ faq:
     answer: "It is rare but possible. A malicious page can exploit an out-of-date browser, or more commonly show a fake update or verify prompt that tricks you into running malware yourself. The fake-prompt route needs no exploit kit. Never download or run anything a page pushes after you click a suspicious link."
   - question: "Should I unsubscribe or mark as spam?"
     answer: "Mark as spam when you don't recognize the sender or the message looks suspicious; you cannot be phished by a spam-marking action, and it improves your filter. Use unsubscribe for senders you know and trust. When in doubt, marking as spam is the safer of the two."
+  - question: "How do I know if an unsubscribe tool is trustworthy?"
+    answer: "Ask three things before you connect one. What access permissions does it request, and does it need them for the job? Where does it process your email, on your device or on its own servers? And does it really unsubscribe you, or does it hide the mail behind filters that need ongoing access to keep working? Prefer answers you can verify, like published source code or an independent security assessment."
 ---
 
 <!--
@@ -74,7 +77,7 @@ Most people picture a clean handshake: you click, a server somewhere flips a fla
 <details class="curious-fact">
 <summary>Nerdy details: what are 'List-Unsubscribe' headers?</summary>
 
-**RFC 2369 + RFC 8058:** Some emails carry an invisible header (`List-Unsubscribe`, defined in [RFC 2369](https://datatracker.ietf.org/doc/html/rfc2369)) which is the sender's official unsubscribe endpoint. When the header pairs with `List-Unsubscribe-Post: List-Unsubscribe=One-Click` (added by [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058) in 2018), email client apps can surface their own "Unsubscribe" button at the top of the message. Clicking it doesn't open the sender's website. Instead your mail client sends a quiet, structured request straight to the sender, signaling that you no longer want their emails. Gmail and Yahoo began mandating one-click `List-Unsubscribe` headers for bulk senders (more than 5,000 messages a day to their domains) in February 2024. As a result the button shows up on more and more marketing emails since then. It's also the safest path.
+**RFC 2369 + RFC 8058:** Some emails carry an invisible header (`List-Unsubscribe`, defined in [RFC 2369](https://datatracker.ietf.org/doc/html/rfc2369)) which is the sender's official unsubscribe endpoint. When the header pairs with `List-Unsubscribe-Post: List-Unsubscribe=One-Click` (added by [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058) in 2018), email client apps can surface their own "Unsubscribe" button at the top of the message. Clicking it doesn't open the sender's website. Instead your mail client sends a quiet, structured request straight to the sender, signaling that you no longer want their emails. Gmail and Yahoo began mandating one-click `List-Unsubscribe` headers for bulk senders in February 2024. Google's own [email sender guidelines](https://support.google.com/a/answer/81126) set the threshold at 5,000 messages a day to Gmail accounts and require the one-click header on marketing and subscribed mail, with transactional messages exempt. As a result the button shows up on more and more marketing emails since then. It's also the safest path.
 
 </details>
 
@@ -158,14 +161,14 @@ In order of how strongly we'd recommend each.
 - This won't fix today's inbox, but it changes the math for tomorrow. Apple's Hide My Email, Firefox Relay, DuckDuckGo Email Protection, and similar services let you give every site a unique forwarding address. When one starts getting spam, you delete the alias and the problem disappears at the source.
 
 # Use a tool that prioritizes the email protocol for unsubscribing:
-- Best-in-class tools like our [**Email Unsubscriber App**](https://app.email-unsubscriber.com/) utilise the industry-standard `one-click unsubscribe` protocl for emails which conform to it and send unsubscribe requests directly from your browser to the sender without any detouring or tracking pages in between. We flag the rest of the senders with a small caution note in your dashboard so you know that they haven't kept up with modern bulk-sender standards. You can then open the 'Unsubscribe' URL in a new tab to unsubscribe the old-fashioned way.
+- Best-in-class tools like our [**Email Unsubscriber App**](https://app.email-unsubscriber.com/) utilise the industry-standard `one-click unsubscribe` protocol for emails which conform to it and send unsubscribe requests directly from your browser to the sender without any detouring or tracking pages in between. We flag the rest of the senders with a small caution note in your dashboard so you know that they haven't kept up with modern bulk-sender standards. You can then open the 'Unsubscribe' URL in a new tab to unsubscribe the old-fashioned way.
 
 # If you're evaluating any tool in this category, three questions are worth asking:
 - What access permissions does it request and what does it do with them?
 - Where does the processing of your private emails happen, and is there a risk of leaking?
 - Does it unsubscribe your address for real, or masks the unsubscribing behind inbox filters that need ongoing access to keep working?
 
-We walk through each of these in [are email unsubscribe apps safe?](/blog/are-email-unsubscribe-apps-safe).
+We walk through each of these in [are email unsubscribe apps safe?](/blog/are-email-unsubscribe-apps-safe). Our own answers are meant to be checked rather than believed: read-only scopes, so the app cannot send or delete mail; the scan runs in your browser, so your email content never reaches our servers; no refresh token, so access ends with your session. The email access token is never sent to or through our backend, and the service that performs the token exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). The [security page](/security) lists the rest, including the CASA Tier 2 assessment Google requires of apps using restricted Gmail scopes.
 
 ## The takeaway
 

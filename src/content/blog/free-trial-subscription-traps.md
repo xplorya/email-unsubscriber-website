@@ -1,6 +1,7 @@
 ---
 title: "Free-trial subscription traps: how the email funnel charges you"
 date: "2026-06-26"
+updated: "2026-08-05"
 excerpt: "A free trial becomes a recurring charge when the cancel path is buried. Here is how the email funnel springs the trap, and how to cancel and stop the mail."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -22,7 +23,7 @@ faq:
   - question: "What is negative option billing?"
     answer: "Negative option billing is any arrangement where your silence counts as agreement to be charged. The seller treats your failure to cancel as acceptance, so a free trial or an auto-renewing plan keeps billing you unless you act. Free trials that ask for a card upfront are the most common form. It is legal only with clear disclosure, consent, and easy cancellation."
   - question: "What should I do if I was charged after a free trial?"
-    answer: "Ask the company for a refund first, in writing. If they refuse or you cannot reach cancellation, dispute the charge with your card issuer, which the FTC calls a chargeback. Contact your credit or debit card company, explain that you were billed without clear consent, and ask them to reverse it and block future charges from that merchant. Keep the confirmation emails as evidence."
+    answer: "Ask the company for a refund first, in writing. If they refuse or you cannot reach cancellation, dispute the charge with your card issuer, which the FTC calls a chargeback. Under FTC guidance you must dispute a credit-card billing error in writing within 60 days of the first statement showing it, sent to the billing-inquiries address. Ask them to block future charges from that merchant, and keep the confirmation emails as evidence."
   - question: "Why didn't I get a reminder before the free trial charged me?"
     answer: "Because a predatory trial relies on you forgetting. Honest senders and some app stores send a clear reminder days before billing starts, but a trap is built to stay quiet until the receipt arrives. The first email you see is often the charge confirmation, after the money is gone. That silence is a design choice, not an oversight."
   - question: "How do I stop the emails after I cancel a subscription?"
@@ -89,7 +90,7 @@ Negative option billing is legal, but only when the seller follows strict rules,
 
 Hide the renewal terms, pre-check a consent box, or route cancellation through a maze, and the practice crosses from legal into deceptive. Regulators treat that seriously. In September 2025 the [FTC secured a 2.5 billion dollar settlement with Amazon](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), covering a 1 billion dollar civil penalty and up to 1.5 billion dollars in refunds to an estimated 35 million consumers, over allegations that Amazon enrolled people in Prime without clear consent and made cancellation deliberately hard.
 
-You may have heard of the FTC's "Click-to-Cancel" rule, which would have required cancellation to be as easy as signup and mandated trial-ending reminders. Note the current status: the Eighth Circuit Court of Appeals vacated that rule on July 8, 2025, days before it took effect, on a procedural ground. The older ROSCA requirements still apply, and the FTC has said it is starting a fresh rulemaking on negative options.
+You may have heard of the FTC's "Click-to-Cancel" rule, which would have required cancellation to be as easy as signup and mandated trial-ending reminders. Note the current status: on July 8, 2025, days before the rule's main requirements took effect, the Eighth Circuit Court of Appeals vacated it in full in [*Custom Communications, Inc. v. Federal Trade Commission*](https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf), No. 24-3137. The ground was procedural: the court held the FTC skipped a preliminary regulatory analysis required for a rule with an annual economic effect of at least $100 million. The older ROSCA requirements still apply, and the FTC has said it is starting a fresh rulemaking on negative options. This is general information, not legal advice.
 
 ## How do I spot a free-trial trap before I sign up?
 
@@ -103,7 +104,7 @@ Read the checkout page before you enter a card, and watch for the tells that sep
 | The reminder | Promises an email before billing | Says nothing about a warning |
 | Card requirement | Optional, or clearly explained | Required for a "free" offer with no reason given |
 
-A card demanded for something free, a consent box already ticked for you, and no word about how to leave are the three loudest signals. The FTC's own advice is to look for pre-checked boxes and uncheck them, confirm the cancellation method before you hand over a card, and put the trial's end date on your calendar the day you sign up.
+A card demanded for something free, a consent box already ticked for you, and no word about how to leave are the three loudest signals. The [FTC's consumer guidance on free-trial offers](https://consumer.ftc.gov/all-scams/free-trial-scams) makes the same points: giving a card number for a "free" trial is what lets the company charge you if you do not cancel in time, a trial that requires a shipping fee is not really free, and you should mark the cancellation deadline on your calendar the day you sign up.
 
 ## How do I cancel a free trial before I get charged?
 
@@ -114,13 +115,13 @@ Cancel a day before the deadline, inside the vendor's own account settings, not 
 3. **Cancel or turn off auto-renew.** Choose cancel, end subscription, or the auto-renew toggle. Some services hide this behind a "manage plan" or "pause" step first, so keep going until the plan is clearly off.
 4. **Get proof.** Confirm you see a cancellation message on screen and a confirmation email. Screenshot it. Without that proof, treat the cancellation as unfinished.
 
-One exception matters. If you started the trial through the Apple App Store or Google Play, the vendor cannot cancel that billing for you. Cancel it in the store's own subscriptions list instead. When you finish, the recurring charge stops, though the sender's marketing emails usually keep coming until you deal with them separately.
+One exception matters. If you started the trial through the Apple App Store or Google Play, the vendor cannot cancel that billing for you. Cancel it in the store's own subscriptions list instead: Apple documents the path under [Settings, your name, Subscriptions](https://support.apple.com/en-us/118428), and Google Play under [subscriptions on Google Play, then Cancel subscription](https://support.google.com/googleplay/answer/7018481). When you finish, the recurring charge stops, though the sender's marketing emails usually keep coming until you deal with them separately.
 
 ## What if I already got charged?
 
 Ask for a refund first, then dispute the charge with your card if the company stalls. A missed deadline does not mean you are stuck with the bill.
 
-Email the company in writing, reference the trial, and request a refund and cancellation in the same message. Keep every reply. If they refuse, ignore you, or make cancellation impossible, contact your credit or debit card issuer and dispute the charge. The FTC calls this a chargeback: you tell your card company you were billed without clear consent, ask them to reverse the payment, and ask them to block future charges from that merchant. Your signup confirmation and any screenshots are your evidence. Filing a report at ReportFraud.ftc.gov adds weight and helps regulators spot repeat offenders.
+Email the company in writing, reference the trial, and request a refund and cancellation in the same message. Keep every reply. If they refuse, ignore you, or make cancellation impossible, contact your credit or debit card issuer and dispute the charge. The FTC calls this a chargeback, and its [guidance on using credit cards and disputing charges](https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges) sets a hard deadline worth knowing: a credit-card billing error must be disputed in writing within 60 days of the date the first statement showing it was sent to you. Send the letter to the billing-inquiries address, not the payment address, and ask your issuer to block future charges from that merchant. Your signup confirmation and any screenshots are your evidence. Filing a report at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) adds weight and helps regulators spot repeat offenders.
 
 ## How do I stop the emails after I cancel?
 

@@ -1,6 +1,7 @@
 ---
 title: "How to delete all Promotions in Gmail at once (with search operators)"
 date: "2026-06-07"
+updated: "2026-08-05"
 excerpt: "Clear Gmail's Promotions category in about a minute: search category:promotions, select all, and trash it. Use older_than: or date filters to spare recent deals."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -10,15 +11,28 @@ coverAlt: "Flat vector illustration of a Promotions folder tab tipping tagged en
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to delete all Promotions in Gmail at once"
+  steps:
+    - name: "Open Gmail on a computer"
+      text: "The full web version at mail.google.com is the only place that can select an entire search in one go. Keep it in a normal browser tab rather than the mobile app, which clears a page at a time."
+    - name: "Search the category"
+      text: "Type category:promotions in the search bar at the top and press Enter. Every message Gmail filed as a promotion appears, whether or not a Promotions tab is visible. Add older_than:1y to spare the recent deals."
+    - name: "Select the visible page"
+      text: "Click the square checkbox at the top-left of the toolbar. Gmail selects every conversation on the current page and shows the count above the list."
+    - name: "Select the rest"
+      text: "Click the line that appears above the list reading 'Select all conversations that match this search.' Every promotional email in the account is now selected, not only the page you can see."
+    - name: "Send them to Trash"
+      text: "Click the trash-can icon in the toolbar and approve the confirmation if Gmail asks about a bulk action. Deleted mail sits in Trash for up to 30 days before Gmail removes it permanently, so you can still pull something back."
 faq:
   - question: "How do I delete all promotional emails in Gmail at once?"
-    answer: "On a desktop browser, type category:promotions in the search bar and press Enter. Click the checkbox at the top-left to select the visible page, then click the Select all conversations that match this search link that appears. Click the trash-can icon. Every promotional email moves to Trash, where Gmail keeps it for 30 days before deleting it permanently."
+    answer: "On a desktop browser, type category:promotions in the search bar and press Enter. Click the checkbox at the top-left to select the visible page, then click the Select all conversations that match this search link that appears. Click the trash-can icon. Every promotional email moves to Trash, where Gmail keeps it for up to 30 days before deleting it permanently."
   - question: "What is the search operator for Promotions in Gmail?"
     answer: "The operator is category:promotions. Typed into the Gmail search bar, it finds every email Gmail filed under Promotions, whether or not a Promotions tab is visible. You can narrow it with modifiers such as older_than:1y, from:sender@example.com, or is:unread to spare the deals you still want and target only the mail you are ready to clear."
   - question: "How do I delete Gmail promotions older than a year?"
     answer: "Search category:promotions older_than:1y in the Gmail search bar on desktop, then run the normal cleanup: click the top-left checkbox, click Select all conversations that match this search, and hit the trash icon. Only promotions more than a year old move to Trash. Swap in older_than:6m for six months, or use after: and before: with YYYY/MM/DD dates for an exact window."
   - question: "Can I delete all Promotions in the Gmail app on my phone?"
-    answer: "Not in one move. The Gmail app on iPhone and Android has no select-all, so you either long-press the first message and tap each one by hand, or open mail.google.com in a mobile browser, request the desktop site, and run the desktop select-all steps. The desktop route is far faster for a large backlog."
+    answer: "Not in one move. The Gmail app does have a Select all box, but Google's help pages say it takes up to 50 messages at a time, so a big backlog means repeating it. There is no mobile version of the desktop link that selects every conversation matching a search. For thousands of promotions, open mail.google.com in a mobile browser, request the desktop site, and run the desktop steps."
   - question: "Does deleting Promotions in Gmail unsubscribe me?"
     answer: "No. Deleting clears the mail already in the category and does nothing to the sender's list. You stay subscribed, and the next campaign arrives the moment the company sends it. To stop the flow you have to send a real unsubscribe request through Gmail's Manage subscriptions panel, a per-email Unsubscribe link, or a dedicated app. Deleting treats the symptom."
   - question: "How do I stop Promotions from coming back in Gmail?"
@@ -68,15 +82,15 @@ Your Promotions tab shows twelve thousand deals, coupons, and "we miss you" nudg
 
 On a desktop browser you can empty the whole Promotions category in about a minute, using search plus one hidden link. The phone app cannot do this in a single move, so start at a computer.
 
-1. **Open Gmail on a computer.** The full web version at mail.google.com is the only place with a true select-all. Keep it in a normal browser tab, not the mobile app.
+1. **Open Gmail on a computer.** The full web version at mail.google.com is the only place that can select an entire search in one go. Keep it in a normal browser tab, not the mobile app.
 2. **Search the category.** Type `category:promotions` in the search bar at the top and press Enter. Every message Gmail filed as a promotion appears, whether or not you still see a Promotions tab above your inbox.
-3. **Select the visible page.** Click the square checkbox at the top-left of the toolbar. Gmail selects the first 50 conversations on screen and shows a count.
+3. **Select the visible page.** Click the square checkbox at the top-left of the toolbar. Gmail selects every conversation on the current page and shows the count above the list.
 4. **Select the rest.** A line appears above the list reading "Select all conversations that match this search." Click it. Now every promotional email in the account is selected, not only the page you can see. (Working inside the Promotions tab itself, the link instead reads "Select all conversations in Promotions.")
 5. **Send them to Trash.** Click the trash-can icon in the toolbar. Gmail may ask you to confirm a bulk action over thousands of messages; approve it.
 
-The category empties. Deleted mail sits in Trash for 30 days before Gmail removes it for good, which gives you a safety window to pull something back if you cleared too eagerly.
+The category empties. Deleted mail sits in Trash for up to 30 days before Gmail removes it permanently, [per Gmail Help](https://support.google.com/mail/answer/7401), which gives you a safety window to pull something back if you cleared too eagerly.
 
-If the "Select all conversations that match this search" line never appears, your matches already fit on one page, so the top-left checkbox has grabbed everything and there is nothing more to add. To reclaim the storage right away instead of waiting out the 30 days, open Trash from the left menu and click "Empty Trash now."
+If the "Select all conversations that match this search" line never appears, your matches already fit on one page, so the top-left checkbox has grabbed everything and there is nothing more to add. To reclaim the storage right away instead of waiting out the 30 days, open Trash from the left menu and click "Empty Trash now." Worth doing if you are near the ceiling: a personal Google Account gets 15 GB shared across Gmail, Drive, and Photos, and Google warns that going over it can stop you sending and receiving mail, [per Google's storage documentation](https://support.google.com/mail/answer/9312312).
 
 ## What search operators find the promotions worth deleting?
 
@@ -93,7 +107,7 @@ Typing `category:promotions` on its own grabs everything, and a few modifiers le
 | `category:promotions is:unread` | Promotions you never opened |
 | `category:promotions has:attachment larger:5m` | Bulky promos eating your storage quota |
 
-The `older_than:` and `newer_than:` operators take `d`, `m`, or `y` for days, months, or years, so `older_than:6m` keeps the last half-year and clears the rest. For an exact span rather than a rolling one, `after:` and `before:` read dates as `YYYY/MM/DD`, and a leading minus sign drops anything you name. Running a dated search before the select-all is the difference between a surgical cleanup and deleting a receipt you needed.
+Every operator in that table comes from [Gmail's own search operator reference](https://support.google.com/mail/answer/7190), so none of it is folklore. The `older_than:` and `newer_than:` operators take `d`, `m`, or `y` for days, months, or years, so `older_than:6m` keeps the last half-year and clears the rest. For an exact span rather than a rolling one, `after:` and `before:` read dates as `YYYY/MM/DD`, and a leading minus sign drops anything you name. Running a dated search before the select-all is the difference between a surgical cleanup and deleting a receipt you needed.
 
 ## How do you delete Gmail Promotions older than a year or six months?
 
@@ -103,12 +117,12 @@ The unit letter does the work: `d` for days, `m` for months, `y` for years, so `
 
 ## How do you delete all Promotions in the Gmail app?
 
-The Gmail app on iPhone and Android has no select-all, so there is no one-tap way to clear the category on a phone. Google's own help forums are full of people asking for it. You have two workarounds.
+The app clears a page at a time and cannot clear a whole search. Google's mobile instructions tell you to touch and hold a message and tap the box next to **Select all**, which grabs up to 50 messages, then repeat for the next 50, [per Gmail Help](https://support.google.com/mail/answer/7401?co=GENIE.Platform%3DAndroid). Do that arithmetic on four thousand promotions and you are tapping for a while. You have two workarounds.
 
-- **Batch by hand.** Long-press the first message to enter selection mode, then tap each other message you want gone and hit the trash icon. Fine for a screen or two, tedious for thousands.
-- **Switch to the desktop site.** Open mail.google.com in your phone's browser, request the desktop version (in Chrome, the three-dot menu, then "Desktop site"), and run the desktop steps above. The "Select all conversations" link works there.
+- **Batch by fifties.** Search `category:promotions` in the app, touch and hold the first message, tap **Select all**, hit the trash icon, then scroll back to the top and repeat. Fine for a few hundred, grim beyond that.
+- **Switch to the desktop site.** Open mail.google.com in your phone's browser, request the desktop version (in Chrome, the three-dot menu, then "Desktop site"), and run the desktop steps above. The "Select all conversations" link works there, and it is the only place it does.
 
-One honest caveat about the tab itself: the mobile app never displayed the Primary and Promotions tab strip the way the desktop does, and Gmail's stripped-down Basic HTML view drops categories entirely. The `category:promotions` search works in all of them, which is why it, rather than the tab, is the reliable handle on your promotional mail.
+One honest caveat about the tab itself: the mobile app never displayed the Primary and Promotions tab strip the way the desktop does. The `category:promotions` search works everywhere, which is why it, rather than the tab, is the reliable handle on your promotional mail.
 
 ## Does deleting Promotions actually unsubscribe you?
 
@@ -118,15 +132,15 @@ Emptying the tab feels like progress, and for storage and sanity it is, but it t
 
 ## How do you keep the Promotions tab from filling back up?
 
-You keep it empty by unsubscribing at the source, not by deleting faster. Every sender you just trashed still has you on its list, so the category refills on their schedule until you send a real opt-out. That is a separate job with its own playbook. Do it through Gmail's Manage subscriptions panel, the [per-email Unsubscribe button](/blog/gmail-unsubscribe-button-missing) at the top of a newsletter, or by reviewing every sender in one pass.
+You keep it empty by unsubscribing at the source, not by deleting faster. Every sender you just trashed still has you on its list, so the category refills on their schedule until you send a real opt-out. That is a separate job with its own playbook. Do it through [Gmail's Manage subscriptions panel](https://support.google.com/mail/answer/15621070), which Google says opts you out of all active mailing lists tied to that sender, the [per-email Unsubscribe button](/blog/gmail-unsubscribe-button-missing) at the top of a newsletter, or a pass through every sender at once.
 
-For years of buildup across every promotional sender, a browser-based app like [Email Unsubscriber](https://app.email-unsubscriber.com) clears that review in one pass. The scan runs in your browser, so your email content never reaches our servers, the access is read-only, and the session expires in about an hour with no lingering token. Even after a clean sweep, most inboxes refill within about 90 days as you sign up for new accounts and stores, which is the churn we cover in [subscription fatigue](/blog/email-subscription-fatigue).
+For years of buildup across every promotional sender, a browser-based app like [Email Unsubscriber](https://app.email-unsubscriber.com) clears that review in one pass. The scan runs in your browser, so your email content never reaches our servers, the access is read-only, and the session expires in about an hour with no lingering token. Even after a clean sweep the pile starts rebuilding as you open new accounts and buy from new stores, which is the churn we cover in [subscription fatigue](/blog/email-subscription-fatigue).
 
 ## How do you auto-delete Promotions with a filter?
 
 A filter is the closest Gmail comes to auto-deleting promotions, and you build it in under a minute. It acts on mail as it arrives, so it keeps the category clear going forward without another manual sweep.
 
-1. **Open search options.** Click the sliders icon at the right edge of the search bar to open the filter builder.
+1. **Open search options.** Click **Show search options**, the sliders icon at the right edge of the search bar, which is where [Gmail Help](https://support.google.com/mail/answer/6579) starts the filter builder too.
 2. **Set the criteria.** In the "Has the words" field, type `category:promotions`. Leave the other fields blank.
 3. **Create the filter.** Click "Create filter" at the bottom of the panel.
 4. **Choose the action.** Check "Delete it." New promotional mail will now skip the inbox and go straight to Trash.

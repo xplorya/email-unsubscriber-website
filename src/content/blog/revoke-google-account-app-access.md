@@ -1,6 +1,7 @@
 ---
 title: "How to revoke third-party app access to your Google account"
 date: "2026-06-28"
+updated: "2026-08-05"
 excerpt: "Review which apps can read your Gmail and revoke their access at myaccount.google.com/connections, plus how to tell read-only from full access."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -10,6 +11,21 @@ coverAlt: "Flat vector illustration of a cream panel of connected-app cards with
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to revoke third-party app access to your Google account"
+  steps:
+    - name: "Open the connections page"
+      text: "Go to myaccount.google.com/connections in a browser signed in to the account you want to check. You can also reach it from your Google Account, then the Security tab, then Third-party apps and services, then See all connections."
+    - name: "Read the list"
+      text: "Each entry is an app or service you approved at some point. Google shows the app name and a short description of what it can touch, from basic profile data up to your Gmail and Drive."
+    - name: "Open one for details"
+      text: "Click an app and choose See details. The panel shows what the app can access and the date you first approved it, which is often the moment you realize how long a forgotten tool has held the keys."
+    - name: "Check what the app is allowed to do"
+      text: "Read the access line before you decide. View or see your data means read-only. Manage your data means the app can also edit, send, and delete. A tool that only lists your subscriptions has no reason to hold more than read-only."
+    - name: "Choose the removal option"
+      text: "For an app that reads your account data, the button reads Remove access. For a login-only connection it reads Stop using Sign in with Google, and for an account link it reads Delete link. Pick the one shown on that entry."
+    - name: "Confirm, then ask about the copy"
+      text: "Google cuts the connection as soon as you confirm, and the app's next attempt to reach your inbox fails. Revoking does not delete data the app already copied, so contact the developer and ask them to erase it."
 faq:
   - question: "How do I revoke an app's access to my Google account?"
     answer: "Open myaccount.google.com/connections in a browser signed in to that account. Click the app you want to remove, open its details, and choose Remove access, then Confirm. The app can no longer reach your Gmail, Drive, or Calendar from the moment you confirm. You can also get to the same page from Google Account, then Security, then the Third-party apps and services section."
@@ -23,6 +39,8 @@ faq:
     answer: "A few times a year is enough for most people, plus a check after every free trial or one-off tool you try. Look for apps you no longer use, names you do not recognize, and any app holding broader access than its job needs. Old, abandoned apps are the real risk, since a breach or change of ownership can turn dormant access into a problem."
   - question: "Does revoking access break Sign in with Google?"
     answer: "Only for that specific app. Removing an app's data access, or ending its Sign in with Google link, affects that one connection. Your Google account and every other connected app are untouched. If you revoke a login-only link, you may be asked to sign in another way next time, but nothing else about your account changes."
+  - question: "Does an app keep access to my Google account forever if I never revoke it?"
+    answer: "It can. Access tokens expire after one hour, but an app holding a refresh token simply gets a new one. Google's OAuth documentation says a refresh token stops working only once it has not been used for six months, so an app that keeps calling renews its own access indefinitely. Removing it on the connections page is what actually ends the connection."
   - question: "Can I revoke an unsubscribe app's access after I finish cleaning my inbox?"
     answer: "Yes. Any app that reads your inbox through Google appears on myaccount.google.com/connections, and you can remove it there in one click. A well-built tool requests read-only access and keeps no refresh token, so its access already expires on its own in about an hour. Revoking manually is the belt-and-suspenders option on top of that."
 ---
@@ -95,9 +113,13 @@ Under the plain-language labels sit OAuth scopes, the specific slices of your ac
 
 Those scope descriptions come from [Google's own Gmail API scope documentation](https://developers.google.com/workspace/gmail/api/auth/scopes). A tool whose only job is to list your subscriptions has no reason to hold anything past read-only. If an app that just cleans your inbox is sitting on "manage" or full access, that is the entry to question first. The excess access does not prove bad intent, but it widens what a breach or a change of ownership could expose.
 
+Google puts extra weight on the mail scopes. Its [OAuth 2.0 scopes reference](https://developers.google.com/identity/protocols/oauth2/scopes) flags the sensitive ones as requiring "review by Google," and Gmail's message scopes sit in the tighter band above that, the restricted ones. Google's [security assessment page](https://support.google.com/cloud/answer/13465431) states that "all applications must be revalidated every year" under the CASA framework, an OWASP-based review that ends with a letter from an independent assessor. An app reading your Gmail has to keep passing that check to stay on your connections list.
+
+One more rule binds every entry on the page. The [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy) forbids "transferring or selling user data to third parties like advertising platforms, data brokers, or any information resellers," bars using it "for serving ads, including retargeting, personalized or interest-based advertising," and tells developers to "only request access to the permissions necessary to implement your application's features." An app that monetizes your inbox is breaking its contract with Google, not only its promise to you.
+
 ## Does removing access delete the data an app already has?
 
-No. Revoking access stops future access; it does not reach back and delete data the app already copied. Google states this directly on its help pages: "If you remove access, the app can't access your Google Account," and separately, deleting a connection "doesn't delete your data on the app."
+No. Revoking access stops future access; it does not reach back and delete data the app already copied. Google states this directly on its [help page for third-party connections](https://support.google.com/accounts/answer/13533235): "If you remove access, the app can't access your Google Account," and separately, ending a link "doesn't delete your data on the app." Google's own advice for the copy left behind is to contact the app's developer and ask them to delete it.
 
 The distinction matters most for cloud tools. If an app pulled your messages onto its own servers to work on them, revoking access closes the door but leaves the copy behind. Deleting that copy is a separate step, one you make by asking the company to erase your data under GDPR or CCPA. This is exactly why where an app processes your mail decides how much revocation actually protects you. A tool that reads your inbox on its own servers leaves a copy you now have to chase; a tool that reads it in your browser and stores nothing leaves nothing to chase. We walk through that difference in [why we never store your emails](/blog/why-we-never-store-your-emails).
 
@@ -111,7 +133,11 @@ When you look, scan for three things. Apps you no longer use are pure downside, 
 
 The fact that you can cut an app off in one click is a property of OAuth itself, and a well-built app leans into it rather than working around it. The apps worth trusting ask for the narrowest scope that does the job, keep no standing key to your inbox, and make it easy to leave. Revocability is not a favor they grant you. It is the design working as intended.
 
-Our own tool is built to sit lightly on that list. We request read-only access, so we can view the senders in your inbox but never send or delete anything. We keep no refresh token, so there is no standing credential to renew our access in the background. According to [Google's authentication documentation](https://docs.cloud.google.com/docs/authentication/token-types), a user access token "automatically expires after one hour," and because we ask for nothing more, our access ends on its own when that hour is up. You can still revoke us by hand on the same connections page any time you like, which makes manual revocation the backup to an access window that was already going to close itself.
+The refresh token is where forgotten apps get their staying power. Google's [OAuth 2.0 documentation](https://developers.google.com/identity/protocols/oauth2) lists the events that kill one, and the slowest is generous: a refresh token stops working once "the refresh token has not been used for six months." An app you last opened in 2021 can renew its own access indefinitely as long as it keeps calling, which is precisely why the connections page fills up with names you no longer recognize.
+
+Our own tool is built to sit lightly on that list. We request read-only access, so we can view the senders in your inbox but never send or delete anything. We keep no refresh token, so there is no standing credential to renew our access in the background. According to [Google's authentication documentation](https://docs.cloud.google.com/docs/authentication/token-types), a user access token "automatically expires after one hour," and because we ask for nothing more, our access ends on its own when that hour is up. An app that never held a refresh token leaves nothing lingering to revoke.
+
+None of that is a claim you have to take on faith. Reading Gmail means a restricted scope, so we sat the CASA Tier 2 assessment and passed it. Our [security report](/security) covers that and the FluidAttacks review alongside it, and the [auth service is open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) if you would rather read the token handling yourself. You can still revoke us by hand on the same connections page any time you like, which makes manual revocation the backup to an access window that was already going to close itself.
 
 Whether a given unsubscribe app deserves your trust in the first place is a separate decision from the mechanics of cutting it off, and it turns on scope, processing location, and how the company makes money. We lay out that whole checklist in [are email unsubscribe apps safe](/blog/are-email-unsubscribe-apps-safe). If read-only, in-browser, revocable access is the trade you want, you can [connect your inbox and see it work](https://app.email-unsubscriber.com), then remove access the moment you are done.
 

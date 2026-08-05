@@ -24,7 +24,7 @@
       title: 'Product',
       links: [
         { label: 'Features', href: '/#how-it-works' },
-        { label: 'Pricing', href: '/#pricing' },
+        { label: 'Pricing', href: '/pricing' },
         { label: 'Get Started', href: APP_URL }
       ]
     },

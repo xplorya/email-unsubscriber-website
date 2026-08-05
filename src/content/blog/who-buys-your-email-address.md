@@ -1,6 +1,7 @@
 ---
 title: "Where your email address goes after a data breach"
 date: "2026-06-24"
+updated: "2026-08-05"
 excerpt: "A leaked email address gets bought many times over, by breach resellers, data brokers, list sellers, and spammers. Here's the journey, and how to check yours."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety", "Your Inbox"]
@@ -107,7 +108,7 @@ The fuller your address's travel history, the more mail you get from both direct
 
 Run it through a breach checker, and it takes about a minute.
 
-1. **Open Have I Been Pwned.** Go to `haveibeenpwned.com`, the free breach-notification service run by security researcher Troy Hunt. It indexes public breach data so you can search it safely.
+1. **Open Have I Been Pwned.** Go to [haveibeenpwned.com](https://haveibeenpwned.com/), the free breach-notification service run by security researcher Troy Hunt. It indexes public breach data so you can search it safely.
 2. **Type your address and search.** The site lists every known breach your address appeared in, with the date of each and what was exposed, from passwords to phone numbers.
 3. **Read what leaked, not just that it leaked.** A breach that exposed only your address is a different problem from one that exposed your password. The detail tells you what to change.
 4. **Turn on notifications.** Subscribe with your address and the service emails you when it turns up in a future leak, so you are not relying on the breached company to tell you.
@@ -118,11 +119,13 @@ The expected outcome is a clear map of where your address is already loose. You 
 
 You cannot recall copies already sold, but you can stop feeding new ones. Three moves do most of the work.
 
-First, if you live in California, use DROP. Since January 1, 2026, the state's Delete Request and Opt-out Platform lets a resident file one deletion request that reaches every registered data broker at once, and brokers must begin honoring those requests by August 1, 2026. Outside California, you opt out broker by broker, which is slower but still works.
+First, if you live in California, use [DROP](https://www.cppa.ca.gov/data_brokers/). Since January 1, 2026, the state's Delete Request and Opt-out Platform lets a resident file one deletion request that reaches every registered data broker at once. The California Privacy Protection Agency requires registered brokers to check the platform at least every 45 days and to start processing those queued requests from August 1, 2026. Outside California, you opt out broker by broker, which is slower but still works.
 
 Second, stop handing out your real address. [Masked email aliases](/blog/masked-email-aliases-explained) give each site a throwaway forwarding address, so the next breach burns the alias instead of you, and you learn exactly who leaked it.
 
-Third, get off the marketing lists you are already on, for real. Every legitimate sender you remove is one less address-holder registering your opens and keeping your address priced as live inventory. Doing that by hand across years of senders is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. You can [run it on your own inbox](https://app.email-unsubscriber.com) and clear the backlog in one sitting.
+Third, get off the marketing lists you are already on, for real. Every legitimate sender you remove is one less address-holder registering your opens and keeping your address priced as live inventory. Doing that by hand across years of senders is slow, and not every unsubscribe tool deserves the inbox access it asks for, which is a fair thing to worry about in an article about who buys your data.
+
+So here is the checkable version of our own answer. [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. We request read-only scopes, so we cannot send or delete mail. The scan runs on your device, so your email content never reaches our servers, and we never read, analyze, or monetize it. The email access token is never sent to or through our backend either, and the service that handles the token exchange is [published on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) so you can read that for yourself rather than trust a policy page. The rest of the architecture, including our CASA Tier 2 assessment, sits on our [security page](/security). You can [run it on your own inbox](https://app.email-unsubscriber.com) and clear the backlog in one sitting.
 
 ## The takeaway
 

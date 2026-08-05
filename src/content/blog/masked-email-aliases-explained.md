@@ -1,6 +1,7 @@
 ---
 title: "Masked email aliases explained (and where unsubscribing still matters)"
 date: "2026-06-12"
+updated: "2026-08-05"
 excerpt: "A masked email alias hides your real address behind a forwarding one. Here's how the major services work, what they protect, and what they can't."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety", "Tools"]
@@ -72,7 +73,7 @@ The point is compartmentalisation. Give a different alias to every shop, newslet
 
 Every alias service is a forwarding relay. A sender emails your alias, the provider's server receives it, and the message is passed on to whatever real inbox you pointed the alias at. Your address never appears in the exchange, so the sender cannot add it to a list, sell it, or match it against a leak.
 
-Two services do an extra job on the way through. DuckDuckGo Email Protection and Firefox Relay strip known email trackers out of the message before forwarding it, which kills the [invisible pixels that report when you open a message](/blog/tracking-pixels). According to [DuckDuckGo's own help pages](https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection) (2026), its relay removes trackers on its block list and does not store copies of your mail. Apple Hide My Email, SimpleLogin, and Addy.io forward the message untouched, so the pixels inside still fire.
+Two services do an extra job on the way through. DuckDuckGo Email Protection and Firefox Relay strip known email trackers out of the message before forwarding it, which kills the [invisible pixels that report when you open a message](/blog/tracking-pixels). According to [DuckDuckGo's own help pages](https://duckduckgo.com/duckduckgo-help-pages/email-protection/what-is-duckduckgo-email-protection) (2026), its relay removes trackers on its block list and does not store copies of your mail. Mozilla documents the same behaviour for Relay on [its support site](https://support.mozilla.org/en-US/kb/what-are-email-trackers-and-how-can-i-block-them-firefox-relay), noting that trackers hidden in links, images, and attachments report the open along with your mail client and IP address. Apple Hide My Email, SimpleLogin, and Addy.io forward the message untouched, so the pixels inside still fire.
 
 ## Which masked email service should you use?
 
@@ -114,7 +115,7 @@ No. They are complementary, not substitutes, and treating one as the other leave
 
 An alias is forward-looking armour: it guards the next signup. Unsubscribing is remediation: it cleans up the senders that already have you. An alias hides your address from a sender; unsubscribing removes the sender itself, at the source, so its mail stops on every device and every alias at once, including the trackers it was shipping. You need both because they act on different halves of the problem.
 
-This is where a real unsubscribe pass earns its keep. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender mailing you, and opts you out for real, whether you signed up with an alias or your real address years ago. The scan runs on your device, your email content never reaches our servers, and there is nothing to cancel afterwards. If you have never done a clean sweep, start by [mass-unsubscribing from the senders already flooding you](/blog/mass-unsubscribe-gmail), then let aliases keep the new ones out.
+This is where a real unsubscribe pass earns its keep. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender mailing you, and opts you out for real, whether you signed up with an alias or your real address years ago. It asks for read-only scopes, so it cannot send or delete mail. The scan runs on your device, your email content never reaches our servers, and there is nothing to cancel afterwards. If you hold alias services to a privacy standard, hold us to the same one: the architecture is on our [security page](/security) and the sign-in service is [open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). If you have never done a clean sweep, start by [mass-unsubscribing from the senders already flooding you](/blog/mass-unsubscribe-gmail), then let aliases keep the new ones out.
 
 ## How to use aliases and unsubscribing together
 

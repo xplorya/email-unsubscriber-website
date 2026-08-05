@@ -1,6 +1,7 @@
 ---
 title: "How to stop spam emails for good: the complete guide"
 date: "2026-06-22"
+updated: "2026-08-05"
 excerpt: "The complete map of every way to cut spam: unsubscribe, mark as spam, block, filter, mask your address, and report. Match each tool to the right sender."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -83,9 +84,9 @@ So the real skill is matching the action to the sender. Unsubscribe reaches out 
 
 Unsubscribe from the senders you remember opting into: the retailer, the newsletter, the app digest. For a legitimate company this is the clean exit, and the law is behind you. Under the U.S. [CAN-SPAM Act](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business), a commercial sender must honor your opt-out within 10 business days, and it cannot charge you or make you log in to leave.
 
-Reach for the native unsubscribe button at the top of the message, next to the sender's name, before the link buried in the footer. That button uses the one-click standard, so your mail app sends a structured request straight to the sender with no web page to load.
+Reach for the native unsubscribe button at the top of the message, next to the sender's name, before the link buried in the footer. That button uses the one-click standard from [RFC 8058](https://datatracker.ietf.org/doc/html/rfc8058), so your mail app sends a structured request straight to the sender with no web page to load. Google's [email sender guidelines](https://support.google.com/a/answer/81126) have required that header from anyone sending 5,000 messages a day to Gmail since February 2024, which is why the button now shows up on most legitimate marketing mail.
 
-Doing this across years of signups is the slow part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender in one place, and fires real one-click requests where senders support them. Your email content never reaches our servers; we never read, analyze, or monetize it. If you want the manual routes first, our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail) covers all four.
+Doing this across years of signups is the slow part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender in one place, and fires real one-click requests where senders support them. It asks for read-only access, so it cannot send or delete mail. Your email content never reaches our servers; we never read, analyze, or monetize it. Our [security page](/security) sets out the architecture behind that, including the CASA Tier 2 assessment Google requires of apps using restricted Gmail scopes. If you want the manual routes first, our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail) covers all four.
 
 ## Method 2: Mark unknown mail as spam (and never unsubscribe from it)
 
@@ -97,7 +98,7 @@ That last part is why you should never click unsubscribe inside real spam. The l
 
 Block a sender when you know the exact address and never want to hear from it again, especially one with no working unsubscribe or one that keeps mailing after you left. A block is a rule on your own account: your provider reroutes that address to Spam, Junk, or Trash whether or not the sender ever cooperates.
 
-The steps differ by app. In Gmail you block from the three-dot menu inside a message, in Outlook from More options, and in Apple Mail by tapping the sender's name. One catch on iPhone: the default keeps blocked mail in your inbox, so switch Blocked Sender Options to Move to Trash. Our [block-a-sender walkthrough](/blog/how-to-block-email-sender) has the click path for each provider. Remember what a block cannot do, though. It does not remove you from a list, and a determined sender can return from a fresh address.
+The steps differ by app. In Gmail you block from the three-dot menu inside a message, which [Google's own help page](https://support.google.com/mail/answer/8151) confirms routes that sender's future mail to Spam; in Outlook you block from More options, and in Apple Mail by tapping the sender's name. One catch on iPhone: the default keeps blocked mail in your inbox, so switch Blocked Sender Options to Move to Trash. Our [block-a-sender walkthrough](/blog/how-to-block-email-sender) has the click path for each provider. Remember what a block cannot do, though. It does not remove you from a list, and a determined sender can return from a fresh address.
 
 ## Method 4: Set filters so the cleanup runs itself
 
@@ -119,7 +120,7 @@ Three habits cut the exposure. Keep one address for people and banking, and a se
 
 ## Method 7: Report senders who ignore the law
 
-Report the senders that break the rules, because regulators build cases from volume. If a legitimate company keeps mailing past the 10-business-day window, file it. In the U.S., report at reportfraud.ftc.gov with the message's full headers and your opt-out date. In the EU, file with your national data protection authority; in the UK, the ICO.
+Report the senders that break the rules, because regulators build cases from volume. If a legitimate company keeps mailing past the 10-business-day window, file it. In the U.S., report at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) with the message's full headers and your opt-out date. In the EU, file with your national data protection authority; in the UK, the ICO takes spam-email complaints [on its own reporting page](https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-emails/).
 
 You will not get a personal reply, but each documented complaint adds weight to the file that eventually forces a repeat sender to comply or pay. Our step-by-step guide to [reporting a company that ignores your unsubscribe](/blog/how-to-report-a-company-that-ignores-unsubscribe) covers what evidence to keep and exactly where to send it.
 

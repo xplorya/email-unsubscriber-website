@@ -1,6 +1,7 @@
 ---
 title: "How to stop Amazon marketing emails"
 date: "2026-06-29"
+updated: "2026-08-05"
 excerpt: "Amazon runs marketing email across many separate lists. Here is how to stop Amazon marketing emails in two settings, and keep your order and shipping updates."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -10,6 +11,21 @@ coverAlt: "Flat vector illustration of an email-preferences panel with a toggle 
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to stop Amazon marketing emails"
+  steps:
+    - name: "Sign in on a computer"
+      text: "Open amazon.com in a normal desktop browser. The mobile app and mobile site hide several of these controls, so a desktop browser is the reliable route to the full communication settings."
+    - name: "Open your account"
+      text: "Click Accounts & Lists in the top-right corner, then Your Account. Amazon keeps the email controls behind this menu rather than anywhere inside the marketing email itself."
+    - name: "Find Communication preferences"
+      text: "Scroll to the Communication and content section and click Communication preferences. Amazon occasionally relabels these screens, so match the intent if a word has shifted since you last looked."
+    - name: "Stop the marketing email"
+      text: "Under the email settings, select 'Do not send me any marketing email for now,' then click Save changes. This is the heaviest lever on the page, and for most people it removes the majority of the flood in a single click."
+    - name: "Cut the postal marketing too"
+      text: "In the same preference center, expand the Mail category, uncheck the option to get occasional marketing about products, deals, and recommendations in the post, then save. Skip this step if you only care about email."
+    - name: "Clear the service newsletters"
+      text: "Back in Communication and content, click Email subscriptions and toggle off Kindle Daily Deals, Audible sale alerts, Prime Video, Amazon Music, and the rest one by one. Amazon notes changes can take up to five business days to register."
 faq:
   - question: "How do I stop Amazon marketing emails?"
     answer: "On a desktop browser, sign in and open Accounts & Lists, then Your Account, then Communication preferences. Under the email settings, select Do not send me any marketing email for now and Save. That covers Amazon's main promotional mail. Service newsletters such as Kindle and Audible are separate lists you switch off under Email subscriptions."
@@ -66,7 +82,7 @@ Amazon emails you more than almost anyone. Daily deals, Kindle picks, "customers
 
 An Amazon marketing email is any message Amazon sends to promote products, deals, or services rather than to confirm something you did. Daily deals, "customers who bought this also bought" recommendations, Kindle and Audible newsletters, Prime Video reminders, and price-drop alerts are all marketing. Every one of them has an off switch somewhere in your account.
 
-Transactional email is the other bucket, and it plays by different rules. Order confirmations, shipping and delivery updates, returns, and account or security notices are tied to a purchase or your account, so Amazon sends them no matter what you switch off. Under the U.S. CAN-SPAM Act, only the marketing bucket carries a required opt-out. Knowing which bucket a message sits in tells you whether a setting to stop it exists at all, which is the difference between a five-minute fix and a filter you build yourself.
+Transactional email is the other bucket, and it plays by different rules. Order confirmations, shipping and delivery updates, returns, and account or security notices are tied to a purchase or your account, so Amazon sends them no matter what you switch off. Under the U.S. CAN-SPAM Act, only the marketing bucket carries a required opt-out, and the [FTC's compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) puts a message outside most of the rule when its primary purpose is confirming a transaction you already agreed to. Your mail provider draws the same line: [Google's sender guidelines FAQ](https://support.google.com/a/answer/14229414) states that one-click unsubscribe "is required only for marketing and promotional messages" and names password resets and reservation confirmations as excluded. Knowing which bucket a message sits in tells you whether a setting to stop it exists at all, which is the difference between a five-minute fix and a filter you build yourself.
 
 ## Why does Amazon keep emailing after I unsubscribe?
 
@@ -90,7 +106,7 @@ Expected outcome: Amazon's storewide promotional emails stop landing, usually wi
 
 You switch those off under Email subscriptions, a separate list from the marketing toggle above. Amazon treats Kindle, Audible, Prime Video, Amazon Music, and its other services as their own email programs, so the main opt-out does not touch them.
 
-From the same **Communication and content** section, click **Email subscriptions** (also reachable at amazon.com/gp/subscriptions). Amazon shows every newsletter, product update, and alert you are signed up for. Toggle off the ones you never read: Kindle Daily Deals, Kindle Monthly Editors' Picks, Audible sale alerts, and the rest, one by one. Amazon's [subscription-preferences page](https://www.amazon.com/gp/help/customer/display.html?nodeId=GXSTUM6E6RZDAQRY) covers this second panel and notes changes can take up to five business days to register.
+From the same **Communication and content** section, click **Email subscriptions** (signed-in shortcut: `amazon.com/gp/gss/subscriptions`). Amazon shows every newsletter, product update, and alert you are signed up for. Toggle off the ones you never read: Kindle Daily Deals, Kindle Monthly Editors' Picks, Audible sale alerts, and the rest, one by one. Amazon's [subscription-preferences page](https://www.amazon.com/gp/help/customer/display.html?nodeId=GXSTUM6E6RZDAQRY) covers this second panel and notes changes can take up to five business days to register.
 
 The tedium here is real. There is no master switch for the service newsletters, so you clear them individually, and a service you enroll in later adds a fresh line. Amazon is not alone in scattering these controls; [LinkedIn](/blog/stop-linkedin-emails) and [YouTube](/blog/stop-youtube-emails) bury their email switches across just as many menus. This is the same seasonal churn that fills every inbox around [Black Friday and Prime Day](/blog/black-friday-email-overload), when Amazon and every store timing a sale to the same days open the taps at once.
 
@@ -98,7 +114,7 @@ The tedium here is real. There is no master switch for the service newsletters, 
 
 No. Amazon offers no setting to turn off order confirmations, shipping updates, or delivery notices, because those are transactional messages tied to a purchase. They are not marketing, so no unsubscribe option exists for them anywhere in your account.
 
-If they clutter your inbox, the fix lives in your own mail app rather than in Amazon's settings. Create a filter that catches mail from Amazon's order addresses and routes it to a label or the archive, so it skips your inbox while staying searchable when a package goes missing. Our guide to [blocking and filtering a sender](/blog/how-to-block-email-sender) walks through building that rule in Gmail, Outlook, and Apple Mail. Filter these; do not block them, or you lose the delivery update you might need.
+If they clutter your inbox, the fix lives in your own mail app rather than in Amazon's settings. Create a filter that catches mail from Amazon's order addresses and routes it to a label or the archive, so it skips your inbox while staying searchable when a package goes missing. Gmail builds this from any message: [Google's filter documentation](https://support.google.com/mail/answer/6579) has you open the email, click **More**, choose **Filter messages like these**, then pick an action, since a filter can "send email to a label, or archive, delete, star, or automatically forward your mail." Our guide to [blocking and filtering a sender](/blog/how-to-block-email-sender) walks through building that rule in Gmail, Outlook, and Apple Mail. Filter these; do not block them, or you lose the delivery update you might need.
 
 ## What is the difference between communication preferences and advertising preferences?
 
@@ -119,15 +135,19 @@ The takeaway from the table: two of these four levers touch your email, one touc
 
 A few days, in most cases. Amazon says the change takes some time to register, and its subscription-preferences page lists up to five business days for email settings to take effect. Give it a week before you decide the switch failed.
 
+Your mail provider expects faster. Google's sender guidelines FAQ asks bulk senders to fulfill unsubscribe requests within 48 hours, and since November 2025 Google has ramped up enforcement with temporary and permanent rejections for non-compliant traffic. Amazon sends far more than the 5,000 messages a day to Gmail accounts that make those rules bite, so it has a delivery reason to move quickly, not just a legal one.
+
 There is a legal backstop too. Under the US CAN-SPAM Act, a sender has ten business days to honor an opt-out request, per the [FTC's compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). If Amazon promotional mail is still arriving two or three weeks after you saved the setting, the change likely did not stick. Sign in on a desktop browser and confirm the marketing toggle is still off, since a later click somewhere in your account can quietly flip it back.
 
 ## What about the unsubscribe link at the bottom of the email?
 
 That link works, but it only leaves the one list. Every Amazon marketing email carries an **Unsubscribe** link in its footer, and clicking it removes you from that specific program and drops you into your communication preferences. Because Amazon mails you from many separate lists, the next campaign from a different list still shows up the next morning.
 
-The link has one quiet advantage worth knowing. When your mail app exposes its own unsubscribe control, built from the message's List-Unsubscribe header, you can opt out [without opening the email at all](/blog/unsubscribe-without-opening-email), so no tracking pixel fires and nothing confirms your address is active. That is the cleaner move for a single sender.
+The link has one quiet advantage worth knowing. When your mail app exposes its own unsubscribe control, built from the message's `List-Unsubscribe` header, you can opt out [without opening the email at all](/blog/unsubscribe-without-opening-email), so no tracking pixel fires and nothing confirms your address is active. [RFC 8058](https://www.rfc-editor.org/rfc/rfc8058.html) defines the POST behind that button, and [Google's sender guidelines](https://support.google.com/a/answer/81126) have required both the `List-Unsubscribe` and `List-Unsubscribe-Post` headers from 5,000-a-day senders since February 2024, which is why the control shows up on Amazon mail in the first place.
 
-For years of buildup across Amazon's many lists plus every other store in your inbox, clearing them one footer link at a time is slow. If most of that backlog is retail promotions, [clearing the Gmail Promotions tab in bulk](/blog/delete-all-promotions-gmail) empties months of it in a single pass. To shut the senders off at the source instead, a browser-based tool like [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook inbox in one pass, surfaces every sending address Amazon and others mail you from, and fires a genuine one-click opt-out wherever the sender supports the standard. The scan runs on your device, so we never read, analyze, or monetize your email content, the access is read-only, and the session expires in about an hour with no lingering token. Its "still emailing" filter also flags the senders that keep mailing after you left, so you know exactly which ones ignored the request.
+Gmail stacks those controls into one screen. Its [Manage subscriptions panel](https://support.google.com/mail/answer/15621070) lists senders by recent volume, and Google says that when you unsubscribe there, "Gmail unsubscribes you from all active mailing lists related to the sender," which reaches further into Amazon's tangle of programs than one footer link does. Outlook.com keeps a parallel list under [Settings, then Mail, then Subscriptions](https://support.microsoft.com/en-us/outlook/how-to-manage-email-subscriptions-in-outlook-com). Neither panel replaces the account-level toggle, since Amazon's storewide marketing switch still lives in Communication preferences.
+
+For years of buildup across Amazon's many lists plus every other store in your inbox, clearing them one footer link at a time is slow. If most of that backlog is retail promotions, [clearing the Gmail Promotions tab in bulk](/blog/delete-all-promotions-gmail) empties months of it in a single pass. To stop the senders rather than the symptom, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every sender at once. To shut the senders off at the source instead, a browser-based tool like [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or personal Outlook inbox in one pass, surfaces every sending address Amazon and others mail you from, and fires a genuine one-click opt-out wherever the sender supports the standard. The scan runs on your device, so we never read, analyze, or monetize your email content, the access is read-only, and the session expires in about an hour with no lingering token. Its "still emailing" filter also flags the senders that keep mailing after you left, so you know exactly which ones ignored the request.
 
 ## The takeaway
 

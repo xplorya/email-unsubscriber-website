@@ -1,6 +1,6 @@
 <script lang="ts">
   import { SITE_URL } from '$lib/utilities/constants'
-  import { captureEvent } from '$lib/utilities/posthog'
+  import { captureAnonymousEvent } from '$lib/utilities/posthog'
 
   interface Props {
     slug: string
@@ -21,7 +21,7 @@
   )
 
   function handleClick() {
-    captureEvent('blog_cta_click', { slug, cta_label: ctaTitle, cta_target: href })
+    captureAnonymousEvent('blog_cta_click', { slug, cta_label: ctaTitle, cta_target: href })
   }
 </script>
 

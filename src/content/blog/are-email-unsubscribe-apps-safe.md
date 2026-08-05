@@ -1,6 +1,7 @@
 ---
 title: "Are email unsubscribe apps safe? What inbox access really means"
 date: "2026-05-22"
+updated: "2026-08-05"
 excerpt: "Some unsubscribe apps are safe, some sell your data. Learn what OAuth scopes, refresh tokens, and cloud processing mean so you can vet any app before you connect it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -27,6 +28,8 @@ faq:
     answer: "Some charge nothing because your inbox is the product. Free tools like Unroll.me and Cleanfox have monetized by extracting purchase data from users' emails and selling market-research analytics built on it. Paid one-off or subscription tools charge money instead, which removes the incentive to harvest and resell what they see in your mail."
   - question: "Is it safer to unsubscribe manually or with an app?"
     answer: "Neither is automatically safer. Manual unsubscribing avoids granting inbox access but exposes you to fake unsubscribe links one message at a time. A well-built app never asks you to click those links, but you hand it access to your mailbox. The safe choice depends on the app's scopes, where it processes email, and how it makes money."
+  - question: "How can I verify an unsubscribe app's privacy claims instead of trusting them?"
+    answer: "Look for evidence you can check without the company's help. Read the OAuth scope on the consent screen yourself. Check your provider's connected-apps page to see whether access persisted. Read the source code if any part of the app is published openly. A security assessment from an authorized lab and an open repository are checkable; a privacy policy sentence is not."
 ---
 
 <!--
@@ -114,7 +117,7 @@ The lesson is not that every free tool sells your data. It is that a free tool n
 
 A security certification tells you an app passed an independent review, which is real signal, but it is narrower than most people assume. Knowing what it does and does not cover keeps you from over-trusting a badge.
 
-CASA stands for Cloud Application Security Assessment, run by the App Defense Alliance, an industry group Google leads. Google requires it of any app using restricted Gmail scopes, and it is built on the OWASP Application Security Verification Standard. It comes in tiers: Tier 1 is a self-assessment, Tier 2 requires a third-party security scan by an authorized lab, and Tier 3 adds a full manual penetration test. Verified apps must be reassessed at least once a year to keep their access. You can read Google's own explanation on its [restricted scope verification page](https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification).
+CASA stands for Cloud Application Security Assessment, run by the [App Defense Alliance](https://appdefensealliance.dev/casa), an industry group Google leads. Google requires it of any app using restricted Gmail scopes, and it is built on the [OWASP Application Security Verification Standard](https://owasp.org/www-project-application-security-verification-standard/). It comes in tiers: Tier 1 is a self-assessment, Tier 2 requires a third-party security scan by an authorized lab, and Tier 3 adds a full manual penetration test. Verified apps must be reassessed at least once a year to keep their access. You can read Google's own explanation on its [restricted scope verification page](https://developers.google.com/identity/protocols/oauth2/production-readiness/restricted-scope-verification).
 
 What CASA proves: the app handles data securely, protects credentials, and can delete user data on request. What it does not prove: that the app refuses to sell data, or that it processes email on your device rather than in its cloud. Those are business and architecture choices a security scan does not judge. Treat a CASA badge as necessary but not sufficient. It means the app cleared a real bar; it does not answer the money question or the location question above.
 
@@ -136,9 +139,9 @@ Fair is fair, so here are our own answers to the five questions, and one thing c
 
 - **Scope:** read-only. We request read access, never send or delete permissions. We cannot email as you or erase anything.
 - **Persistent access:** none by design. We do not use refresh tokens. Your session dies with your provider's access token in about an hour, and there is no standing key to reopen later.
-- **Processing location:** your browser. The scan runs on your device, your email content never reaches our servers, and the email access token itself is never sent to or through our backend. You do not have to take our word for it, because our authentication service is open source and our architecture is laid out on our [security page](/security).
+- **Processing location:** your browser. The scan runs on your device, your email content never reaches our servers, and the email access token itself is never sent to or through our backend. You do not have to take our word for it. The service that performs the token exchange is published at [github.com/micro-solutions-llc/email-unsubscriber-open-oauth](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth), so you can read how the token is isolated, and the rest of the architecture is laid out on our [security page](/security).
 - **Money:** a one-off payment, not a data business. You pay [once for full access](/#pricing), so we have no reason to touch your mail beyond helping you clean it. To be precise about our own guard rails, we do run product analytics on how the app is used, with cookie consent. We never read, analyze, or monetize the content of your emails.
-- **Verification:** independently reviewed. We cleared [Google's CASA Tier 2](/blog/casa-t2-validated) with an authorized assessor.
+- **Verification:** independently reviewed. We cleared [Google's CASA Tier 2](/blog/casa-t2-validated) with an authorized assessor, and we run continuous static analysis and dependency scanning against the full OWASP ASVS catalog rather than the 73 CWEs Tier 2 requires. The current finding count is published on the [security page](/security) so you can check it against what we say here.
 
 Competitors beat us in one area: the full cloud tools do more. Because they hold your mail on their servers, they can offer standing filter rules, scheduled digests, automatic sorting, and inbox analytics that an in-browser tool with no persistent access simply cannot. If you want a mailbox-management suite, one of them may suit you better. We traded that breadth for an architecture where the privacy is structural, not a policy you have to trust.
 

@@ -1,6 +1,7 @@
 ---
 title: "Spy pixels: the invisible trackers in more than half of your emails"
 date: "2026-05-20"
+updated: "2026-08-05"
 excerpt: "Open a marketing email and a hidden 1×1 pixel often reports your open time, location, and device back to the sender. Here's how to block it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -91,7 +92,7 @@ Apple announced Mail Privacy Protection at WWDC in June 2021 and shipped it that
 
 The catch is in the scope. Mail Privacy Protection is a feature of the Apple Mail app, not of your iPhone. Read the same message in the Gmail app, Outlook, Spark, or Edison on the same device and you are tracked normally, because each app handles images its own way.
 
-Gmail has its own twist. It has routed remote images through Google's proxy servers since 2013, which hides your IP from the sender. But the open event still fires the first time the proxy fetches the pixel, and the timing is close enough for marketers to act on.
+Gmail has its own twist. It has routed remote images through Google's proxy servers since 2013, which hides your IP from the sender. Google states this plainly on its [image settings help page](https://support.google.com/mail/answer/145919): senders cannot use image loading to learn about your computer or location, and cannot use the image to set or read cookies. What the proxy does not stop is the open event itself, which still fires the first time the proxy fetches the pixel, and the timing is close enough for marketers to act on.
 
 No mainstream client gives you total pixel privacy out of the box; you have to turn it on yourself.
 
@@ -111,4 +112,6 @@ Regulators are starting to treat pixels like cookies. France's data authority, t
 
 Every marketing email you open is a small data leak unless you closed it yourself. The pixel never asks for permission. Rendering the message is consent enough, as far as the sender is concerned.
 
-Blocking pixels in one client only protects you in that client. Open the same inbox on your phone, or in another app, and the pings resume. The one fix that follows you everywhere is removing the sender. Unsubscribing stops the pixels at the source, on every device, for good. That is the same reasoning behind [the rules for safely unsubscribing](/blog/is-it-safe-to-click-unsubscribe), and it is why we built our tool to opt you out for real instead of hiding the mail behind a filter. A filter needs ongoing access to your inbox to keep working; if you're weighing any unsubscribe app, [check what inbox access it really needs first](/blog/are-email-unsubscribe-apps-safe). Fewer senders mean fewer tracking pixels on every device you own.
+Blocking pixels in one client only protects you in that client. Open the same inbox on your phone, or in another app, and the pings resume. The one fix that follows you everywhere is removing the sender. Unsubscribing stops the pixels at the source, on every device, for good. That is the same reasoning behind [the rules for safely unsubscribing](/blog/is-it-safe-to-click-unsubscribe), and it is why we built our tool to opt you out for real instead of hiding the mail behind a filter. A filter needs ongoing access to your inbox to keep working; if you're weighing any unsubscribe app, [check what inbox access it really needs first](/blog/are-email-unsubscribe-apps-safe).
+
+Applied to us, that check reads: read-only scopes, so we cannot send or delete mail; the scan runs in your browser, so your email content never reaches our servers; no refresh token, so there is no standing access once your session ends. The [security page](/security) sets it out, and the service handling the sign-in token is [open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). Fewer senders mean fewer tracking pixels on every device you own.

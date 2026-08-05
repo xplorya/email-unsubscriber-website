@@ -1,6 +1,7 @@
 ---
 title: "How to find every account linked to your email address"
 date: "2026-06-27"
+updated: "2026-08-05"
 excerpt: "No single button lists every account tied to your email. Four practical methods to reconstruct the full list, then close the ones you never use."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -10,6 +11,23 @@ coverAlt: "Flat vector illustration of a cream envelope with teal threads fannin
 featured: false
 draft: false
 readiness: "Ready for review"
+howto:
+  name: "How to find every account linked to your email address"
+  steps:
+    - name: "Search your inbox for signup words"
+      text: "In Gmail or Outlook, search one at a time for welcome, verify your email, confirm your account, and activate your account. Follow up with your receipt, your order, and your subscription to catch stores that skipped a formal welcome email."
+    - name: "Search all your mail, not just the inbox"
+      text: "Include archived, spam, and trash messages, since old confirmations are usually archived. In Gmail, run the search from the All Mail view; in Outlook, choose to search all folders. Narrow to the subject line when the results balloon."
+    - name: "Check your Sign in with Google connections"
+      text: "Open myaccount.google.com/connections, or reach it from your Google Account under Security. The page lists apps you signed into with Google and apps you granted broader account access. Select an entry and choose See details to read what it can reach."
+    - name: "Check Sign in with Apple"
+      text: "On an iPhone or iPad, open Settings, tap your name at the top, then tap Sign in with Apple. On the web, sign in at account.apple.com and open Sign-In and Security. Some developers share one account across several apps, so removing one can affect all of them."
+    - name: "Open your password manager"
+      text: "Scroll the saved-logins list in Chrome, Safari, iCloud Keychain, 1Password, or Bitwarden. Every row is a service holding your address. The vault only shows logins you saved, so treat it as one strong source rather than the whole answer."
+    - name: "Run your address through Have I Been Pwned"
+      text: "Type your address at haveibeenpwned.com and it lists every disclosed breach it appeared in, with the date of each and what was exposed. It checks breaches rather than accounts, so a service that was never breached will not appear."
+    - name: "Close the dead accounts and quiet the live ones"
+      text: "Delete accounts you will not use again, since a dormant one still carries your data into the next breach. For accounts you keep, unsubscribe at the source, and hand out a masked alias or a burner address at your next signup."
 faq:
   - question: "How do I find all accounts linked to my email address?"
     answer: "No single button lists them, so you reconstruct the list from four sources. Search your inbox for signup words like welcome, verify your email, and confirm your account. Check the Sign in with Google and Sign in with Apple app lists. Open your password manager's saved logins. Then run your address through Have I Been Pwned to catch accounts on services that were later breached."
@@ -18,7 +36,7 @@ faq:
   - question: "How do I see what apps use Sign in with Google?"
     answer: "Sign in to your Google Account, open Security, and find your connections to third-party apps and services, or go straight to myaccount.google.com/connections. The page lists every app you signed into with Google, plus apps you granted account access. Select any entry to see what it can reach, and remove access for anything you no longer use or recognize."
   - question: "How do I check which apps use Sign in with Apple?"
-    answer: "On an iPhone or iPad, open Settings, tap your name at the top, then tap Sign in with Apple to see every app tied to your Apple Account. On the web, sign in at appleid.apple.com and open the Sign-In and Security section. Select an app to stop using Sign in with Apple for it, which signs you out of that app."
+    answer: "On an iPhone or iPad, open Settings, tap your name at the top, then tap Sign in with Apple to see every app tied to your Apple Account. On the web, sign in at account.apple.com, the address that replaced appleid.apple.com, and open Sign-In and Security. Select an app and tap Delete to stop using Sign in with Apple for it. Some developers share one account across several apps, so this can affect all of them."
   - question: "Does Have I Been Pwned show all my accounts?"
     answer: "No. Have I Been Pwned checks breaches, not accounts. It tells you which leaked databases your address appears in, which hints at where you held accounts, but it only covers breaches that have been disclosed and indexed. An account on a service that was never breached, or whose breach is not public, will not appear. Use it alongside an inbox search, not instead of one."
   - question: "How do I find old accounts I forgot about?"
@@ -83,23 +101,23 @@ The outcome is a scrollable list of senders you once registered with. Some you w
 
 Check the connected-app lists that Google and Apple keep for you. When you tap "Sign in with Google" or "Sign in with Apple" instead of making a password, that provider records the link, so both keep a running list of the apps you signed into. This is the only reliable way to find accounts that never created a password for you to look up.
 
-For Google, sign in to your Google Account, open **Security**, and find "Your connections to third-party apps and services," or go straight to `myaccount.google.com/connections`. The page groups your links: apps you signed into with Google, and apps you granted broader account access. Select any entry to see what it can reach, and remove access for anything you do not recognize.
+For Google, sign in to your Google Account, open **Security**, and find "Your connections to third-party apps and services," or go straight to `myaccount.google.com/connections`. The page groups your links: apps you signed into with Google, and apps you granted broader account access. Select an entry and choose **See details** to read what it can reach. [Google's help page](https://support.google.com/accounts/answer/13533235) names a different exit button for each kind of link: **Remove access** for an app holding account data, **Stop using Sign in with Google** for a login-only connection, and **Delete link** for a linked account.
 
-For Apple, open **Settings** on your iPhone or iPad, tap your name at the top, then tap **Sign in with Apple** to see every app tied to your Apple Account. On the web, sign in at `appleid.apple.com` and open the **Sign-In and Security** section. Selecting an app lets you stop using Sign in with Apple for it, which signs you out of that app on your devices.
+For Apple, open **Settings** on your iPhone or iPad, tap your name at the top, then tap **Sign in with Apple** to see every app tied to your Apple Account. On the web, sign in at [account.apple.com](https://support.apple.com/en-us/111001), the address that replaced appleid.apple.com, and open **Sign-In and Security**. Select an app, then tap **Delete** to stop using Sign in with Apple for it. [Apple's guide](https://support.apple.com/en-us/102571) adds a catch worth reading before you tap: some developers issue one Sign in with Apple account across several of their apps, so stopping it for one stops it for all of them.
 
-If you also use "Sign in with Facebook," Facebook keeps the same kind of list under its Settings, in the "Apps and websites" section. Between them, these three cover most of the passwordless accounts your inbox search will miss.
+If you also use "Sign in with Facebook," Facebook keeps the same kind of list in Settings under [Apps and websites](https://www.facebook.com/help/218345114850283), where you can review or remove each connection. Between them, these three cover most of the passwordless accounts your inbox search will miss.
 
 ## What does your password manager show you?
 
 A password manager holds one entry per site you saved a login for, so its vault is a direct index of your accounts. If you use Chrome, Safari, iCloud Keychain, 1Password, or Bitwarden, open the saved-passwords list and scroll. Every row is a service that has your email address.
 
-Two features go further. Most managers run a checkup that flags logins whose passwords turned up in a known breach, which doubles as a hint about where your address is exposed. Google's own Password Manager and Chrome flag compromised saved passwords the same way. Reviewing that list does two jobs at once: it reminds you of accounts you forgot, and it points at the ones worth closing or securing first.
+Two features go further. Most managers run a checkup that flags logins whose passwords turned up in a known breach, which doubles as a hint about where your address is exposed. Google's version, [Password Checkup](https://support.google.com/accounts/answer/9457609), sorts everything saved to your Google Account into three buckets: exposed, weak, and used in multiple accounts. You reach it at `passwords.google.com` or from Chrome under **Passwords and autofill**. Reviewing that list does two jobs at once: it reminds you of accounts you forgot, and it points at the ones worth closing or securing first.
 
 The gap to know about: a password manager only shows accounts you saved in it. Anything you typed by hand and never stored, or created before you started using the manager, will not be there. Treat the vault as one strong source, not the whole answer.
 
 ## How do you check where your email leaked in a breach?
 
-Run your address through Have I Been Pwned, the free breach-notification service run by security researcher Troy Hunt. Go to `haveibeenpwned.com`, type your address, and it lists every disclosed breach your address appeared in, with the date of each and what was exposed. Each breached service on that list is somewhere you almost certainly had an account.
+Run your address through [Have I Been Pwned](https://haveibeenpwned.com/), the free breach-notification service security researcher Troy Hunt has [run since 2013](https://haveibeenpwned.com/About). Type your address and it lists every disclosed breach it appeared in, with the date of each and what was exposed. Each breached service on that list is somewhere you almost certainly had an account. The index is not small: as of August 2026 the site reports 1,022 breached websites and just under 17.8 billion pwned addresses.
 
 One limit matters, and it is easy to misread. Have I Been Pwned checks breaches, not accounts. It surfaces services that were breached and had their data indexed, so an account on a company that was never breached, or whose breach is not public, will not show up. It is a strong supplement to your inbox search, not a replacement for it. While you are there, turn on notifications so the service emails you when your address turns up in a future leak. For the full picture of where a leaked address travels next, and who buys it, see [where your email address goes after a data breach](/blog/who-buys-your-email-address).
 
@@ -107,9 +125,9 @@ One limit matters, and it is easy to misread. Have I Been Pwned checks breaches,
 
 Split the list into two piles: dead accounts to close, and live senders to quiet down. Each pile gets a different action.
 
-Close the dead ones. For any account you will not use again, delete it rather than leaving it dormant. A deleted account removes your data from that service and takes you out of its next breach. Look for "delete account" in the service's settings; if you cannot find it, the site `justdeleteme.xyz` catalogs the deletion link for hundreds of services.
+Close the dead ones. For any account you will not use again, delete it rather than leaving it dormant. A deleted account removes your data from that service and takes you out of its next breach. Look for "delete account" in the service's settings; if you cannot find it, [Just Delete Me](https://justdeleteme.xyz/) catalogs the direct deletion link for hundreds of services and grades each one easy, medium, hard, or impossible.
 
-Quiet the live ones. For accounts you keep but no longer want mail from, unsubscribing at the source beats deleting the messages one by one. Doing that by hand across dozens of senders is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content.
+Quiet the live ones. For accounts you keep but no longer want mail from, unsubscribing at the source beats deleting the messages one by one. Doing that by hand across dozens of senders is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. It asks for read-only access, so it can see who is mailing you but cannot send or delete anything, and it appears on that same Google connections page if you want to remove it the moment you finish. The scan runs on your device, and we never read, analyze, or monetize your email content.
 
 Then change how you sign up. The reason this cleanup took an afternoon is that your real address went to every one of those services. Going forward, hand out a [masked alias](/blog/email-alias-services-compared) for accounts you might keep, and a [burner address](/blog/burner-email-address) for one-time signups you will never revisit. The next breach burns the alias instead of your main inbox, and you learn exactly which service leaked it.
 

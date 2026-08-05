@@ -1,4 +1,4 @@
-import type { FaqItem, Post } from './types'
+import type { FaqItem, HowTo, Post } from './types'
 
 /**
  * Eagerly import every markdown file under `src/content/blog/`.
@@ -9,6 +9,7 @@ type MdsvexModule = {
   metadata: Record<string, unknown> & {
     title: string
     date: string
+    updated?: string
     excerpt: string
     author?: string
     categories: string[]
@@ -18,6 +19,7 @@ type MdsvexModule = {
     featured?: boolean
     draft?: boolean
     faq?: FaqItem[]
+    howto?: HowTo
     /** Written by remark-reading-time plugin. Shape: { text, minutes, time, words } */
     readingTime?: { text: string; minutes: number; time: number; words: number }
   }
@@ -38,6 +40,7 @@ function toPost(path: string, mod: MdsvexModule): Post {
     title: md.title,
     slug: pathToSlug(path),
     date: md.date,
+    updated: md.updated,
     excerpt: md.excerpt,
     author: md.author ?? 'Email Unsubscriber Team',
     categories: md.categories ?? [],
@@ -47,6 +50,7 @@ function toPost(path: string, mod: MdsvexModule): Post {
     featured: md.featured,
     draft: md.draft,
     faq: md.faq,
+    howto: md.howto,
     readingTime: readingTimeText,
     Component: mod.default
   }
