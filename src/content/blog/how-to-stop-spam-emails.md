@@ -1,8 +1,8 @@
 ---
-title: "How to stop spam emails for good: the complete guide"
+title: "How to stop spam emails on Gmail and Outlook"
 date: "2026-06-22"
 updated: "2026-08-05"
-excerpt: "The complete map of every way to cut spam: unsubscribe, mark as spam, block, filter, mask your address, and report. Match each tool to the right sender."
+excerpt: "Every way to cut spam in Gmail and Outlook: unsubscribe, mark as spam, block, filter, mask your address, and report. Match each tool to the right sender."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
 tags: ["spam", "stop-spam", "inbox-cleanup", "email-privacy", "unsubscribe"]
@@ -123,6 +123,15 @@ Three habits cut the exposure. Keep one address for people and banking, and a se
 Report the senders that break the rules, because regulators build cases from volume. If a legitimate company keeps mailing past the 10-business-day window, file it. In the U.S., report at [ReportFraud.ftc.gov](https://reportfraud.ftc.gov/) with the message's full headers and your opt-out date. In the EU, file with your national data protection authority; in the UK, the ICO takes spam-email complaints [on its own reporting page](https://ico.org.uk/make-a-complaint/nuisance-calls-and-messages/spam-emails/).
 
 You will not get a personal reply, but each documented complaint adds weight to the file that eventually forces a repeat sender to comply or pay. Our step-by-step guide to [reporting a company that ignores your unsubscribe](/blog/how-to-report-a-company-that-ignores-unsubscribe) covers what evidence to keep and exactly where to send it.
+
+## How do I stop emails from a specific sender like Amazon or LinkedIn?
+
+The biggest senders hide an off switch a plain unsubscribe never reaches, so for those it pays to go straight to the source. A retailer runs a dozen separate marketing lists, and one footer link clears only the one that message came from. A social platform mirrors every in-app event into your inbox, and the switch that stops it lives in the app's own settings. We have a step-by-step guide for each of the loudest names.
+
+- **Retailers:** [Amazon spreads its marketing across a dozen lists](/blog/stop-amazon-marketing-emails), and [Shein and Temu mail from several at once](/blog/stop-temu-shein-emails). The durable fix is an account-level marketing opt-out, not the footer link.
+- **Social platforms:** [LinkedIn](/blog/stop-linkedin-emails), [YouTube](/blog/stop-youtube-emails), [Facebook and Instagram](/blog/stop-facebook-instagram-emails), and [Reddit and X](/blog/stop-reddit-x-emails) each bury an email toggle in their notification settings. Marking their mail as spam is the wrong move, since it trains your filter to hide the security alerts you still want.
+
+For anything without a settings page, fall back to the seven methods above: unsubscribe from senders you recognize, mark strangers as spam, and block the ones that will not quit.
 
 ## Your 15-minute spam-cleanup plan
 

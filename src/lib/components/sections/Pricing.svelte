@@ -1,12 +1,19 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
+  import { browser } from '$app/environment'
+  import { page } from '$app/state'
   import { loadGsap, prefersReducedMotion, revealHeading } from '$lib/utilities/gsap-utils'
-  import { APP_URL, PRICE } from '$lib/utilities/constants'
+  import { PRICE } from '$lib/utilities/constants'
+  import { buildAppUrl } from '$lib/utilities/app-url'
   import { icons } from '$lib/icons'
   import StepConnector from '$lib/components/StepConnector.svelte'
 
   // `h1` on the standalone /pricing route, `h2` as a homepage section.
   let { headingTag = 'h2' }: { headingTag?: 'h1' | 'h2' } = $props()
+
+  // Forward incoming UTM params through the marketing-site -> app hop (SSR-safe:
+  // searchParams is only read in the browser; prerender gets the default).
+  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
 
   const headingClass = 'text-3xl sm:text-4xl font-bold text-center text-(--color-text)'
 
@@ -152,7 +159,7 @@
           </p>
 
           <a
-            href={APP_URL}
+            href={appUrl}
             class="mt-8 inline-block w-full px-6 py-3.5 text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-colors duration-200"
           >
             Get Started

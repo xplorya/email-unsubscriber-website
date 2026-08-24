@@ -1,7 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import { browser } from '$app/environment'
+  import { page } from '$app/state'
   import { replaceState } from '$app/navigation'
-  import { APP_URL } from '$lib/utilities/constants'
+  import { buildAppUrl } from '$lib/utilities/app-url'
   import { captureEvent } from '$lib/utilities/posthog'
   import { icons } from '$lib/icons'
   import ThemeToggle from './ThemeToggle.svelte'
@@ -18,6 +20,10 @@
   ] as const
 
   let { hideNav = false }: { hideNav?: boolean } = $props()
+
+  // Forward incoming UTM params through the marketing-site -> app hop (SSR-safe:
+  // searchParams is only read in the browser; prerender gets the default).
+  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
 
   let scrolled = $state(false)
   // Default to `false` so the header CTA is rendered in SSR on every route
@@ -183,7 +189,7 @@
     <div class="hidden min-[860px]:flex items-center justify-end gap-2">
       {#if !heroCTAVisible}
         <a
-          href={APP_URL}
+          href={appUrl}
           onclick={() => trackGetStarted('header')}
           class="inline-flex items-center whitespace-nowrap px-3 py-1.5 text-xs font-medium rounded-lg bg-(--color-button-solid-bg) text-(--color-button-solid-fg) hover:bg-(--color-button-solid-bg-hover) transition-colors "
           in:ctaIn
@@ -199,7 +205,7 @@
     <div class="flex min-[860px]:hidden items-center justify-end gap-2">
       {#if !heroCTAVisible}
         <a
-          href={APP_URL}
+          href={appUrl}
           onclick={() => trackGetStarted('header')}
           class="inline-flex items-center whitespace-nowrap px-3 py-1.5 text-xs font-medium rounded-md bg-(--color-button-solid-bg) text-(--color-button-solid-fg) hover:bg-(--color-button-solid-bg-hover) transition-colors"
           in:ctaIn
@@ -254,7 +260,7 @@
         </a>
       {/each}
       <a
-        href={APP_URL}
+        href={appUrl}
         onclick={() => trackGetStarted('mobile_menu')}
         class="mt-4 inline-flex items-center px-6 py-3 text-base font-medium rounded-lg bg-(--color-button-solid-bg) text-(--color-button-solid-fg) hover:bg-(--color-button-solid-bg-hover) transition-colors"
       >

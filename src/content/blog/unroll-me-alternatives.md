@@ -98,7 +98,7 @@ Access type stacks on top of location. Read-only access lets a tool view your ma
 
 Cleanfox is a genuinely free, well-built mobile app, and it markets a carbon angle by framing a cleaner inbox as fewer stored emails. For a phone-first user who wants zero cost, it is a reasonable pick.
 
-The catch is the same shape as Unroll.me's. Cleanfox is made by Foxintelligence, a market-research firm now owned by NielsenIQ, and it funds the free app by monetizing anonymized purchase data extracted from your emails, such as e-commerce sales estimates. Foxintelligence says it does not sell users' personal data for ad targeting and lets you opt out of its statistics panel in your account settings. Read that as an honest trade rather than a hidden one: the app is free because your aggregated shopping data has value, and you can decline the data part while keeping the tool.
+The catch is the same shape as Unroll.me's. Cleanfox is made by Foxintelligence, a market-research firm now owned by NielsenIQ, and it funds the free app by monetizing anonymized purchase data extracted from your emails, such as e-commerce sales estimates. Foxintelligence says it does not sell users' personal data for ad targeting and lets you opt out of its statistics panel in your account settings. Read that as an honest trade rather than a hidden one: the app is free because your aggregated shopping data has value, and you can decline the data part while keeping the tool. If you are leaving Cleanfox specifically rather than Unroll.me, our [Cleanfox alternative](/blog/cleanfox-alternative) guide compares the switch on data and price.
 
 ## Does Gmail have a built-in alternative to Unroll.me?
 
@@ -117,7 +117,7 @@ Fair is fair about the limits. The full cloud suites do more, because holding yo
 Match the tool to the one thing you care about most, and the choice gets easy.
 
 - **If you want free and simple on a single Gmail account,** start with Gmail's built-in Manage subscriptions. No app, no new access, no cost.
-- **If you want a full cleanup suite with rules and digests** and you accept cloud storage plus a subscription, pick Clean Email or Leave Me Alone.
+- **If you want a full cleanup suite with rules and digests** and you accept cloud storage plus a subscription, pick Clean Email or Leave Me Alone. If you are switching from one of those two in particular, our [Clean Email alternative](/blog/clean-email-alternative) and [Leave Me Alone alternative](/blog/leave-me-alone-alternative) guides cover each move.
 - **If privacy is the whole point and you refuse to hand over standing access,** choose a browser-only, read-only tool like Email Unsubscriber and pay once.
 - **If you are in the EU,** skip Unroll.me entirely; as of 2026 it still does not serve you, and a GDPR-aligned alternative is the only working option.
 

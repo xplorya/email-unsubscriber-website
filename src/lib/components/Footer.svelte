@@ -1,5 +1,8 @@
 <script lang="ts">
-  import {APP_URL, CONTACT_EMAIL, COMPANY_NAME, COMPANY_UIC, SOCIAL_LINKS as SOCIAL_URLS} from '$lib/utilities/constants'
+  import { browser } from '$app/environment'
+  import { page } from '$app/state'
+  import {CONTACT_EMAIL, COMPANY_NAME, COMPANY_UIC, SOCIAL_LINKS as SOCIAL_URLS} from '$lib/utilities/constants'
+  import { buildAppUrl } from '$lib/utilities/app-url'
   import { icons } from '$lib/icons'
 
   interface Props {
@@ -7,6 +10,10 @@
   }
 
   let { minimal = false }: Props = $props()
+
+  // Forward incoming UTM params through the marketing-site -> app hop (SSR-safe:
+  // searchParams is only read in the browser; prerender gets the default).
+  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
 
   interface FooterLink {
     label: string
@@ -19,13 +26,13 @@
     links: FooterLink[]
   }
 
-  const COLUMNS: FooterColumn[] = [
+  const COLUMNS: FooterColumn[] = $derived([
     {
       title: 'Product',
       links: [
         { label: 'Features', href: '/#how-it-works' },
         { label: 'Pricing', href: '/pricing' },
-        { label: 'Get Started', href: APP_URL }
+        { label: 'Get Started', href: appUrl }
       ]
     },
     {
@@ -55,7 +62,7 @@
         // { label: 'FAQ', href: '#' }
       ]
     }
-  ]
+  ])
 
   const SOCIAL_LINKS = [
     { label: 'X (Twitter)', href: SOCIAL_URLS.x, icon: icons.twitter },

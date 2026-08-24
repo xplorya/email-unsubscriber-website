@@ -1,5 +1,8 @@
 <script lang="ts">
-  import { SITE_URL, APP_URL, PRICE } from '$lib/utilities/constants'
+  import { browser } from '$app/environment'
+  import { page } from '$app/state'
+  import { SITE_URL, PRICE } from '$lib/utilities/constants'
+  import { buildAppUrl } from '$lib/utilities/app-url'
   import {
     US as us,
     COMPETITORS as competitors,
@@ -8,6 +11,10 @@
   } from '$lib/utilities/comparison-data'
   import { icons } from '$lib/icons'
   import Pricing from '$lib/components/sections/Pricing.svelte'
+
+  // Forward incoming UTM params through the marketing-site -> app hop (SSR-safe:
+  // searchParams is only read in the browser; prerender gets the default).
+  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
 
   const pageTitle = 'Pricing - Email Unsubscriber'
   const pageDescription =
@@ -189,7 +196,7 @@
     </div>
 
     <a
-      href={APP_URL}
+      href={appUrl}
       class="mt-10 inline-block px-6 py-3.5 text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-colors duration-200"
     >
       Get Started

@@ -1,10 +1,17 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
-  import { APP_URL, PRICE } from '$lib/utilities/constants'
+  import { browser } from '$app/environment'
+  import { page } from '$app/state'
+  import { PRICE } from '$lib/utilities/constants'
+  import { buildAppUrl } from '$lib/utilities/app-url'
   import { captureEvent } from '$lib/utilities/posthog'
   import { loadGsap, prefersReducedMotion } from '$lib/utilities/gsap-utils'
   import { icons } from '$lib/icons'
   import HeroFloatingChips from '$lib/components/HeroFloatingChips.svelte'
+
+  // Forward incoming UTM params through the homepage -> app hop (SSR-safe:
+  // searchParams is only read in the browser; prerender gets the default).
+  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
 
   let h1El: HTMLHeadingElement | undefined = $state()
   let subtitleEl: HTMLParagraphElement | undefined = $state()
@@ -164,7 +171,7 @@
         <a
           bind:this={ctaEl}
           id="hero-cta"
-          href={APP_URL}
+          href={appUrl}
           onclick={() => captureEvent('get_started_click', { location: 'hero' })}
           class="hero-cta-button inline-block px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-all duration-200"
         >
