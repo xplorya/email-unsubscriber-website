@@ -175,7 +175,7 @@
           onclick={() => captureEvent('get_started_click', { location: 'hero' })}
           class="hero-cta-button inline-block px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-all duration-200"
         >
-          Get Started
+          Unchain Your Inbox Now
         </a>
       </div>
 
