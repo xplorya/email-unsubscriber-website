@@ -140,7 +140,7 @@ It depends on how many senders you are clearing, whether you use more than one i
 | Cloud unsubscribe suite | Yes | Yes | Often | Full read/write, persistent | Subscription, or a timed pass |
 | Email Unsubscriber | Yes | Yes | Gmail + Outlook | Read-only, browser-only, ~1h session | One-off, see [pricing](/#pricing) |
 
-Bottom line: for a light cleanup, Gmail's built-in Manage subscriptions panel is the right call and costs nothing. For years of buildup across a large inbox, or if you want to catch senders who keep mailing after you leave, a browser-based app that reviews everything at once saves the repetitive clicking without asking for standing access to your mail.
+For a light cleanup, Gmail's built-in Manage subscriptions panel is the right call and costs nothing. For years of buildup across a large inbox, or if you want to catch senders who keep mailing after you leave, a browser-based app that reviews everything at once saves the repetitive clicking without asking for standing access to your mail.
 
 ## Why do emails keep coming after you unsubscribe?
 

@@ -142,7 +142,7 @@
                 </div>
                 <p class="text-sm text-(--color-text-secondary) leading-relaxed">
                   Our authentication service is fully open-source for complete transparency
-                  and independent verification. You don't have to trust our word — you can
+                  and independent verification. You don't have to trust our word - you can
                   inspect every line of code yourself.
                 </p>
                 <a href="https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth" target="_blank" rel="noopener noreferrer"
@@ -231,7 +231,7 @@
 <!--      </div>-->
     </div>
 
-    <FootnoteExpander id="privacy-tech" triggerText="Learn more about our privacy-first technology — tap to expand">
+    <FootnoteExpander id="privacy-tech" triggerText="Learn more about our privacy-first technology - tap to expand">
       <div class="group card-elevated p-6 rounded-xl border border-(--color-border)" style="background: linear-gradient(to bottom, var(--color-accent-gradient-from), var(--color-bg));">
         <div class="flex items-center gap-3 mb-4">
           <div class="icon-glow w-10 h-10 rounded-full bg-(--color-accent-light) flex items-center justify-center">
@@ -240,7 +240,7 @@
           <h4 class="font-semibold text-(--color-text)">Proprietary On-Device Algorithm</h4>
         </div>
         <p class="text-sm text-(--color-text-secondary) leading-relaxed">
-          Email scanning and analysis happens entirely on your device. No email content is ever sent to or stored on our servers. The processing algorithm gets dynamically fetched on your device on-demand so it can analyze the emails locally — your inbox data never leaves your browser.
+          Email scanning and analysis happens entirely on your device. No email content is ever sent to or stored on our servers. The processing algorithm gets dynamically fetched on your device on-demand so it can analyze the emails locally - your inbox data never leaves your browser.
         </p>
       </div>
     </FootnoteExpander>

@@ -85,7 +85,7 @@ Some senders that still use an old-style web form show a plain "you have been re
 
 Hold that rule up against the scam and the gap is obvious. A confirmation that demands one more click before your removal "takes effect" is not confirming anything. It is manufacturing a reason for you to click.
 
-## What do these scam emails actually look like?
+## What do these scam emails look like?
 
 They come in two flavors, and both are built to move your finger toward the button. Recognizing the shape is most of the defense.
 
@@ -106,7 +106,7 @@ Read the message against a few concrete criteria before you touch anything. The 
 | Tone | Calm, informational | Urgent, alarming, or threatening |
 | Asks for a password or payment | Never | Sometimes, on the linked page |
 
-The bottom line: if a message arrived without you doing anything, hides what you are unsubscribing from, or insists you click again to complete the job, treat it as a scam. For a link-by-link routine when you are still unsure, our [60-second checklist for unsubscribe links](/blog/is-this-unsubscribe-link-safe) walks through reading a link's real destination before you trust it.
+If a message arrived without you doing anything, hides what you are unsubscribing from, or insists you click again to complete the job, treat it as a scam. For a link-by-link routine when you are still unsure, our [60-second checklist for unsubscribe links](/blog/is-this-unsubscribe-link-safe) walks through reading a link's real destination before you trust it.
 
 ## What should I do when one lands in my inbox?
 

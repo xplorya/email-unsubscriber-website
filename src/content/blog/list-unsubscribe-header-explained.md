@@ -97,7 +97,7 @@ The **https form** points to a web address instead. Your app contacts that addre
 | Can power true one-click? | No | Yes, with List-Unsubscribe-Post |
 | Common today | As a fallback | The primary method for bulk mail |
 
-The bottom line: most large senders list both, so an old client can fall back to email while a modern one uses the web address. When you see a comma in the header, that is usually what you are looking at.
+Most large senders list both, so an old client can fall back to email while a modern one uses the web address. When you see a comma in the header, that is usually what you are looking at.
 
 ## What is the List-Unsubscribe-Post header?
 
@@ -142,4 +142,4 @@ A dedicated tool reads the List-Unsubscribe header for every sender in one pass,
 
 The List-Unsubscribe header is the quiet line that makes the whole Unsubscribe button possible. RFC 2369 gave it two forms in 1998, a mailto address and a web address, and RFC 8058 added the List-Unsubscribe-Post line in 2017 that turns the web address into a silent one-click POST. The angle brackets, the comma, and the long token in the URL are all doing specific jobs.
 
-You can read any of it yourself. Open Show original, search for List-Unsubscribe, and the button at the top of your inbox stops being magic and starts being a line of text you can check.
+You can read any of it yourself. Open Show original, search for List-Unsubscribe, and read the line that builds the button yourself.

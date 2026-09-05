@@ -67,7 +67,7 @@ An AI email summary is a short machine-written recap of a message or thread, gen
 
 Two of the biggest providers now do this by default. On January 8, 2026, Google announced that Gmail was [entering what it called "the Gemini era,"](https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/) powered by its Gemini 3 model. Open a long conversation and, in Google's words, "Gmail synthesizes the entire conversation into a concise summary of key points." Apple got there first. It added Mail summaries with Apple Intelligence in iOS 18.1 and macOS Sequoia in October 2024, on recent iPhones and Apple-silicon Macs and iPads.
 
-The reason this matters is not the feature itself. It is that the summary is now the first thing you read, and a summary is always someone else's decision about what was important.
+The summary is now the first thing you read, and a summary is always someone else's decision about what was important.
 
 ## What is the difference between Gmail's and Apple Mail's summaries?
 
@@ -90,7 +90,7 @@ The provider's own systems read it. There is no way to summarize a message witho
 
 For Gmail, the work happens on Google's servers. Your message content is sent to Google's systems, Gemini 3 generates the summary, and the result comes back to your screen. Google states that personal Gmail content is not used to train its models, which is a real and meaningful limit. It is not the same as the content never being read; producing the summary requires reading it.
 
-For Apple Mail, Apple designed Apple Intelligence to run on your device where it can, and to send heavier requests to its Private Cloud Compute servers, which Apple says keep the data unreadable to Apple itself. In practice that means more of the summarizing stays local than with Gmail. In both cases, the important thing to understand is simple: an automated system is now reading your mail to describe it back to you.
+For Apple Mail, Apple designed Apple Intelligence to run on your device where it can, and to send heavier requests to its Private Cloud Compute servers, which Apple says keep the data unreadable to Apple itself. In practice that means more of the summarizing stays local than with Gmail. In both cases, an automated system is now reading your mail to describe it back to you.
 
 ## Can AI email summaries get your email wrong?
 

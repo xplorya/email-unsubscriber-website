@@ -116,7 +116,7 @@ Both destinations do the same job, a single master switch, but they sit in diffe
 | Can't be turned off | Account and verification emails | Security and verification emails |
 | Footer unsubscribe | Yes, per email type | Yes, per email type |
 
-Bottom line: on Reddit you flip Unsubscribe from all emails under the Emails tab, and on X you flip the master toggle under Email notifications. Neither gives a total blackout, because both hold back a small set of security emails on purpose.
+On Reddit you flip Unsubscribe from all emails under the Emails tab, and on X you flip the master toggle under Email notifications. Neither gives a total blackout, because both hold back a small set of security emails on purpose.
 
 ## Which Reddit and X emails can't you turn off?
 

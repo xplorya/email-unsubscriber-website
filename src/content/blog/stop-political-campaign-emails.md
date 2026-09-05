@@ -86,7 +86,7 @@ For email, that gap is CAN-SPAM. For text messages, it is the way the Telephone 
 
 No. CAN-SPAM regulates only commercial email. The [FTC's CAN-SPAM compliance guide](https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business) defines a covered message as a "commercial electronic mail message" whose primary purpose is "the commercial advertisement or promotion of a commercial product or service." A candidate asking you to vote, volunteer, or donate is not advertising a product, so the message falls outside the law.
 
-The consequence is concrete. A political campaign is not legally required to include an unsubscribe link, and it is not bound by the 10-business-day deadline that a retailer must meet. The link you often see in campaign email is there by choice, not by mandate. When a committee honors it, you are relying on their good practice, not on the FTC.
+A political campaign is not legally required to include an unsubscribe link, and it is not bound by the 10-business-day deadline that a retailer must meet. The link you often see in campaign email is there by choice, not by mandate. When a committee honors it, you are relying on their good practice, not on the FTC.
 
 One edge case flips this. If a message's main purpose is selling merchandise, a campaign store pushing hats and shirts for example, that email can qualify as commercial and pull CAN-SPAM back into play.
 

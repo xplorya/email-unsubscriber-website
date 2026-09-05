@@ -57,7 +57,7 @@ Forbidden: logos, watermark, caption, misspelled or garbled words, gradients, dr
 Subject: A hero cream email envelope opened to a card, with a chunky warning-triangle banner clamped across its top edge carrying a single bold exclamation mark. Where the sender avatar would sit, a cream circle holds a large caution question mark, signaling an unverified sender. A cream magnifying glass hovers over a curling link ribbon whose squiggle trails off toward a small hook shape. Beside the email, a cream stamp reads DMARC with a small cross, and a tiny padlock left ajar sits nearby. Season the gaps with a couple of floating envelopes and sparse star, dot, and plus-sign fillers. Keep the email-and-triangle pairing centered in the middle 60% of the frame.
 -->
 
-You open an email and a red bar is sitting across the top of it: *This message seems dangerous.* Maybe it is from a name you recognize, maybe it is a stranger, and now you are not sure whether to trust anything below the warning. The banner is doing its job by making you pause. Here is what it actually means.
+You open an email and a red bar is sitting across the top of it: *This message seems dangerous.* Maybe it is from a name you recognize, maybe it is a stranger, and now you are not sure whether to trust anything below the warning. The banner is doing its job by making you pause.
 
 > Gmail's red "This message seems dangerous" banner means its filters scored the message as very likely phishing, usually because many people reported similar mail, the sender failed authentication, or a link looks malicious. It is not proof. Do not click links, download attachments, or reply. Verify the sender through a channel you chose.
 

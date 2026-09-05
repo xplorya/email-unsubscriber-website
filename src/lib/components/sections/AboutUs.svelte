@@ -18,7 +18,7 @@
     {
       title: 'Transparency',
       description:
-        "Our architecture is our proof. Browser-only features isn't just a claim — it's verifiable.",
+        'Our architecture backs it up: every browser-only claim we make, you can verify yourself.',
       icon: icons.openBook
     }
   ] as const

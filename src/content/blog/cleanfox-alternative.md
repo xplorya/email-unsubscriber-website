@@ -71,7 +71,7 @@ That is more transparent than most free tools, and the opt-out is real. Still, t
 
 ## What does Cleanfox do well?
 
-Cleanfox is a genuinely free, well-built mobile app, and it is fair to say so. It runs on iOS and Android, supports Gmail, Outlook, Yahoo, iCloud, and AOL, and does more than unsubscribe: it bulk-deletes old mail, filters automatically, scores your senders, and markets a carbon angle by framing a cleaner inbox as fewer stored emails. For a phone-first user who wants zero cost and does not mind the aggregated-data trade, it is a reasonable pick.
+Cleanfox is a free, well-built mobile app. It runs on iOS and Android, supports Gmail, Outlook, Yahoo, iCloud, and AOL, and does more than unsubscribe: it bulk-deletes old mail, filters automatically, scores your senders, and markets a carbon angle by framing a cleaner inbox as fewer stored emails. For a phone-first user who wants zero cost and does not mind the aggregated-data trade, it is a reasonable pick.
 
 The transparency is worth crediting too. Cleanfox tells you the data panel exists and lets you turn it off, which is more than some free tools bother to do. If a free mobile app is what you want and the trade is one you accept knowingly, our [best unsubscribe apps roundup](/blog/best-unsubscribe-app) shows where Cleanfox sits against the paid options.
 

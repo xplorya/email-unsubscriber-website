@@ -104,7 +104,7 @@ The destination is the same in both apps, an Email screen under Notifications, b
 | Can't be turned off | Account, security, privacy emails | Login and security alerts |
 | Footer unsubscribe | Yes, per email type | Yes, per email type |
 
-Bottom line: in Facebook you drop to the lowest tier, in Instagram you switch off each toggle. Neither gives you a total blackout, because both hold back a small set of security emails on purpose.
+In Facebook you drop to the lowest tier, in Instagram you switch off each toggle. Neither gives you a total blackout, because both hold back a small set of security emails on purpose.
 
 ## What is the difference between the in-app setting and the unsubscribe link?
 

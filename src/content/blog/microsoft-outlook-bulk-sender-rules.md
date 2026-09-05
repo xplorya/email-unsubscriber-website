@@ -93,7 +93,7 @@ Microsoft also recommends, as a best practice rather than a strict rule, that bu
 
 Microsoft did not invent this. It followed Google and Yahoo, who set an almost identical bar more than a year earlier. In February 2024 both providers began requiring the same SPF, DKIM, and DMARC authentication from senders of more than 5,000 messages a day, and they went one step further by mandating a working one-click unsubscribe.
 
-With Microsoft now on board, the three providers that carry most of the world's personal email enforce the same demand. A bulk sender who wants to reach Gmail, Yahoo, and Outlook has to authenticate for all three. The era of anonymous mass mail landing in your inbox is over.
+With Microsoft now on board, the three providers that carry most of the world's personal email enforce the same demand. A bulk sender who wants to reach Gmail, Yahoo, and Outlook has to authenticate for all three, with no major provider left where unauthenticated mass mail still gets through.
 
 | Provider | In effect since | Applies to senders of | SPF + DKIM + DMARC | One-click unsubscribe | If they fail |
 |---|---|---|---|---|---|

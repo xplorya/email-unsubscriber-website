@@ -101,7 +101,7 @@ Plenty of senders skip the header, and most of the time it isn't sinister. Four 
 
 ## Why is the button missing even when the sender added the header?
 
-Here is the part most guides skip: a valid header is necessary but not sufficient. Gmail weighs the sender's trustworthiness on every message before it offers the quick action, and a header alone won't earn it. Several things can hold the button back.
+A valid header is necessary but not sufficient. Gmail weighs the sender's trustworthiness on every message before it offers the quick action, and a header alone won't earn it. Several things can hold the button back.
 
 **The sender's reputation is weak.** Gmail looks at the whole mail stream, not the single message. If a sender collects high spam complaints, low engagement, or inconsistent identity, Gmail can decide a convenient opt-out button isn't appropriate to show. Google asks bulk senders to keep the spam-complaint rate reported in Postmaster Tools below 0.3%, and ideally under 0.1%, per [its sender guidelines](https://support.google.com/a/answer/81126). Cross that line and the perks, including the button, start to disappear.
 

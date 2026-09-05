@@ -74,7 +74,7 @@ Not with one tap. Outlook handles unsubscribing one sender at a time, because ea
 3. **Sweep** and **Block**, which clear or hide a sender's mail but do not opt you out.
 4. A **third-party unsubscribe app** that reviews every sender across the inbox in one pass.
 
-Pick based on how many senders you are clearing and how much you trust an app with your mailbox. The rest of this guide walks each one.
+Pick based on how many senders you are clearing and how much you trust an app with your mailbox.
 
 ## Do you have new Outlook or classic Outlook?
 

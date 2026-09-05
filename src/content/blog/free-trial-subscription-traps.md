@@ -61,7 +61,7 @@ Subject: A hero cream price tag stamped "FREE" rests on the open jaws of a frien
 -->
 
 
-You signed up for a seven-day free trial, forgot about it, and now there is a charge on your statement and a receipt in your inbox for a service you barely used. The cancel button was easy to miss, and it turns out deleting the emails did nothing to the billing.
+You signed up for a seven-day free trial, forgot about it, and now there is a charge on your statement and a receipt in your inbox for a service you barely used. The cancel button was easy to miss, and deleting the emails did nothing to the billing.
 
 > A free-trial subscription trap is a signup that makes the free offer easy to start and the cancellation hard to find, so a trial you forget about rolls into automatic recurring charges. To escape one, cancel the billing inside your account before the deadline, then unsubscribe from the sender's list separately to stop the mail.
 
@@ -79,7 +79,7 @@ Here is the sequence a well-built trap sends, and what each message is really do
 
 1. **The welcome email.** It arrives immediately, congratulates you on the trial, and frames the whole thing as a gift. The instructions for cancelling are buried near the footer, written vaguely, or replaced by a link to an account page that only opens after you log in.
 2. **The engagement drip.** Over the trial window you get "don't lose your progress" and "you have unlocked a feature" messages. These build a sense that you have something to lose, and they quietly avoid mentioning the date your card gets charged.
-3. **The missing reminder.** This is the important one. An honest sender emails you a clear "your trial ends tomorrow and your card will be charged" notice. A trap stays silent. The message that would save you is the one it chooses not to send.
+3. **The missing reminder.** An honest sender emails you a clear "your trial ends tomorrow and your card will be charged" notice. A trap stays silent. The message that would save you is the one it chooses not to send.
 4. **The receipt.** The first email that names the charge often arrives after the money is gone. It reads as a routine transaction, not a warning, because by then the warning would be inconvenient.
 
 That silence around the billing date is a design choice. The funnel is tuned to keep you comfortable until the charge clears, then to make the receipt feel normal.
@@ -90,7 +90,7 @@ Negative option billing is legal, but only when the seller follows strict rules,
 
 Hide the renewal terms, pre-check a consent box, or route cancellation through a maze, and the practice crosses from legal into deceptive. Regulators treat that seriously. In September 2025 the [FTC secured a 2.5 billion dollar settlement with Amazon](https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-secures-historic-25-billion-settlement-against-amazon), covering a 1 billion dollar civil penalty and up to 1.5 billion dollars in refunds to an estimated 35 million consumers, over allegations that Amazon enrolled people in Prime without clear consent and made cancellation deliberately hard.
 
-You may have heard of the FTC's "Click-to-Cancel" rule, which would have required cancellation to be as easy as signup and mandated trial-ending reminders. Note the current status: on July 8, 2025, days before the rule's main requirements took effect, the Eighth Circuit Court of Appeals vacated it in full in [*Custom Communications, Inc. v. Federal Trade Commission*](https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf), No. 24-3137. The ground was procedural: the court held the FTC skipped a preliminary regulatory analysis required for a rule with an annual economic effect of at least $100 million. The older ROSCA requirements still apply, and the FTC has said it is starting a fresh rulemaking on negative options. This is general information, not legal advice.
+You may have heard of the FTC's "Click-to-Cancel" rule, which would have required cancellation to be as easy as signup and mandated trial-ending reminders. That rule's status changed fast: on July 8, 2025, days before its main requirements took effect, the Eighth Circuit Court of Appeals vacated it in full in [*Custom Communications, Inc. v. Federal Trade Commission*](https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf), No. 24-3137. The ground was procedural: the court held the FTC skipped a preliminary regulatory analysis required for a rule with an annual economic effect of at least $100 million. The older ROSCA requirements still apply, and the FTC has said it is starting a fresh rulemaking on negative options. This is general information, not legal advice.
 
 ## How do I spot a free-trial trap before I sign up?
 

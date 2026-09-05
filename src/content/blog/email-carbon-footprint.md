@@ -60,7 +60,7 @@ You saw the post telling you to delete your old emails to save the planet, and n
 
 > Deleting stored emails does almost nothing for the climate. An archived message sits on a data center that runs 24/7 whether it exists or not, so deleting it saves close to zero. Email's real footprint lives in the devices you use and in the messages senders keep transmitting. Stopping unwanted sends beats emptying your archive.
 
-The carbon cost of email is real but small, and most of the popular advice about it points at the wrong lever. This piece walks through what a single email actually costs, why deleting old mail barely registers, where the footprint really sits, and the one move that does more than the rest. Every figure carries a named source and a date.
+The carbon cost of email is real but small, and most of the popular advice about it points at the wrong lever. Every figure below carries a named source and a date.
 
 ## How much CO2 does one email actually produce?
 

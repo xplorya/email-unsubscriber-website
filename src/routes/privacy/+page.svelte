@@ -169,7 +169,7 @@
     <section id="how-it-works" class="mb-8">
       <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">5. How Our Service Works</h2>
       <p class="text-(--color-text-secondary) leading-relaxed mb-4">
-        Understanding our architecture helps explain why your data stays private:
+        Your data stays private because of how the service is built:
       </p>
       <div class="space-y-4">
         <div class="flex items-start gap-3 p-3 bg-slate-50 dark:bg-slate-800/50 rounded-lg">

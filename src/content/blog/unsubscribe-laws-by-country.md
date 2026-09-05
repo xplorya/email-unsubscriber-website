@@ -84,7 +84,7 @@ Five major regimes cover most inboxes. The table maps the consent model, the dea
 | Canada (CASL) | Opt-in (express) | 10 business days | CRTC | C$10M per violation (business) |
 | Australia (Spam Act 2003) | Opt-in (express or inferred) | 5 business days | ACMA | Court civil penalties (CBA fined A$7.5M, 2024) |
 
-Bottom line: the US gives senders the most room and you the least protection, Australia demands the fastest exit, and Canada sets the highest bar for consent and the steepest per-violation fine. The sections below unpack each one.
+Bottom line: the US gives senders the most room and you the least protection, Australia demands the fastest exit, and Canada sets the highest bar for consent and the steepest per-violation fine.
 
 ## What are your unsubscribe rights in the United States?
 

@@ -11,9 +11,9 @@
   const NAV_ITEMS = [
     { label: 'Home', href: '/#home' },
     { label: 'Why Us', href: '/#why' },
-    { label: 'How It Works', href: '/#how-it-works' },
-    { label: 'Pricing', href: '/#pricing' },
     { label: 'Compare', href: '/#comparison' },
+    { label: 'Pricing', href: '/#pricing' },
+    { label: 'How It Works', href: '/#how-it-works' },
     { label: 'Preview', href: '/#demo' },
     { label: 'Trust', href: '/#trust' },
     { label: 'About', href: '/#about' }

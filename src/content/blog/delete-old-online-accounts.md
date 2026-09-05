@@ -66,7 +66,7 @@ If you have not built the list of accounts tied to your address yet, start with 
 
 Because every account you keep is a copy of your data sitting on a server you do not control, and a live entry in that company's next breach. A dormant account is not harmless. It is a login you no longer watch, holding an old password you may have reused, on a company whose security is now entirely out of your hands.
 
-Deleting the account removes most of that data from the service and takes you out of its next leak. That matters more than it sounds, because a leaked address does not sit still. It gets copied, merged with older breaches, and resold across the market we mapped in [where your email address goes after a data breach](/blog/who-buys-your-email-address). Each account you close is one fewer place that can feed your address into that chain.
+Deleting the account removes most of that data from the service and takes you out of its next leak. A leaked address does not sit still: it gets copied, merged with older breaches, and resold across the market we mapped in [where your email address goes after a data breach](/blog/who-buys-your-email-address). Each account you close is one fewer place that can feed your address into that chain.
 
 There is an inbox payoff too. A live account keeps sending you receipts, security alerts, and marketing mail long after you stop using it. Close the account and that sender stops at the source, which is one less line in your morning triage.
 

@@ -47,7 +47,7 @@
     <p class="text-sm text-slate-500 mb-8">Last Updated: April 22, 2026</p>
 
     <p class="text-(--color-text-secondary) leading-relaxed mb-8">
-      We believe security claims should be verifiable, not just marketable. This report details our verification status, security tooling, and how to confirm our claims yourself.
+      Security claims should be verifiable. This report lists our verification status, our security tooling, and the steps you can take to confirm each claim yourself.
     </p>
 
     <!-- Section 1: Google Verification Status -->

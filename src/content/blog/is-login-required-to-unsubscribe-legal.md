@@ -89,7 +89,7 @@ Usually to slow you down or to collect something, occasionally by pure accident.
 - **Data harvest.** The wall fronts a form that wants a reason, a phone number, or a fresh confirmation of who you are.
 - **Bad engineering.** The unsubscribe link points at a generic login because nobody wired up a proper one-click flow.
 
-Here is the part that matters to you: the sender's motive does not change the law. A mandatory login is non-compliant whether it grew out of a growth-team tactic or a lazy redirect. The regulator looks at the barrier, not the intent behind it.
+The sender's motive does not change the law. A mandatory login is non-compliant whether it grew out of a growth-team tactic or a lazy redirect. The regulator looks at the barrier, not the intent behind it.
 
 ## Is a login wall ever allowed?
 

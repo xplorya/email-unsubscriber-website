@@ -112,11 +112,11 @@ Report it as spam. Do not delete it first, and do not RSVP.
 2. **Click More actions,** the three-dot menu inside the event.
 3. **Select Report as spam,** then confirm.
 
-According to [Google Calendar Help](https://support.google.com/calendar/answer/13155911), reporting an event removes it from your calendar, and if the event recurs, the entire series goes with it. Google also blocks that organizer from sending you future invites and feeds the report into its spam filters, which sharpens detection for everyone. Crucially, no reply email is sent to the spammer. That silence is the whole difference between reporting and declining. One tells the sender nothing; the other tells them you are home.
+According to [Google Calendar Help](https://support.google.com/calendar/answer/13155911), reporting an event removes it from your calendar, and if the event recurs, the entire series goes with it. Google also blocks that organizer from sending you future invites and feeds the report into its spam filters, which sharpens detection for everyone. No reply email is sent to the spammer. That silence is the whole difference between reporting and declining. One tells the sender nothing; the other tells them you are home.
 
 ## What if there's no "Report as spam" option?
 
-Some spam events cannot be reported, because reporting only works on events that arrived through Google Calendar itself. Google's help notes that "calendar events created by another provider, app, or service can't be reported as spam," so the button simply will not appear on those. A spammer who pushed the event through a different calendar system slips past the report tool.
+Some spam events cannot be reported, because reporting only works on events that arrived through Google Calendar itself. Google's help notes that "calendar events created by another provider, app, or service can't be reported as spam," so the button will not appear on those. A spammer who pushed the event through a different calendar system slips past the report tool.
 
 When that happens, delete the event, and do not click any link or call any number printed inside it. Then check your calendar list on the left (or in the mobile menu) and remove any calendar you do not recognize, since a subscribed rogue calendar can keep repopulating events after you delete them one by one. Google's steps for that: open Settings, pick the calendar in the left column, click **Remove calendar**, then **Unsubscribe**, [per Google Calendar Help](https://support.google.com/calendar/answer/37188).
 

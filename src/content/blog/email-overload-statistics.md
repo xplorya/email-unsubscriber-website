@@ -60,7 +60,7 @@ This is a roundup of the email-overload numbers worth citing in 2026, grouped by
 
 ## How many emails are sent every day?
 
-The world moves hundreds of billions of emails a day, and the count keeps rising by roughly four percent a year. This is the top-line volume figure most articles reach for, and it is worth stating with its source attached.
+The world moves hundreds of billions of emails a day, and the count keeps rising by roughly four percent a year.
 
 - According to Statista's email-traffic data, which draws on Radicati Group estimates, the world sent and received roughly **376 billion emails a day in 2025**, a total projected to pass **400 billion a day by 2027**.
 - According to the [Radicati Group's Email Statistics Report, 2024-2028](https://www.einpresswire.com/article/751597875/the-radicati-group-releases-email-statistics-report-2024-2028) (published December 2024), there were **more than 4.4 billion email users worldwide in 2024**, a base the firm expects to grow past **4.9 billion by 2028**.
@@ -77,7 +77,7 @@ A personal inbox usually carries fewer genuine messages and a heavier share of m
 
 ## How much time does email actually cost?
 
-Email eats a large, measurable slice of the workday for anyone who works at a desk. This is the productivity angle, and the anchor number is old but still the one researchers cite.
+Email eats a large, measurable slice of the workday for anyone who works at a desk.
 
 According to the McKinsey Global Institute's report [The Social Economy](https://www.mckinsey.com/industries/technology-media-and-telecommunications/our-insights/the-social-economy), published in July 2012, interaction workers spend about **28 percent of the workweek, roughly 13 hours, reading, writing, and answering email**. McKinsey defines interaction workers as managers, professionals, and salespeople whose jobs run on communication.
 
@@ -85,7 +85,7 @@ Two caveats keep this stat honest. It is from 2012, so treat it as the durable b
 
 ## How much of your inbox is spam?
 
-Close to half of all email traffic is spam, and a slice of it is actively hostile. This is one of the best-sourced numbers in the whole category, updated yearly by a security vendor with global telemetry.
+Close to half of all email traffic is spam, and a slice of it is actively hostile. Kaspersky updates the figure every year from its own global telemetry.
 
 - According to [Kaspersky's Spam and Phishing Report for 2025](https://securelist.com/spam-and-phishing-report-2025/118785/), **44.99 percent of all email sent worldwide in 2025 was spam**. Almost every second message.
 - The same report says Kaspersky blocked **144,722,674 malicious email attachments** and stopped **554,002,207 attempts to follow phishing links** over the year.
@@ -104,7 +104,7 @@ The pattern is clear. Overload has a tipping point, people know when they have h
 
 ## What do people do with unwanted email?
 
-Most people ignore unwanted mail, and the second-most-common move quietly hurts senders more than unsubscribing does. This is the behavioral data, and it explains a lot about why inboxes stay cluttered.
+Most people ignore unwanted mail, and the second-most-common move quietly hurts senders more than unsubscribing does.
 
 According to a 2025 survey of more than a thousand U.S. consumers by [Orbit Media Studios](https://www.orbitmedia.com/blog/spam-statistics/), run with QuestionPro, here is what people do when an unwanted email lands:
 
@@ -117,7 +117,7 @@ Reporting as spam is three times more common than unsubscribing. That matters, b
 
 ## Are marketing emails still getting opened?
 
-Reported open rates look healthy, but the headline number is inflated by a privacy feature, and unsubscribe rates are climbing fast. This is the sender-side data, and it needs a caveat to read correctly.
+Reported open rates look healthy, but the headline number is inflated by a privacy feature, and unsubscribe rates are climbing fast.
 
 According to [MailerLite's 2025 email-marketing benchmarks](https://www.mailerlite.com/blog/compare-your-email-performance-metrics-industry-benchmarks), drawn from 3.6 million campaigns across more than 181,000 accounts between December 2024 and November 2025:
 

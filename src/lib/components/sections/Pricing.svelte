@@ -33,7 +33,7 @@
     {
       number: 3,
       title: 'You Earn',
-      description: 'You receive discount coupons as rewards when your referrals pay — everyone wins',
+      description: 'You receive discount coupons as rewards when your referrals pay - everyone wins',
       icon: icons.wallet
     }
   ] as const
@@ -41,7 +41,7 @@
   const ourPricingProposition = [
     {
     statement: 'No commitment:',
-    explanation: 'You owe us nothing extra. Seriously.'
+    explanation: 'You owe us nothing extra.'
     },
     {
       statement: 'No subscription:',

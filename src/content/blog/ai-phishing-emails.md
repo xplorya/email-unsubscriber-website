@@ -90,7 +90,7 @@ None of these checks read the writing. They read the mechanics underneath it, wh
 
 Contact them yourself, on a channel you chose, not the one printed in the message. If an email or a call claims to be your bank, your boss, or a relative in trouble, treat the contact details inside it as untrusted. Look up the real number independently and call it back.
 
-The FBI recommends exactly this. In its December 3, 2024 public warning, [Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud](https://www.ic3.gov/PSA/2024/PSA241203), the Bureau advised people to verify a caller by hanging up, researching the organization's real number, and dialing it directly. It also suggested agreeing on a secret word with your family so you can confirm a real person during a suspicious call or voice message. The principle is plain. The sender does not get to supply the proof of who they are.
+The FBI recommends exactly this. In its December 3, 2024 public warning, [Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud](https://www.ic3.gov/PSA/2024/PSA241203), the Bureau advised people to verify a caller by hanging up, researching the organization's real number, and dialing it directly. It also suggested agreeing on a secret word with your family so you can confirm a real person during a suspicious call or voice message. The sender does not get to supply the proof of who they are.
 
 ## Are AI phishing emails really more effective?
 

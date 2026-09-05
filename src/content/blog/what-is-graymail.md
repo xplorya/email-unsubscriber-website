@@ -79,7 +79,7 @@ The one difference that matters is consent. You opted into graymail and you neve
 | How filters treat it | Sorted into a tab or folder | Blocked or sent to Junk |
 | How you stop it | Unsubscribe from the list | Mark as spam, block the sender |
 
-Bottom line: spam is a security problem your provider fights on your behalf, while graymail is a relevance problem it can only shuffle around. Because you granted permission, a filter that deleted graymail outright would be throwing away mail you agreed to receive. That distinction is also why the safe response differs. Reporting a legitimate newsletter as spam can hurt a sender you might still want, so it pays to know [when to unsubscribe versus when to mark as spam](/blog/unsubscribe-vs-mark-as-spam).
+Spam is a security problem your provider fights on your behalf, while graymail is a relevance problem it can only shuffle around. Because you granted permission, a filter that deleted graymail outright would be throwing away mail you agreed to receive. That distinction is also why the safe response differs. Reporting a legitimate newsletter as spam can hurt a sender you might still want, so it pays to know [when to unsubscribe versus when to mark as spam](/blog/unsubscribe-vs-mark-as-spam).
 
 ## Why is graymail the real cause of inbox overload?
 

@@ -106,7 +106,7 @@ Opening does have one real consequence, and it is not a virus. Most marketing an
 
 For a message from a stranger, that ping matters. It confirms your address is live and monitored, which makes it more valuable and can raise the amount of spam you get. This is the same reason clicking a random unsubscribe link on spam can backfire, a trade-off we cover in [is it safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe). If a message came from a spam dump, the safest move is to report it without loading its images at all.
 
-So the cost of opening unknown mail is not infection. It is visibility. You told the sender you exist.
+Opening unknown mail costs you visibility, not infection. It confirms to the sender that your address is live and being read.
 
 ## How do I open a suspicious email safely?
 

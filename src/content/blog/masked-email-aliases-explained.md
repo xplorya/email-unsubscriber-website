@@ -89,7 +89,7 @@ Pick by two questions: do you want tracker removal, and do you want to pay. Here
 
 A few details the table flattens. [Firefox Relay's free tier](https://relay.firefox.com/premium/) caps you at 5 masks; its premium tier lifts that to unlimited and adds a custom subdomain and replies. [SimpleLogin's free plan](https://simplelogin.io/pricing/) allows 10 aliases and is fully open source under Proton AG, and if you already pay for Proton you get its premium features at no extra cost. [Addy.io](https://addy.io/) is open source too, formerly known as AnonAddy, with unlimited standard aliases on the free plan behind a monthly bandwidth cap. [Apple Hide My Email](https://support.apple.com/guide/icloud/set-up-hide-my-email-mm9d9012c9e8/icloud) is the smoothest option on an iPhone but rides on the paid iCloud+ subscription.
 
-Bottom line: for a free start with tracker removal, DuckDuckGo is the easy pick. For long-term control and custom domains, SimpleLogin or Addy.io reward the effort. Hide My Email is the path of least resistance if you already live in iCloud. For a service-by-service breakdown of reply support, pricing, and portability, see [how the alias services compare](/blog/email-alias-services-compared).
+For a free start with tracker removal, DuckDuckGo is the easy pick. For long-term control and custom domains, SimpleLogin or Addy.io reward the effort. Hide My Email is the path of least resistance if you already live in iCloud. For a service-by-service breakdown of reply support, pricing, and portability, see [how the alias services compare](/blog/email-alias-services-compared).
 
 ## What masked aliases actually protect you from
 
@@ -101,11 +101,11 @@ Aliases solve three specific problems, and they solve them well.
 
 **They let you cut a sender off cleanly.** Disable the alias and every message to it dies at the relay, before it reaches you. No unsubscribe form, no waiting period, no argument.
 
-Replying so the sender never sees your real address is free on Apple Hide My Email, DuckDuckGo, and SimpleLogin, and a paid feature on Firefox Relay. SimpleLogin only charges when you want to start a brand-new email from an alias to someone who has not written to you first. For forward-looking privacy, this is a genuinely strong toolkit.
+Replying so the sender never sees your real address is free on Apple Hide My Email, DuckDuckGo, and SimpleLogin, and a paid feature on Firefox Relay. SimpleLogin only charges when you want to start a brand-new email from an alias to someone who has not written to you first. That is enough reply support to hold an actual back-and-forth through an alias, not just receive mail on it.
 
 ## What masked email aliases don't fix
 
-Here is the part the marketing skips: an alias hides your identity, not your inbox. Mail sent to a live alias still forwards straight to you and still piles up. You keep getting it until you disable that alias or unsubscribe from the sender. The volume does not drop because the address changed.
+An alias hides your identity, not your inbox. Mail sent to a live alias still forwards straight to you and still piles up. You keep getting it until you disable that alias or unsubscribe from the sender. The volume does not drop because the address changed.
 
 Three limits bite in practice. First, killing an alias is all-or-nothing. If you reused one alias across a shop, its receipts, and its password resets, disabling it to stop the promos also kills the receipts you wanted. Second, most people reuse aliases anyway, so the alias you made in 2023 is now as flooded as your main address. Third, and most important, aliases do nothing about the senders already in your real inbox. The two hundred newsletters you signed up for with your real address before you ever heard of Hide My Email are still there, still sending.
 

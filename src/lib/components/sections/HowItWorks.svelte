@@ -56,7 +56,7 @@
     {
       icon: icons.trash,
       title: 'Account Erasing',
-      description: 'GDPR-compliant full account deletion — your data, your control.',
+      description: 'GDPR-compliant full account deletion - your data, your control.',
       media: 'account-erasing-nugget' as const
     }
   ]

@@ -70,7 +70,7 @@ Gmail's AI Inbox is a separate inbox view, powered by Google's Gemini 3 model, t
 
 Google's own description is that it works "like having a personalized briefing, highlighting to-dos and catching you up on what matters," and that it "filters out the clutter so you can focus on what's most important." In practice you get a screen with a greeting, a count of your mail, and two stacked sections in place of the usual row of senders and subject lines.
 
-Here is why it matters. This is the first time Gmail's front screen stops being a record of what arrived and starts being a machine's opinion of what you should deal with. That is a larger change than a summary bolted onto a single thread, because it reorders the entire front page of your inbox before you read a word.
+This is the first time Gmail's front screen stops being a record of what arrived and starts being a machine's opinion of what you should deal with. That is a larger change than a summary bolted onto a single thread, because it reorders the entire front page of your inbox before you read a word.
 
 ## What does the AI Inbox actually show you?
 

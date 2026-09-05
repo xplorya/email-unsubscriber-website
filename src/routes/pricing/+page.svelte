@@ -118,7 +118,7 @@
     <p class="mt-3 text-(--color-text-secondary)">
       EU pricing, checked against each provider's own page on
       <time datetime={COMPETITOR_PRICING_AS_OF}>{COMPETITOR_PRICING_AS_OF_LABEL}</time>.
-      These pages are geo-localized, so figures differ outside the EU — follow each source
+      These pages are geo-localized, so figures differ outside the EU. Follow each source
       link to see what you would pay.
     </p>
 

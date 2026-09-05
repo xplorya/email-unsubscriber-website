@@ -9,7 +9,7 @@
     </h2>
 
     <p class="mt-6 text-(--color-text-secondary) text-lg max-w-2xl mx-auto">
-      We take your rights seriously. Review our policies to understand how we protect your data.
+      Read our policies below to see exactly how we protect your data and your rights.
     </p>
 
     <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">

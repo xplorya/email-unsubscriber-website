@@ -167,7 +167,7 @@ For the class of app we are, that's cheap. For context, Enterprise Tier 3 — re
 
 ## Is CASA worth it beyond the Google checkbox?
 
-A validation letter is not why we went through this. It's because the review forced us to write down and defend every single piece of our security posture. A CASA-signed submission is a security.md that an independent lab has stress-tested; a security.md you wrote alone is a draft.
+We went through this because the review forced us to write down and defend every piece of our security posture, not for the validation letter. A CASA-signed submission is a security.md that an independent lab has stress-tested; a security.md you wrote alone is a draft.
 
 If your app touches restricted Gmail scopes, CASA is not optional anyway. If it doesn't — we'd still recommend running the SAQ internally as a forcing function. The questions are the same ones an enterprise prospect will ask you six months from now.
 

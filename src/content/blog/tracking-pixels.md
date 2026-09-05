@@ -96,7 +96,7 @@ Gmail has its own twist. It has routed remote images through Google's proxy serv
 
 No mainstream client gives you total pixel privacy out of the box; you have to turn it on yourself.
 
-## How to actually block them
+## How to block them
 
 Ranked, most reliable first.
 

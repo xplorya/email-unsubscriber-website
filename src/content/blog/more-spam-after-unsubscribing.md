@@ -103,7 +103,7 @@ If a sender clears every column on the left, the footer link is almost always fi
 
 Mark it as spam. For anything you do not recognize, marking as spam beats hunting for the unsubscribe link, because it sends no signal back to the sender and cannot confirm your address. It also trains your provider's filter to catch similar mail on its own. The FTC gives the same instruction for junk that reaches your inbox: mark it as spam or junk, block the address or domain, and report it at ReportFraud.ftc.gov.
 
-Blocking stops the messages from reaching you whether or not the sender ever cared about your request. For the full breakdown of when each button is the right one, see our guide to [unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam). The short version: unsubscribe reaches out to senders you trust, and marking as spam quietly protects you from the ones you do not.
+Blocking stops the messages from reaching you whether or not the sender ever cared about your request. For the full breakdown of when each button is the right one, see our guide to [unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam). Unsubscribe reaches out to senders you trust; marking as spam quietly protects you from the ones you do not.
 
 ## Why doesn't the top-bar unsubscribe button carry this risk?
 
@@ -115,4 +115,4 @@ When years of subscriptions have piled up, checking each footer link by hand is 
 
 ## The takeaway
 
-Unsubscribing is not the villain. Doing it to the wrong sender is. A click inside real spam confirms your address is live and multiplies what lands in your inbox, while a click on a newsletter you actually joined removes you from a list the sender is legally bound to honor. Recognize the sender, read where the message landed, and never enter a password to opt out. When you cannot tell, mark it as spam and let your filter do the quiet work.
+The risk comes from clicking on the wrong sender, not from unsubscribing itself. A click inside real spam confirms your address is live and multiplies what lands in your inbox, while a click on a newsletter you actually joined removes you from a list the sender is legally bound to honor. Recognize the sender, read where the message landed, and never enter a password to opt out. When you cannot tell, mark it as spam and let your filter do the quiet work.

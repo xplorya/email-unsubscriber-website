@@ -122,7 +122,7 @@
       <div class="shrink-0 icon-glow w-10 h-10 rounded-lg bg-(--color-accent-light) border border-(--color-accent-border) flex items-center justify-center mb-4">
         <span class="icon-hover-scale inline-block w-6 h-6 text-(--color-accent-text) [&>svg]:w-full [&>svg]:h-full">{@html icons.neverReadYourMails}</span>
       </div>
-      <h3 class="text-lg font-semibold text-(--color-text)">We Never Read Your Emails — Everything Stays in Your Browser</h3>
+      <h3 class="text-lg font-semibold text-(--color-text)">We Never Read Your Emails. Everything Stays in Your Browser</h3>
       <p class="mt-2 text-(--color-text-secondary) leading-relaxed">
         Our backend only serves the algorithm to your browser, which executes it locally to scan everything directly on your device. Your email data never touches our servers.
       </p>
@@ -148,7 +148,7 @@
         </div>
         <h3 class="text-lg font-semibold text-(--color-text)">Verifiable Zero-Trust Approach</h3>
         <p class="mt-2 text-(--color-text-secondary) leading-relaxed">
-          We don't want you to have to trust us. That's why <span class="font-bold">your</span> email <a href="/privacy#token-separation" class="hover:underline transition-colors"><code class="text-sm bg-(--color-bg) px-1.5 py-0.5 rounded border border-(--color-border) text-(--color-accent-text) hover:text-(--color-accent-hover) transition-colors">access_token</code></a> is never sent to our backend or passed through it — and you can verify this.
+          We don't want you to have to trust us. That's why <span class="font-bold">your</span> email <a href="/privacy#token-separation" class="hover:underline transition-colors"><code class="text-sm bg-(--color-bg) px-1.5 py-0.5 rounded border border-(--color-border) text-(--color-accent-text) hover:text-(--color-accent-hover) transition-colors">access_token</code></a> is never sent to our backend or passed through it, and you can verify this.
         </p>
         <div class="absolute top-65 bottom-6">
           <button
@@ -175,7 +175,7 @@
             </div>
             <p class="text-sm text-(--color-text-secondary) leading-relaxed">
               Our authentication service is fully open-source for complete transparency
-              and independent verification. You don't have to trust our word — you can
+              and independent verification. You don't have to trust our word - you can
               inspect every line of code yourself.
             </p>
             <div class="grow flex items-end justify-end mt-4 mb-6">
@@ -204,7 +204,7 @@
       </div>
       <h3 class="text-lg font-semibold text-(--color-text)">You Stay in Control</h3>
       <p class="mt-2 text-(--color-text-secondary) leading-relaxed">
-        We won't delete emails or unsubscribe on your behalf so your inbox is structurally safe; we surface the right data in the right order so you can perform the final action yourself in a few clicks rather than combing through emails for hours.
+        We never delete emails or unsubscribe on your behalf. You stay the one who clicks. We just surface the right senders in the right order, so you unsubscribe in a few clicks instead of combing through your inbox for hours.
       </p>
     </div>
   </div>
@@ -223,7 +223,7 @@
         </div>
         <h3 class="text-lg font-semibold text-(--color-text)">Compliant by Conviction</h3>
         <p class="mt-2 text-(--color-text-secondary) leading-relaxed">
-          We align with GDPR, CCPA, and leading data protection frameworks worldwide. We follow them proactively, not because we're always legally required to, but because that's the straight path to peace of mind — yours and ours.
+          We align with GDPR, CCPA, and leading data protection frameworks worldwide, often ahead of what the law strictly requires. It keeps your data, and our business out of trouble.
         </p>
       </div>
       <div class="absolute inset-0 pointer-events-none" aria-hidden="true" style="background: radial-gradient(ellipse at 50% 80%, var(--color-accent-glow), transparent 70%);"></div>
@@ -265,7 +265,7 @@
     </div>
     <h3 class="text-lg font-semibold text-(--color-text)">No Tracking. No Profiling.</h3>
     <p class="mt-2 text-(--color-text-secondary) leading-relaxed">
-      We don't analyze your email patterns, build behavioral profiles, or monetize your data. Your inbox activity is yours alone — we couldn't track it even if we wanted to.
+      We don't analyze your email patterns, build behavioral profiles, or monetize your data. Your inbox activity is yours alone. We couldn't track it even if we wanted to.
     </p>
   </div>
 {/snippet}
@@ -311,7 +311,7 @@
   {/if}
 
   <div class="max-w-7xl items-center justify-center mx-auto mt-12">
-    <FootnoteExpander id="privacy-tech" triggerText="Learn more about our privacy-first technology — tap to expand">
+    <FootnoteExpander id="privacy-tech" triggerText="Learn more about our privacy-first technology - tap to expand">
       <div class="group card-elevated p-6 rounded-xl border border-(--color-border)" style="background: linear-gradient(to bottom, var(--color-accent-gradient-from), var(--color-bg));">
         <div class="flex items-center gap-3 mb-4">
           <div class="icon-glow w-10 h-10 rounded-full bg-(--color-accent-light) flex items-center justify-center">
@@ -320,7 +320,7 @@
           <h4 class="font-semibold text-(--color-text)">Proprietary On-Device Algorithm</h4>
         </div>
         <p class="text-sm text-(--color-text-secondary) leading-relaxed">
-          The full process of fetching your emails, scanning and analyzing them, then discarding the content runs as a single uninterrupted sequence on your device. Once the scan completes, no residual email content stays in your browser's memory, so leaving your device unlocked or using a shared one won't expose it. Worth noting: your session token stays active for about 1 hour, so you (or someone else with access to your device and browser) can run unlimited re-scans during that window unless you explicitly log out.
+          The full process of fetching your emails, scanning and analyzing them, then discarding the content runs as a single uninterrupted sequence on your device. Once the scan completes, no residual email content stays in your browser's memory, so leaving your device unlocked or using a shared one won't expose it. Your session token stays active for about 1 hour, so you (or someone else with access to your device and browser) can run unlimited re-scans during that window unless you explicitly log out.
         </p>
       </div>
     </FootnoteExpander>

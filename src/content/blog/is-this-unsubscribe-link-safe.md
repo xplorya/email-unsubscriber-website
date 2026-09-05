@@ -65,7 +65,7 @@ You have the email open, your cursor is resting on the small gray unsubscribe li
 
 "Safe" here covers two different risks, and the checklist below handles each one separately. The first risk lives in the link's *destination*: a fake unsubscribe page can copy a real one to steal your password or push malware. The second risk lives in the *act of clicking at all*: on a genuine spam message, any click confirms your address is live and invites more mail.
 
-The checks that follow defend against the destination risk for senders you have some reason to trust. The address-confirmation risk is why strangers and spam-folder messages never get the checklist at all. They get marked as spam. Keep both risks in mind as you read, because the right move depends on which one you are facing. This post stays on one link at a time; for the broad verdict on when clicking unsubscribe is safe or risky across your whole inbox, [when it is safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) is the full answer.
+The checks that follow defend against the destination risk for senders you have some reason to trust. The address-confirmation risk is why strangers and spam-folder messages never get the checklist at all. They get marked as spam. The right move depends on which risk you are facing. This post stays on one link at a time; for the broad verdict on when clicking unsubscribe is safe or risky across your whole inbox, [when it is safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) is the full answer.
 
 ## The 60-second checklist before you click
 

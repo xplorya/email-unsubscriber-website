@@ -56,7 +56,7 @@ Forbidden: logos, watermark, caption, misspelled or garbled words, gradients, dr
 Subject: A tall cream "Manage subscriptions" list panel as the hero, centered, showing a vertical stack of sender rows where each row pairs a small descending frequency bar with a single unsubscribe button, the tallest-count rows at the top. Beside the panel, a downward sorting arrow ranking the rows by frequency and a magnifying glass hovering over one row's email-count bar. Off to one side, a small no-entry "Block" sign diverts a stray envelope away as the fallback action. In a lower corner, three nested plain frames — a wide desktop rectangle, a phone, and a tablet — signal the same panel across platforms. Season the gaps with a few 4-point outline stars and dot clusters. The centerpiece element is in the center and the peripherals sit centered in the middle 60% of the frame.
 -->
 
-You finally found the button ewveryone told you about. Gmail's Manage subscriptions panel lists the senders flooding your inbox and lets you leave them without opening a single email. It is genuinely useful, and it also stops short of a few things you might expect. This guide walks the whole feature, every platform, and the exact points where it hands the job back to you.
+You finally found the button everyone told you about. Gmail's Manage subscriptions panel lists the senders flooding your inbox and lets you leave them without opening a single email. It is useful, and it also stops short of a few things you might expect. This guide walks the whole feature, every platform, and the exact points where it hands the job back to you.
 
 > Gmail's Manage subscriptions panel, launched July 2025, lists your newsletter and promo senders sorted by how often they email you and unsubscribes with one click. Open it from the left menu under Trash on web, Android, and iOS. It works one sender at a time, Gmail only, and leaves existing mail in place.
 
@@ -64,7 +64,7 @@ You finally found the button ewveryone told you about. Gmail's Manage subscripti
 
 Manage subscriptions is a built-in Gmail view that gathers the senders Gmail recognizes as subscriptions into one list and lets you unsubscribe from each with a single click. Google announced it on July 8, 2025 in a [post on the Gmail blog](https://blog.google/products-and-platforms/products/gmail/new-manage-subscriptions-unsubscribe/), describing a place to "organize your subscription emails and easily unsubscribe from the ones you no longer want."
 
-The panel matters because it changes where the work happens. Before it shipped, you hunted the unsubscribe link inside each newsletter one by one. Now Gmail reads the unsubscribe signal your senders already attach to their mail and turns it into a tidy list you can act on from one screen. No sender website opens. You do not fill in a form or confirm your address twice.
+The panel changes where the work happens. Before it shipped, you hunted the unsubscribe link inside each newsletter one by one. Now Gmail reads the unsubscribe signal your senders already attach to their mail and turns it into a tidy list you can act on from one screen. No sender website opens. You do not fill in a form or confirm your address twice.
 
 ## How do you open Manage subscriptions on desktop, Android, and iOS?
 

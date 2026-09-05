@@ -118,7 +118,7 @@ The signal is about to get harder to ignore. California's Opt Me Out Act, signed
 
 GPC is enforceable; Do Not Track never was. Do Not Track, which browsers rolled out around 2009, was a voluntary request that a site could read and then ignore with no consequence. Most sites ignored it, the industry never agreed on what honoring it meant, and the W3C eventually stopped work on the standard.
 
-GPC carries the same idea with a spine. Several state privacy laws treat a GPC signal as a binding opt-out request, so a business subject to those laws cannot legally shrug it off. The difference is not the technology, which is nearly as simple as Do Not Track was. The difference is that a regulator can now fine a company for disregarding it.
+GPC carries the same idea with a spine. Several state privacy laws treat a GPC signal as a binding opt-out request, so a business subject to those laws cannot legally shrug it off. The technology is nearly as simple as Do Not Track was. What changed is that a regulator can now fine a company for disregarding it.
 
 ## Does Global Privacy Control unsubscribe me from emails?
 

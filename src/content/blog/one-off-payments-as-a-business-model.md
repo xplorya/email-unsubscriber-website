@@ -104,11 +104,9 @@ It tends not to work when the product is fundamentally a service (hosted infrast
 
 Email Unsubscriber sits in the first set. Most tool-shaped indie SaaS does too.
 
-## The under-discussed angle: incentive alignment
+## Pricing as an alignment mechanism
 
-Most pricing write-ups frame the choice as a revenue question — which gets you more ARR, which raises better, which has stronger margins. Those matter.
-
-The angle that gets less airtime: **pricing is an alignment mechanism between the company and the user.**
+**Pricing is an alignment mechanism between the company and the user, not only a revenue lever.** Most pricing write-ups frame the choice as a revenue question — which gets you more ARR, which raises better, which has stronger margins. Those matter, but they miss what the model does to behavior after the sale.
 
 - Subscription → revenue grows when users stay logged in. Architectural pull: retention features, notification loops, engagement hooks, behavioural data to feed all three.
 - One-off → revenue grows when new users buy. Architectural pull: ship a product good enough that the next purchase comes from word-of-mouth. Post-purchase activity is orthogonal to revenue.
@@ -134,7 +132,7 @@ What it doesn't include — and never will:
 - Cohort tracking for churn prevention. There is no churn.
 - A roadmap engineered to manufacture reasons for you to keep paying.
 
-The honest framing: this isn't a "lifetime licence" and we're not pretending it is. It's a one-shot purchase for the bursty kind of work — clear out your inbox, get on with your life. When the inbox fills up again in six months, you can buy another one. Or not. Either way, no recurring charge runs in the background, and no behavioural file on you sits in a database somewhere waiting to be useful.
+This isn't a "lifetime licence," and we're not pretending it is. It's a one-shot purchase for the bursty kind of work — clear out your inbox, get on with your life. When the inbox fills up again in six months, you can buy another one. Or not. Either way, no recurring charge runs in the background, and no behavioural file on you sits in a database somewhere waiting to be useful.
 
 That is the trade we think is right for a tool shaped like this. It isn't right for every product. But when people ask whether a one-time payment is "really a subscription in disguise" — no. The incentives are different, the architecture is different because of it, and the data we never collect doesn't exist on our servers, because we never built the table it would have lived in.
 

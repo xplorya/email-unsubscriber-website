@@ -132,12 +132,12 @@
       Comparison To Other Services
     </h2>
     <p class="mt-4 text-center text-(--color-text-secondary) text-lg max-w-2xl mx-auto">
-      See how we stack against others on the things that matter.
+      See how we compare on price, data access, and permissions.
     </p>
     <p class="mt-3 text-center text-(--color-text-secondary) text-sm max-w-2xl mx-auto">
       EU pricing, checked against each provider's own page on
       <time datetime={COMPETITOR_PRICING_AS_OF}>{COMPETITOR_PRICING_AS_OF_LABEL}</time>.
-      These pages are geo-localized, so figures differ outside the EU — follow the source
+      These pages are geo-localized, so figures differ outside the EU - follow the source
       link in each Pricing cell to see what you would pay.
     </p>
 
@@ -245,7 +245,7 @@
     {/if}
 
     <div class="pt-6 pl-4 pr-2 border-l-2 border-(--color-accent) mt-4 text-(--color-text-secondary) text-sm italic">
-      We're not a full-suite mailbox management tool — and that's by design. If something more feature-packed is what matters most to you, the options above might be a better fit for you. However, you should know that most of these extra features that our competitors have (automated bulk deletes, pre-filtering &amp; blacklists, rollups, auto-categorization, etc) are only possible when the service has direct access and write/delete permissions to your mailbox and its full content. That's exactly the reason we don't support many of these features. Our north star is simple: providing a solid, working solution while being the best at ensuring your data stays yours, no matter what.
+      We're not a full-suite mailbox management tool. If you want more features, the options above might fit you better. Most of those extra features - automated bulk deletes, pre-filtering and blacklists, rollups, auto-categorization - need direct write and delete access to your mailbox and its full content. We don't ask for that access, so we don't build those features. Our goal is a solid tool that keeps your data yours.
     </div>
   </div>
 </section>

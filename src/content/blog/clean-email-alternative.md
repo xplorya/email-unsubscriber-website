@@ -71,7 +71,7 @@ The privacy question sits underneath the price one. A tool that keeps working af
 
 ## What does Clean Email do well?
 
-Clean Email is the strongest full inbox-management suite in this category, and it is fair to say so plainly. It does true bulk unsubscribing, but it also runs Auto Clean rules, sorts incoming mail into smart folders, screens new senders, blocks addresses, and analyzes what is eating your storage. It supports Gmail, Outlook, Yahoo, iCloud, and any IMAP mailbox, across web, iOS, Android, and Mac, which is the widest coverage among the mainstream unsubscribe tools. The company states plainly that it does not sell, analyze, or anonymize your data.
+Clean Email is the strongest full inbox-management suite in this category. It does true bulk unsubscribing, but it also runs Auto Clean rules, sorts incoming mail into smart folders, screens new senders, blocks addresses, and analyzes what is eating your storage. It supports Gmail, Outlook, Yahoo, iCloud, and any IMAP mailbox, across web, iOS, Android, and Mac, which is the widest coverage among the mainstream unsubscribe tools. The company states plainly that it does not sell, analyze, or anonymize your data.
 
 If what you want is a whole mailbox-management platform rather than a focused unsubscriber, Clean Email is a genuinely good pick, and our roundup of the [best unsubscribe apps](/blog/best-unsubscribe-app) explains where it lands against the rest of the field. The rest of this page is for the people that platform is too much for.
 

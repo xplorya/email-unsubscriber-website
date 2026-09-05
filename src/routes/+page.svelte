@@ -57,9 +57,9 @@
 
 <Hero />
 <Mission />
-<HowItWorks />
-<Pricing />
 <Comparison />
+<Pricing />
+<HowItWorks />
 <LiveDemo />
 <SocialProof />
 <AboutUs />

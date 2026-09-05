@@ -67,10 +67,7 @@ If the sender is a stranger, asks for a password, looks suspicious, or comes fro
 
 Most people picture a clean handshake: you click, a server somewhere flips a flag, the emails stop. That's the simplified view. In reality, a click takes one of three paths:
 
-- **The legitimate web-form path:** The "..click here to unsubscribe.." leads to a confirmation page on the sender's website. Many marketing emails work this way. The risk is small but non-zero:
-  - the page can drop tracking cookies;
-  - log your IP;
-  - and tie your IP to whatever profile the sender keeps on you.
+- **The legitimate web-form path:** The "click here to unsubscribe" link leads to a confirmation page on the sender's website. Many marketing emails work this way. The risk is small but non-zero: the page can drop tracking cookies, log your IP, and tie that IP to whatever profile the sender already keeps on you.
 
 - **The native one-click protocol path:** Most modern and legit senders support silent unsubscribing (the built-in 'unsubscribe' button that your email app shows at the top of the message). Clicking it never opens a website. It's the safest path.
 
@@ -89,10 +86,11 @@ Spam accounted for 46% of global email traffic in 2024 ([Statista](https://www.s
 
 ### 1. Confirming you're a real person (the most likely outcome)
 
-- The boring, high-volume scam. Clicking unsubscribe on a spam message can *increase* your spam volume, because it confirms a live address. Spammers promote your address to a higher-quality list and resell it.
+This is the boring, high-volume scam. Clicking unsubscribe on a spam message can *increase* your spam volume, because it confirms a live address. Spammers promote your address to a higher-quality list and resell it.
 
 ### 2. Phishing
-- This usually aims at identity or credentials theft. DNSFilter CTO Tim Keanini summed it for [*The Wall Street Journal*](https://www.wsj.com/tech/cybersecurity/unsubscribe-email-security-38b40abf): "Trust is relative. I trust my email client, but I don't trust what's inside the email." The moment you leave your inbox for a browser, your email provider's protections stop applying. We take apart the whole scam, and what to do if you already typed a password, in [how phishing hides behind fake unsubscribe links](/blog/fake-unsubscribe-link-phishing).
+
+This usually aims at identity or credentials theft. DNSFilter CTO Tim Keanini summed it for [*The Wall Street Journal*](https://www.wsj.com/tech/cybersecurity/unsubscribe-email-security-38b40abf): "Trust is relative. I trust my email client, but I don't trust what's inside the email." The moment you leave your inbox for a browser, your email provider's protections stop applying. We take apart the whole scam, and what to do if you already typed a password, in [how phishing hides behind fake unsubscribe links](/blog/fake-unsubscribe-link-phishing).
 
 <details class="curious-fact">
 <summary>Learn: what's phishing?</summary>
@@ -102,7 +100,7 @@ The link leads to a page specifically designed to mimic a real brand (your bank,
 
 ### 3. Malware
 
-- The rarest, but the most serious. A click can land you on a malicious page that either exploits a browser vulnerability or shows a fake "update" or "verify" prompt that talks you into running malware yourself. 
+This is the rarest outcome, but the most serious. A click can land you on a malicious page that either exploits a browser vulnerability or shows a fake "update" or "verify" prompt that talks you into running malware yourself.
 
 <details class="curious-fact">
 <summary>Nerdy details: malwares risk</summary>
@@ -148,25 +146,27 @@ Each of these checks has wrinkles worth knowing, like how to read a link's real 
 
 In order of how strongly we'd recommend each.
 
-# Use your email provider's native unsubscribe button:
-- The one at the top of the email next to the sender, not the one buried in the footer. When the button is backed by the [one-click protocol](/blog/what-is-one-click-unsubscribe) (Gmail and most modern clients only show it when it is), it's the safe path. If the button isn't there, the sender either doesn't send enough volume to qualify or hasn't bothered with modern bulk-sender standards. Either way, the sender hasn't earned the safer path.
+### Use your email provider's native unsubscribe button
 
-# Mark suspicious emails as spam:
-- The right move for anything you don't recognize. It costs you a click, protects you from any link the message contains, and improves your future filtering.
+The one at the top of the email next to the sender, not the one buried in the footer. When the button is backed by the [one-click protocol](/blog/what-is-one-click-unsubscribe) (Gmail and most modern clients only show it when it is), it's the safe path. If the button isn't there, the sender either doesn't send enough volume to qualify or hasn't bothered with modern bulk-sender standards. Either way, the sender hasn't earned the safer path.
 
-# Block the sender:
-- Useful for legitimate companies that ignore or stall on unsubscribe requests. Every major email provider supports per-sender or per-domain blocking. It bypasses the sender's compliance. You don't have to wait the 10 business days the law gives them. (If they keep ignoring you past that window, [you have legal options](/blog/your-rights-when-unsubscribe-fails).)
+### Mark suspicious emails as spam
 
-# Use email aliases for new signups going forward:
-- This won't fix today's inbox, but it changes the math for tomorrow. Apple's Hide My Email, Firefox Relay, DuckDuckGo Email Protection, and similar services let you give every site a unique forwarding address. When one starts getting spam, you delete the alias and the problem disappears at the source.
+The right move for anything you don't recognize. It costs you a click, protects you from any link the message contains, and improves your future filtering.
 
-# Use a tool that prioritizes the email protocol for unsubscribing:
-- Best-in-class tools like our [**Email Unsubscriber App**](https://app.email-unsubscriber.com/) utilise the industry-standard `one-click unsubscribe` protocol for emails which conform to it and send unsubscribe requests directly from your browser to the sender without any detouring or tracking pages in between. We flag the rest of the senders with a small caution note in your dashboard so you know that they haven't kept up with modern bulk-sender standards. You can then open the 'Unsubscribe' URL in a new tab to unsubscribe the old-fashioned way.
+### Block the sender
 
-# If you're evaluating any tool in this category, three questions are worth asking:
-- What access permissions does it request and what does it do with them?
-- Where does the processing of your private emails happen, and is there a risk of leaking?
-- Does it unsubscribe your address for real, or masks the unsubscribing behind inbox filters that need ongoing access to keep working?
+Useful for legitimate companies that ignore or stall on unsubscribe requests. Every major email provider supports per-sender or per-domain blocking. It bypasses the sender's compliance, so you don't have to wait the 10 business days the law gives them. (If they keep ignoring you past that window, [you have legal options](/blog/your-rights-when-unsubscribe-fails).)
+
+### Use email aliases for new signups going forward
+
+This won't fix today's inbox, but it changes the math for tomorrow. Apple's Hide My Email, Firefox Relay, DuckDuckGo Email Protection, and similar services let you give every site a unique forwarding address. When one starts getting spam, you delete the alias and the problem disappears at the source.
+
+### Use a tool that prioritizes the email protocol for unsubscribing
+
+[Email Unsubscriber](https://app.email-unsubscriber.com/) uses the industry-standard `one-click unsubscribe` protocol for senders who conform to it, and sends the request directly from your browser to the sender with no detour through a tracking page. We flag the rest of the senders with a small caution note in your dashboard so you know they haven't kept up with modern bulk-sender standards. You can then open the "Unsubscribe" URL in a new tab and unsubscribe the old-fashioned way.
+
+If you're evaluating any tool in this category, three questions are worth asking: what access permissions does it request and what does it do with them, where does the processing of your private emails happen and is there a risk of leaking, and does it unsubscribe your address for real or hide the mail behind inbox filters that need ongoing access to keep working?
 
 We walk through each of these in [are email unsubscribe apps safe?](/blog/are-email-unsubscribe-apps-safe). Our own answers are meant to be checked rather than believed: read-only scopes, so the app cannot send or delete mail; the scan runs in your browser, so your email content never reaches our servers; no refresh token, so access ends with your session. The email access token is never sent to or through our backend, and the service that performs the token exchange is [open source on GitHub](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth). The [security page](/security) lists the rest, including the CASA Tier 2 assessment Google requires of apps using restricted Gmail scopes.
 

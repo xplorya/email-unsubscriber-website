@@ -64,7 +64,7 @@ Gmail's unsubscribe suggestion is a prompt Gmail adds on its own, recommending y
 
 Google has offered some version of this for years. The email-analytics firm Litmus [reported in 2018](https://www.litmus.com/blog/unsubscribe-suggestions-what-it-means-for-email-marketers) that Android Police first spotted the "haven't opened these in a while" nudge in December 2017, appearing as an inbox tip after about four weeks of inactivity and applying to promotional mail. The mechanic has stayed the same since: it is a recommendation layered on top of the plain unsubscribe control, not a separate button.
 
-The reason it matters is the shift from passive to active. The unsubscribe link on bulk mail is always there whether you notice it or not. The suggestion is Gmail pushing that link toward you, chosen from your own behavior.
+The shift is from passive to active. The unsubscribe link on bulk mail is always there whether you notice it or not. The suggestion is Gmail pushing that link toward you, chosen from your own behavior.
 
 ## Why does Gmail suggest I unsubscribe from a sender?
 

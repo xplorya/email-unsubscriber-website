@@ -84,7 +84,7 @@ You are cleaning up, or a breach alert just landed, and it hits you that you hav
 
 You cannot, because no such place exists. No company keeps a master list of every service you signed up for, and your email provider only sees the mail that arrives, not the accounts behind it. So finding your accounts is detective work, not a lookup. The good news is that four sources overlap enough to rebuild almost the whole picture.
 
-The scale is bigger than most people guess. According to a [NordPass study (2024)](https://nordpass.com/blog/how-many-passwords-does-average-person-have/), the average person kept close to 170 passwords for personal accounts. The 2026 update put the figure nearer 120, a decline the researchers tied to single sign-on, where people tap "Sign in with Google" instead of making a new password. That shift matters here, because those single sign-on accounts never generate a password you can look up. You have to find them a different way, which is exactly what the methods below cover.
+The scale is bigger than most people guess. According to a [NordPass study (2024)](https://nordpass.com/blog/how-many-passwords-does-average-person-have/), the average person kept close to 170 passwords for personal accounts. The 2026 update put the figure nearer 120, a decline the researchers tied to single sign-on, where people tap "Sign in with Google" instead of making a new password. Those single sign-on accounts never generate a password you can look up, so you have to find them a different way.
 
 ## How do you search your inbox for accounts you signed up for?
 
@@ -113,13 +113,13 @@ A password manager holds one entry per site you saved a login for, so its vault 
 
 Two features go further. Most managers run a checkup that flags logins whose passwords turned up in a known breach, which doubles as a hint about where your address is exposed. Google's version, [Password Checkup](https://support.google.com/accounts/answer/9457609), sorts everything saved to your Google Account into three buckets: exposed, weak, and used in multiple accounts. You reach it at `passwords.google.com` or from Chrome under **Passwords and autofill**. Reviewing that list does two jobs at once: it reminds you of accounts you forgot, and it points at the ones worth closing or securing first.
 
-The gap to know about: a password manager only shows accounts you saved in it. Anything you typed by hand and never stored, or created before you started using the manager, will not be there. Treat the vault as one strong source, not the whole answer.
+A password manager only shows accounts you saved in it. Anything you typed by hand and never stored, or created before you started using the manager, will not be there. Treat the vault as one strong source, not the whole answer.
 
 ## How do you check where your email leaked in a breach?
 
 Run your address through [Have I Been Pwned](https://haveibeenpwned.com/), the free breach-notification service security researcher Troy Hunt has [run since 2013](https://haveibeenpwned.com/About). Type your address and it lists every disclosed breach it appeared in, with the date of each and what was exposed. Each breached service on that list is somewhere you almost certainly had an account. The index is not small: as of August 2026 the site reports 1,022 breached websites and just under 17.8 billion pwned addresses.
 
-One limit matters, and it is easy to misread. Have I Been Pwned checks breaches, not accounts. It surfaces services that were breached and had their data indexed, so an account on a company that was never breached, or whose breach is not public, will not show up. It is a strong supplement to your inbox search, not a replacement for it. While you are there, turn on notifications so the service emails you when your address turns up in a future leak. For the full picture of where a leaked address travels next, and who buys it, see [where your email address goes after a data breach](/blog/who-buys-your-email-address).
+One limit is easy to misread: Have I Been Pwned checks breaches, not accounts. It surfaces services that were breached and had their data indexed, so an account on a company that was never breached, or whose breach is not public, will not show up. It is a strong supplement to your inbox search, not a replacement for it. While you are there, turn on notifications so the service emails you when your address turns up in a future leak. For the full picture of where a leaked address travels next, and who buys it, see [where your email address goes after a data breach](/blog/who-buys-your-email-address).
 
 ## What should you do with the accounts you find?
 

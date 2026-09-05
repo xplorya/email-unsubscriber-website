@@ -68,8 +68,6 @@ One request leaves your device, and everything else happens on the sender's side
 
 Picture a short trip with three legs. Your mail app or browser packages the request. The request travels to whatever endpoint the sender named in the message. The server records it and changes what it plans to send you next. You see none of the middle, which is why a working unsubscribe and a broken one can look identical from where you sit.
 
-The rest of this piece walks each leg in order: which route your click takes, where it lands, what a suppression list is, and why the mail sometimes keeps coming after all of it worked.
-
 ## Which of the three paths does your click take?
 
 Your click takes one of three routes, and the route decides how much travels and how quiet it stays.
