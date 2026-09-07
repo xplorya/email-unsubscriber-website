@@ -299,7 +299,7 @@
     Why Email Unsubscriber?
   </h2>
   <p class="mt-4 text-center text-(--color-text-secondary) text-lg max-w-2xl mx-auto">
-    We believe your email is your business, not ours.
+    Because we believe your email is your business, not ours.
   </p>
 
   {#if isWide}
