@@ -6,6 +6,23 @@ export const COMPANY_UIC = "208705224"
 export const SITE_URL = 'https://email-unsubscriber.com'
 export const STATS_URL = 'https://stats.email-unsubscriber.com/stats.json'
 
+/**
+ * Backend base URL, mirroring the webapp's VITE_ENVIRONMENT switch. `/api` is the
+ * weighted live route (stable/canary per rollout). Fallback is `/api` because the
+ * CF Pages build sets no variable; `vite dev` targets the local backend so local
+ * work never pings production.
+ */
+export const API_URL = ((): string => {
+  const env = import.meta.env
+  switch (env?.VITE_ENVIRONMENT) {
+    case '.dev': return 'http://localhost:3020'
+    case '.dev-deployed': return 'https://api.email-unsubscriber.com/api-dev'
+    case '.staging': return 'https://api.email-unsubscriber.com/api-staging'
+    case '.prod': return 'https://api.email-unsubscriber.com/api'
+  }
+  return env?.DEV ? 'http://localhost:3020' : 'https://api.email-unsubscriber.com/api'
+})()
+
 const PRICE_AMOUNT = '2.99'
 const PRICE_SYMBOL = '€'
 const PRICE_CURRENCY = 'EUR'

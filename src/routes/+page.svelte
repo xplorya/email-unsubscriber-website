@@ -1,7 +1,9 @@
 <script lang="ts">
   import { onMount } from 'svelte'
+  import { page } from '$app/state'
   import { SITE_URL, PRICE } from '$lib/utilities/constants'
   import { captureEvent } from '$lib/utilities/posthog'
+  import { pingLand } from '$lib/utilities/funnel'
   import Hero from '$lib/components/sections/Hero.svelte'
   import HowItWorks from '$lib/components/sections/HowItWorks.svelte'
   import Mission from '$lib/components/sections/Mission.svelte'
@@ -37,6 +39,7 @@
 
   onMount(() => {
     captureEvent('homepage_view')
+    pingLand(page.url.searchParams)
   })
 </script>
 

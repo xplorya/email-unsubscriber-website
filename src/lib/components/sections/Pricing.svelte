@@ -5,6 +5,7 @@
   import { loadGsap, prefersReducedMotion, revealHeading } from '$lib/utilities/gsap-utils'
   import { PRICE } from '$lib/utilities/constants'
   import { buildAppUrl } from '$lib/utilities/app-url'
+  import { captureEvent } from '$lib/utilities/posthog'
   import { icons } from '$lib/icons'
   import StepConnector from '$lib/components/StepConnector.svelte'
 
@@ -160,6 +161,7 @@
 
           <a
             href={appUrl}
+            onclick={() => captureEvent('get_started_click', { location: 'pricing' })}
             class="mt-8 inline-block w-full px-6 py-3.5 text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-colors duration-200"
           >
             Get Started - Go to App
