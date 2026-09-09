@@ -1,8 +1,12 @@
 import { SITE_URL } from '$lib/utilities/constants'
 import { getAllPosts } from '$lib/blog/posts'
 import { getCategoryHubs, getPostsByCategory } from '$lib/blog/categories'
+import { ALTERNATIVES, alternativePath } from '$lib/competitors'
 
 export const prerender = true
+
+/** Competitor pages ship as one batch, so they share a lastmod. */
+const ALTERNATIVES_LASTMOD = '2026-09-09'
 
 const STATIC_LASTMOD: Record<string, string> = {
   '/': '2026-05-02',
@@ -11,7 +15,8 @@ const STATIC_LASTMOD: Record<string, string> = {
   '/security': '2026-05-01',
   '/blog': '2026-05-07',
   '/pricing': '2026-08-05',
-  '/pricing.md': '2026-08-05'
+  '/pricing.md': '2026-08-05',
+  '/alternatives': ALTERNATIVES_LASTMOD
 }
 
 const FALLBACK_LASTMOD = '2026-05-07'
@@ -30,6 +35,8 @@ function discoverStaticPaths(): string[] {
     ...Object.keys(endpointModules).map((file) => file.replace(/\/\+server\.ts$/, ''))
   ]
     .map((file) => file.replace(/^\/src\/routes/, ''))
+    // Layout groups like `(compare)` are not part of the URL.
+    .map((path) => path.replace(/\/\([^)]+\)/g, ''))
     .map((path) => (path === '' ? '/' : path))
     .filter((path) => !path.includes('[') && !EXCLUDED_PATHS.has(path))
   return Array.from(new Set(paths)).sort()
@@ -57,6 +64,12 @@ export function GET() {
     ...getCategoryHubs().map((hub) => ({
       loc: `${SITE_URL}/blog/category/${hub.slug}`,
       lastmod: newestLastmod(getPostsByCategory(hub.label))
+    })),
+    // Same reason: `/[competitor]-alternative` is a dynamic route, so
+    // `discoverStaticPaths` drops it.
+    ...ALTERNATIVES.map((entry) => ({
+      loc: `${SITE_URL}${alternativePath(entry)}`,
+      lastmod: ALTERNATIVES_LASTMOD
     })),
     ...posts.map((p) => ({
       loc: `${SITE_URL}/blog/${p.slug}`,

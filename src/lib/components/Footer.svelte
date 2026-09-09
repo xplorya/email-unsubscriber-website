@@ -3,6 +3,7 @@
   import { page } from '$app/state'
   import {CONTACT_EMAIL, COMPANY_NAME, COMPANY_UIC, SOCIAL_LINKS as SOCIAL_URLS} from '$lib/utilities/constants'
   import { buildAppUrl } from '$lib/utilities/app-url'
+  import { ALTERNATIVES, alternativePath } from '$lib/competitors'
   import { icons } from '$lib/icons'
 
   interface Props {
@@ -45,6 +46,16 @@
       ]
     },
     {
+      title: 'Compare',
+      links: [
+        { label: 'All alternatives', href: '/alternatives' },
+        ...ALTERNATIVES.map((entry) => ({
+          label: `${entry.name} alternative`,
+          href: alternativePath(entry)
+        }))
+      ]
+    },
+    {
       title: 'Legal',
       links: [
         { label: 'Privacy Policy', href: '/privacy', external: true },
@@ -77,7 +88,7 @@
     {#if !minimal}
       <div class="mx-auto max-w-7xl pt-12 lg:pt-16">
         <!-- Footer columns -->
-        <div class="grid grid-cols-2 gap-8 md:grid-cols-4">
+        <div class="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
           {#each COLUMNS as column (column.title)}
             <div>
               <h3 class="text-sm font-semibold text-(--color-text) uppercase tracking-wider">

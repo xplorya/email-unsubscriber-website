@@ -225,7 +225,7 @@ Each major page section is its own Svelte component under `website/src/lib/compo
 
 | Component | Anchor | Purpose |
 |---|---|---|
-| `Hero.svelte` | `#home` | Split text + DeviceScreenshot, GSAP-choreographed entrance, gradient blob, CTA glow pulse |
+| `Hero.svelte` | `#home` | Split text + `HeroFloatingChips`, GSAP-choreographed entrance, gradient blob, CTA glow pulse. Prop-driven (headline, subtitle, description or bullets, CTA, secondary link, note) with the homepage copy as defaults; the `(compare)` competitor pages reuse it so every hero on the site shares one layout |
 | `Mission.svelte` | `#why` | 6-cell bento (privacy + zero-data + open-source), ParticleField bg, expandable tech footnote. **Bento + Flip is a section-local one-off — see §4.** |
 | `HowItWorks.svelte` | `#how-it-works` | 3-step flow (Connect → Scan → Unsubscribe), expandable feature carousel footnote |
 | `Pricing.svelte` | `#pricing` | One-time payment card, anti-subscription messaging, expandable referral footnote |

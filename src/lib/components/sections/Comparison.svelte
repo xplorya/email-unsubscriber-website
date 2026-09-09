@@ -8,6 +8,7 @@
     COMPETITOR_PRICING_AS_OF,
     COMPETITOR_PRICING_AS_OF_LABEL
   } from '$lib/utilities/comparison-data'
+  import { ALTERNATIVES, alternativePath } from '$lib/competitors'
 
   // TODO: - This section needs work in the features comparison row and the footnote
 
@@ -242,6 +243,16 @@
           </li>
         {/each}
       </ol>
+    {/if}
+
+    {#if ALTERNATIVES.length > 0}
+      <p class="mt-6 text-sm text-(--color-text-secondary)">
+        <span class="font-medium text-(--color-text)">Compare one-on-one:</span>
+        {#each ALTERNATIVES as entry, i (entry.slug)}
+          {#if i > 0}<span aria-hidden="true" class="mx-1.5">&middot;</span>{/if}
+          <a href={alternativePath(entry)} class="underline hover:text-(--color-accent)">{entry.name}</a>
+        {/each}
+      </p>
     {/if}
 
     <div class="pt-6 pl-4 pr-2 border-l-2 border-(--color-accent) mt-4 text-(--color-text-secondary) text-sm italic">

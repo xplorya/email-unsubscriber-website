@@ -1,5 +1,6 @@
 ---
 title: "Leave Me Alone alternative: browser-based and pay once"
+updated: "2026-09-09"
 date: "2026-07-09"
 excerpt: "Leave Me Alone is a privacy-minded unsubscriber, but it runs in the cloud, keeps standing access, and charges by pass or subscription. Here's a pay-once, in-browser alternative."
 author: "Email Unsubscriber Team"
@@ -60,6 +61,8 @@ Subject: The hero is a bright-teal key breaking apart into a short trail of smal
 You found Leave Me Alone because you cared about privacy, and it is a genuinely privacy-minded tool. The friction shows up later: the scan runs on its servers, it keeps a standing connection to your account to act on your behalf, and you pay by pass or subscription. If what you want is a one-time clean that runs on your own device and never leaves a key behind, here is how a browser-based, pay-once alternative compares.
 
 > The closest Leave Me Alone alternative for on-device privacy is a browser-based, read-only tool you pay for once. Leave Me Alone is privacy-conscious and sends real unsubscribes, but it scans in the cloud and holds standing access. Email Unsubscriber runs the scan inside your browser, keeps no refresh token, and charges a single payment.
+
+For the row-by-row comparison table, the objection FAQ, and a direct start link, see our [Leave Me Alone alternative page](/leave-me-alone-alternative). This article is the longer read.
 
 Leave Me Alone is not one of the data-selling free tools, so this is a closer comparison than most. Both tools send genuine opt-outs, both work in the EU, and both take privacy seriously. The differences come down to where your mail gets read, how long access lasts, and how you pay.
 

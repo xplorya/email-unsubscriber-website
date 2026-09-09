@@ -28,6 +28,11 @@
   const isBlogRoute = $derived(
     page.url.pathname === '/blog' || page.url.pathname.startsWith('/blog/')
   )
+  // Competitor comparison pages render their own `<Header hideNav />` via the
+  // `(compare)` group layout, like the blog subtree.
+  const isCompareRoute = $derived(
+    page.url.pathname === '/alternatives' || page.url.pathname.endsWith('-alternative')
+  )
 
   let scrollY = $state(0)
   let reducedMotion = $state(false)
@@ -97,7 +102,7 @@
 </a>
 
 <div class="relative z-10 min-h-screen flex flex-col">
-  {#if !isLegalPage && !isBlogRoute}
+  {#if !isLegalPage && !isBlogRoute && !isCompareRoute}
     <Header />
   {/if}
   <main id="main-content" class="flex-1">

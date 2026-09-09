@@ -9,13 +9,43 @@
   import { icons } from '$lib/icons'
   import HeroFloatingChips from '$lib/components/HeroFloatingChips.svelte'
 
+  // Every prop defaults to the homepage content, so `<Hero />` is the homepage
+  // hero and the competitor pages pass their own copy into the same layout.
+  interface Props {
+    /** Plain-text H1. When omitted, the logo + "Email Unsubscriber" lockup renders. */
+    headline?: string
+    subtitle?: string
+    description?: string
+    /** Replaces `description` with a check-marked list in the same slot. */
+    bullets?: readonly string[]
+    ctaLabel?: string
+    ctaHref?: string
+    ctaLocation?: string
+    secondaryLabel?: string
+    secondaryHref?: string
+    note?: string
+  }
+
+  let {
+    headline,
+    subtitle = 'Break the chains of your mailbox once and for all.',
+    description = 'Scan your inbox, find every subscription, and unsubscribe in few clicks. Achieve a clean inbox without ongoing fees or data harvesting.',
+    bullets,
+    ctaLabel = 'Unchain Your Inbox Now',
+    ctaHref,
+    ctaLocation = 'hero',
+    secondaryLabel,
+    secondaryHref,
+    note = `No monthly or annual plans. A one-off payment grants you ${PRICE.accessDays}d of unlimited access.`
+  }: Props = $props()
+
   // Forward incoming UTM params through the homepage -> app hop (SSR-safe:
   // searchParams is only read in the browser; prerender gets the default).
-  const appUrl = $derived(buildAppUrl(browser ? page.url.searchParams : undefined))
+  const appUrl = $derived(ctaHref ?? buildAppUrl(browser ? page.url.searchParams : undefined))
 
   let h1El: HTMLHeadingElement | undefined = $state()
   let subtitleEl: HTMLParagraphElement | undefined = $state()
-  let descriptionEl: HTMLParagraphElement | undefined = $state()
+  let descriptionEl: HTMLElement | undefined = $state()
   let ctaEl: HTMLAnchorElement | undefined = $state()
   let ctaWrapperEl: HTMLDivElement | undefined = $state()
   let screenshotWrapperEl: HTMLDivElement | undefined = $state()
@@ -147,40 +177,66 @@
   <div class="max-w-7xl mx-auto w-full relative z-10 flex flex-col lg:flex-row items-start lg:items-stretch gap-12 lg:gap-16 py-12 lg:py-0">
     <!-- Left column: logo+title row, then subtitle/description/CTA/note -->
     <div class="flex-2 min-w-0 text-center lg:text-left mx-auto lg:mx-0">
-      <!-- Logo + title row -->
-      <div class="flex items-stretch gap-3 sm:gap-6 lg:gap-8 justify-center lg:justify-start min-w-0">
-        <div class="shrink-0 flex items-center" aria-hidden="true">
-          <span class="hero-logo inline-block [&>svg]:h-full [&>svg]:w-auto">{@html icons.logoMark}</span>
-        </div>
-
-        <h1 bind:this={h1El} class="min-w-0 lg:flex-1 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-(--color-text) leading-[1.1] text-left wrap-break-word">
-          Email<br>Unsubscriber
+      {#if headline}
+        <h1 bind:this={h1El} class="min-w-0 text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight text-(--color-text) leading-[1.1] wrap-break-word">
+          {headline}
         </h1>
-      </div>
+      {:else}
+        <!-- Logo + title row -->
+        <div class="flex items-stretch gap-3 sm:gap-6 lg:gap-8 justify-center lg:justify-start min-w-0">
+          <div class="shrink-0 flex items-center" aria-hidden="true">
+            <span class="hero-logo inline-block [&>svg]:h-full [&>svg]:w-auto">{@html icons.logoMark}</span>
+          </div>
+
+          <h1 bind:this={h1El} class="min-w-0 lg:flex-1 text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-(--color-text) leading-[1.1] text-left wrap-break-word">
+            Email<br>Unsubscriber
+          </h1>
+        </div>
+      {/if}
 
       <p bind:this={subtitleEl} class="mt-8 lg:mt-12 text-xl sm:text-2xl md:text-3xl font-medium text-(--color-primary)">
-        Break the chains of your mailbox once and for all.
+        {subtitle}
       </p>
 
-      <p bind:this={descriptionEl} class="mt-6 sm:mt-8 text-base sm:text-lg md:text-xl text-(--color-text-secondary) max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-        Scan your inbox, find every subscription, and unsubscribe in few clicks.
-        Achieve a clean inbox without ongoing fees or data harvesting.
-      </p>
+      <div bind:this={descriptionEl} class="mt-6 sm:mt-8 text-base sm:text-lg md:text-xl text-(--color-text-secondary) max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+        {#if bullets}
+          <ul class="flex flex-col gap-3 text-left">
+            {#each bullets as bullet (bullet)}
+              <li class="flex items-start gap-3">
+                <span class="mt-1 w-5 h-5 shrink-0 text-(--color-accent) [&>svg]:w-full [&>svg]:h-full" aria-hidden="true">
+                  {@html icons.checkBold}
+                </span>
+                <span>{bullet}</span>
+              </li>
+            {/each}
+          </ul>
+        {:else}
+          <p>{description}</p>
+        {/if}
+      </div>
 
-      <div bind:this={ctaWrapperEl} class="mt-8 sm:mt-10">
+      <div bind:this={ctaWrapperEl} class="mt-8 sm:mt-10 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-4">
         <a
           bind:this={ctaEl}
           id="hero-cta"
           href={appUrl}
-          onclick={() => captureEvent('get_started_click', { location: 'hero' })}
+          onclick={() => captureEvent('get_started_click', { location: ctaLocation })}
           class="hero-cta-button inline-block px-6 sm:px-8 py-3 sm:py-4 text-base sm:text-lg font-semibold rounded-lg bg-(--color-accent) text-white hover:bg-(--color-accent-hover) transition-all duration-200"
         >
-          Unchain Your Inbox Now
+          {ctaLabel}
         </a>
+        {#if secondaryLabel && secondaryHref}
+          <a
+            href={secondaryHref}
+            class="text-sm font-medium text-(--color-accent-text) underline underline-offset-4 hover:text-(--color-accent-hover) transition-colors"
+          >
+            {secondaryLabel}
+          </a>
+        {/if}
       </div>
 
       <p bind:this={pricingNoteEl} class="mt-4 sm:mt-6 text-sm text-(--color-text-secondary)">
-        No monthly or annual plans. A one-off payment grants you {PRICE.accessDays}d of unlimited access.
+        {note}
       </p>
     </div>
 
