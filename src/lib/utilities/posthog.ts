@@ -16,7 +16,7 @@ import { isAnalyticsAllowed } from './consent'
 // Marketing events allowed to fire anonymously (pre-consent) via
 // captureAnonymousEvent. Scope guard: keeps the pre-consent surface to a small,
 // PII-free set of counters — never $pageview, never anything identifying.
-const ANONYMOUS_EVENTS = new Set(['blog_view', 'blog_cta_click'])
+const ANONYMOUS_EVENTS = new Set(['blog_view', 'blog_cta_click', 'blog_app_prompt_shown', 'blog_app_prompt_click', 'blog_app_prompt_dismissed'])
 
 const API_KEY = 'phc_DeIlxY4LmAu2Y52R3TWc2Nr7Nd5IiKCa07GC1NZDmsX'
 const API_HOST = 'https://eta.email-unsubscriber.com' // custom proxy to mitigate adblockers

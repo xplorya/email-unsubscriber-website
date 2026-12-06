@@ -425,7 +425,7 @@ html {
   color: var(--prose-heading);
   letter-spacing: -0.015em;
   line-height: 1.25;
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 8rem; /* header + announcement ribbon */
   font-weight: 700;
 }
 

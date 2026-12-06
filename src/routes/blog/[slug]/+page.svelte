@@ -8,6 +8,7 @@
   import TableOfContents from '$lib/components/blog/TableOfContents.svelte'
   import ShareCluster from '$lib/components/blog/ShareCluster.svelte'
   import BlogPostCta from '$lib/components/blog/BlogPostCta.svelte'
+  import BlogAppPrompt from '$lib/components/blog/BlogAppPrompt.svelte'
   import PostFaq from '$lib/components/blog/PostFaq.svelte'
   import PostHowTo from '$lib/components/blog/PostHowTo.svelte'
   import RelatedPosts from '$lib/components/blog/RelatedPosts.svelte'
@@ -172,6 +173,7 @@
 </svelte:head>
 
 <ReadingProgressBar />
+<BlogAppPrompt slug={data.post.slug} />
 
 <section>
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

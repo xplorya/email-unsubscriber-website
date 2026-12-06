@@ -6,6 +6,7 @@
   import { buildAppUrl } from '$lib/utilities/app-url'
   import { captureEvent } from '$lib/utilities/posthog'
   import { icons } from '$lib/icons'
+  import { ANNOUNCEMENT } from '$lib/utilities/constants'
   import ThemeToggle from './ThemeToggle.svelte'
 
   const NAV_ITEMS = [
@@ -36,6 +37,22 @@
   let activeSection = $state('home')
   let mobileMenuOpen = $state(false)
   let prefersReducedMotion = $state(false)
+
+  // Announcement ribbon: rendered by default (so prerendered pages don't shift
+  // when it appears), hidden once the reader has closed this announcement.
+  const ANNOUNCEMENT_STORAGE_KEY = 'announcement.dismissed'
+  let announcementDismissed = $state(false)
+
+  function dismissAnnouncement() {
+    announcementDismissed = true
+    try {
+      if (ANNOUNCEMENT) localStorage.setItem(ANNOUNCEMENT_STORAGE_KEY, ANNOUNCEMENT.id)
+    } catch {
+      // Storage unavailable: the ribbon simply returns on the next page
+    }
+    // The header got shorter; let anything pinned under it (reading progress bar) re-measure.
+    requestAnimationFrame(() => window.dispatchEvent(new Event('resize')))
+  }
 
   function closeMobileMenu() {
     mobileMenuOpen = false
@@ -74,6 +91,12 @@
   }
 
   onMount(() => {
+    try {
+      announcementDismissed = !!ANNOUNCEMENT && localStorage.getItem(ANNOUNCEMENT_STORAGE_KEY) === ANNOUNCEMENT.id
+    } catch {
+      announcementDismissed = false
+    }
+
     const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)')
     prefersReducedMotion = motionQuery.matches
     const onMotionChange = (e: MediaQueryListEvent) => {
@@ -238,6 +261,29 @@
       {/if}
     </div>
   </nav>
+
+  {#if ANNOUNCEMENT && !announcementDismissed}
+    <div class="announcement -mx-4 sm:-mx-6 lg:-mx-8 px-4 sm:px-6 lg:px-8" role="region" aria-label="Announcement">
+      <div class="relative max-w-7xl mx-auto flex items-center justify-center gap-2 py-1.5 pr-8 pl-8 text-center text-xs sm:text-sm">
+        <p class="m-0 leading-snug">
+          <span class="font-semibold">{ANNOUNCEMENT.text}</span>
+          {#if ANNOUNCEMENT.detail}
+            <span class="hidden sm:inline announcement-detail"> {ANNOUNCEMENT.detail}</span>
+          {/if}
+        </p>
+        <button
+          type="button"
+          onclick={dismissAnnouncement}
+          aria-label="Close announcement"
+          class="announcement-close absolute right-0 top-1/2 -translate-y-1/2 w-7 h-7 flex items-center justify-center rounded-md"
+        >
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" aria-hidden="true">
+            <path d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  {/if}
 </header>
 
 <!-- Mobile menu overlay -->
@@ -297,6 +343,29 @@
     .header-base {
       transition: none;
     }
+  }
+
+  /* Announcement ribbon: a second row of the sticky header, full-bleed */
+  .announcement {
+    /* teal-700: white text stays readable (WCAG AA), unlike the teal-500 accent */
+    background: var(--color-teal-700, #0f766e);
+    color: #fff;
+  }
+  .announcement-detail {
+    opacity: 0.9;
+  }
+  .announcement-close {
+    color: inherit;
+    opacity: 0.85;
+    transition: opacity 150ms ease, background-color 150ms ease;
+  }
+  .announcement-close:hover {
+    opacity: 1;
+    background: color-mix(in srgb, #fff 18%, transparent);
+  }
+  .announcement-close:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 1px;
   }
 
   /* Hamburger icon lines */

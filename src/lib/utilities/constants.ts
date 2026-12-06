@@ -51,3 +51,14 @@ export const SOCIAL_LINKS = {
   facebook: 'https://www.facebook.com/EmailUnsubApp',
   instagram: 'https://www.instagram.com/emailunsubapp'
 } as const
+
+/**
+ * Site-wide announcement ribbon, shown sticky under the header on every page.
+ * `id` keys the reader's dismissal: change it for a new announcement so it shows
+ * again to people who closed the previous one. Set to `null` to hide the ribbon.
+ */
+export const ANNOUNCEMENT: { id: string; text: string; detail?: string } | null = {
+  id: 'now-free-2026-12',
+  text: 'Email Unsubscriber is now FREE',
+  detail: 'No paywall. Scan and unsubscribe as much as you like.'
+}
