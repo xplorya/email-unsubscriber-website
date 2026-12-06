@@ -1,6 +1,7 @@
 ---
 title: "Do transactional emails need an unsubscribe link?"
 date: "2026-06-11"
+updated: "2026-12-06"
 excerpt: "Genuinely transactional emails like receipts and password resets are exempt from the unsubscribe rule under CAN-SPAM, GDPR, and CASL. Marketing is not."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -125,6 +126,6 @@ Expected outcome: a genuine service message you leave alone, and a disguised mar
 
 The tedious part is doing this across hundreds of senders at once. A single inbox mixes real newsletters you can leave, promotions dressed as receipts, and genuine transactional mail you need to keep, and sorting them by hand is slow.
 
-That is the sort the [Email Unsubscriber app](https://app.email-unsubscriber.com) is built for. It scans your inbox in your browser and reads each sender's `List-Unsubscribe` header, so it surfaces the senders that actually offer an opt-out and dispatches a one-click unsubscribe where the sender supports it, while leaving your receipts and security alerts where they belong. Your email content never reaches our servers, the access is read-only, and we never read, analyze, or monetize your email content. It is a [one-off payment](/#pricing), with nothing to cancel.
+That is the sort the [Email Unsubscriber app](https://app.email-unsubscriber.com) is built for. It scans your inbox in your browser and reads each sender's `List-Unsubscribe` header, so it surfaces the senders that actually offer an opt-out and dispatches a one-click unsubscribe where the sender supports it, while leaving your receipts and security alerts where they belong. Your email content never reaches our servers, the access is read-only, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel.
 
 Knowing the transactional line is what keeps a cleanup honest. You clear the marketing you never asked for and keep the messages a real transaction depends on.

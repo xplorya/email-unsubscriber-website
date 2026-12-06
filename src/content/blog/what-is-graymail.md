@@ -1,6 +1,7 @@
 ---
 title: "Graymail: the opted-in mail you never read"
 date: "2026-06-20"
+updated: "2026-12-06"
 excerpt: "Graymail is the legitimate bulk mail you signed up for and stopped reading. Here is what it is, how it differs from spam, and how Gmail and Outlook sort it."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -115,4 +116,4 @@ Doing this by hand across years of signups is the slow way. [Email Unsubscriber]
 
 Graymail is the honest name for most of what buries your inbox: real mail from real senders that you agreed to once and stopped reading. It is not spam, so your provider will not block it. Gmail and Outlook will only sort it, which hides the problem without solving it. The durable fix is to unsubscribe from the senders you never open and let the filters handle the ones you occasionally do.
 
-Clearing the backlog is a one-time job you can do in an afternoon. [Email Unsubscriber](https://app.email-unsubscriber.com) handles the sitting for you, and you [pay once](/#pricing) with nothing to cancel. After that, the same graymail treadmill that refills every inbox means a quick pass every month or two, which our guide to [subscription fatigue](/blog/email-subscription-fatigue) walks through. Sort the mail you want. Unsubscribe from the mail you do not.
+Clearing the backlog is a one-time job you can do in an afternoon. [Email Unsubscriber](https://app.email-unsubscriber.com) handles the sitting for you, and it is [free](/#pricing), funded by optional donations, with nothing to cancel. After that, the same graymail treadmill that refills every inbox means a quick pass every month or two, which our guide to [subscription fatigue](/blog/email-subscription-fatigue) walks through. Sort the mail you want. Unsubscribe from the mail you do not.

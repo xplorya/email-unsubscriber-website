@@ -1,7 +1,7 @@
 ---
 title: "How to mass unsubscribe from emails in Gmail (2026)"
 date: "2026-05-24"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Gmail has no single button that unsubscribes from every sender at once. Here are the three real ways to mass unsubscribe, plus why deleting Promotions is a different job."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -126,7 +126,7 @@ Before you connect any unsubscribe app, ask three questions:
 
 Full-service cloud tools such as Clean Email or Leave Me Alone do more than unsubscribe, and the extra features are real. They add auto-rules, digests, screeners, and automatic deletion, which needs broader mailbox access than a pure unsubscribe pass. They also bill on an ongoing basis: [Clean Email's plans page](https://clean.email/plans) lists monthly and yearly subscriptions, and [Leave Me Alone's pricing page](https://leavemealone.com/pricing) sells monthly and yearly plans next to a one-off seven-day pass. If you want a whole mailbox-management suite, that is a fair trade. If you only want to unsubscribe, it is more access than the job requires. Our roundup of the [best unsubscribe apps](/blog/best-unsubscribe-app) compares the main options on price, data handling, and access if you want to weigh them side by side.
 
-This is the gap Email Unsubscriber was built for. The scan runs in your browser, so your email content never reaches our servers. The access is read-only, and there are no refresh tokens, so the session dies in about an hour instead of lingering. It flags senders who keep emailing after you opt out, keeps an audit log of every unsubscribe, and costs a single one-off payment rather than a monthly fee. You do not have to take that on faith. The architecture is documented on our [security page](/security), and the auth service is open source. When you are ready, you can [run a scan](https://app.email-unsubscriber.com) and review every sender in one pass.
+This is the gap Email Unsubscriber was built for. The scan runs in your browser, so your email content never reaches our servers. The access is read-only, and there are no refresh tokens, so the session dies in about an hour instead of lingering. It flags senders who keep emailing after you opt out, keeps an audit log of every unsubscribe, and is free for everyone, funded by optional donations rather than a monthly fee. You do not have to take that on faith. The architecture is documented on our [security page](/security), and the auth service is open source. When you are ready, you can [run a scan](https://app.email-unsubscriber.com) and review every sender in one pass.
 
 ## Which method should you use?
 
@@ -138,7 +138,7 @@ It depends on how many senders you are clearing, whether you use more than one i
 | Per-email Unsubscribe link | Yes | No | No | None | Free |
 | Delete / filter Promotions | No, only hides mail | Yes | No | None | Free |
 | Cloud unsubscribe suite | Yes | Yes | Often | Full read/write, persistent | Subscription, or a timed pass |
-| Email Unsubscriber | Yes | Yes | Gmail + Outlook | Read-only, browser-only, ~1h session | One-off, see [pricing](/#pricing) |
+| Email Unsubscriber | Yes | Yes | Gmail + Outlook | Read-only, browser-only, ~1h session | Free, donation-funded, see [pricing](/#pricing) |
 
 For a light cleanup, Gmail's built-in Manage subscriptions panel is the right call and costs nothing. For years of buildup across a large inbox, or if you want to catch senders who keep mailing after you leave, a browser-based app that reviews everything at once saves the repetitive clicking without asking for standing access to your mail.
 

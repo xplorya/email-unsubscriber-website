@@ -1,6 +1,7 @@
 ---
 title: "How to unsubscribe and clean up Yahoo Mail (2026)"
 date: "2026-06-23"
+updated: "2026-12-06"
 excerpt: "Yahoo Mail has no bulk unsubscribe button. Here are the real ways to unsubscribe, block, and filter senders on Yahoo web and in the app."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -87,7 +88,7 @@ That leaves two honest paths for a big backlog. Work through Yahoo's one-at-a-ti
 - **How long does it keep access?** A stored login token can read your inbox long after the cleanup is done.
 - **What does it do with the data?** Read-only and never-sold is a very different deal from anonymized-and-monetized.
 
-One note on our own tool, so there is no confusion. [Email Unsubscriber](/) connects Gmail and personal Microsoft accounts (Outlook.com, Hotmail, Live). It does not connect Yahoo Mail. If your subscription pile also lives in a Gmail or personal Outlook inbox, you can [scan that inbox](https://app.email-unsubscriber.com) in your browser, so your email content never reaches our servers, and it flags senders who keep mailing after you leave. The scan is read-only, there are no refresh tokens, and it is a one-off payment rather than a monthly fee, documented on our [security page](/security) and priced on the [pricing section](/#pricing). For Yahoo itself, you are choosing between Yahoo's built-in tools and a Yahoo-compatible third-party service, and the checklist above is how you judge the latter.
+One note on our own tool, so there is no confusion. [Email Unsubscriber](/) connects Gmail and personal Microsoft accounts (Outlook.com, Hotmail, Live). It does not connect Yahoo Mail. If your subscription pile also lives in a Gmail or personal Outlook inbox, you can [scan that inbox](https://app.email-unsubscriber.com) in your browser, so your email content never reaches our servers, and it flags senders who keep mailing after you leave. The scan is read-only, there are no refresh tokens, and it is free, funded by optional donations rather than a monthly fee. The architecture is documented on our [security page](/security), and the funding on the [pricing section](/#pricing). For Yahoo itself, you are choosing between Yahoo's built-in tools and a Yahoo-compatible third-party service, and the checklist above is how you judge the latter.
 
 ## What happens when you mark a Yahoo email as spam?
 

@@ -1,7 +1,7 @@
 ---
 title: "How long can a company keep emailing you after unsubscribing?"
 date: "2026-05-23"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "The clock is 10 business days under CAN-SPAM, or just 48 hours if the sender is a Gmail or Yahoo bulk mailer. Anything after that is a violation you can report."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -120,4 +120,4 @@ Expected outcome: the sender stops reaching you today (via the block), and if th
 
 Tracking which sender crossed which deadline by hand is the tedious part. You unsubscribe from dozens of lists, and two weeks later you cannot remember who honored it and who did not.
 
-That is the gap the [Email Unsubscriber app](https://app.email-unsubscriber.com/) is built to close. It scans your inbox in your browser, dispatches one-click unsubscribes through the same RFC 8058 protocol Gmail and Yahoo mandate, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. Your email content never leaves your device, and there is nothing to cancel, since it is a [one-off payment](/#pricing), not a subscription. The senders who ignore the 10-day rule stop being invisible, which is the first step to acting on them.
+That is the gap the [Email Unsubscriber app](https://app.email-unsubscriber.com/) is built to close. It scans your inbox in your browser, dispatches one-click unsubscribes through the same RFC 8058 protocol Gmail and Yahoo mandate, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. Your email content never leaves your device, and there is nothing to cancel, since it is [free](/#pricing), funded by optional donations, not a subscription. The senders who ignore the 10-day rule stop being invisible, which is the first step to acting on them.

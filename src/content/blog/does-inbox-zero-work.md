@@ -1,6 +1,7 @@
 ---
 title: "Does Inbox Zero actually work? A realistic take"
 date: "2026-06-21"
+updated: "2026-12-06"
 excerpt: "Inbox Zero was never about an empty inbox. Here is what Merlin Mann actually meant, why the literal version fails for most people, and the higher-leverage move most guides skip."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -123,4 +124,4 @@ The outcome is an inbox that reflects what you actually read, held in place by a
 
 Inbox Zero works, but not as the empty-inbox ritual it got flattened into. Mann's real idea, spending zero attention worrying about email, is worth keeping. The daily race to an empty screen is worth dropping, because inflow refills it faster than willpower can clear it. Reduce the mail that arrives, filter what is left, and the whole thing gets quiet.
 
-Step one is the slow part by hand. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. You [pay once](/#pricing), clear the backlog in a sitting, then let a quick monthly pass keep the inflow down. Cut the source, and Inbox Zero stops being a treadmill.
+Step one is the slow part by hand. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. It is [free](/#pricing): clear the backlog in a sitting, then let a quick monthly pass keep the inflow down. Cut the source, and Inbox Zero stops being a treadmill.

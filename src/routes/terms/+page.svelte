@@ -12,7 +12,7 @@
 
   const pageTitle = 'Terms of Service - Email Unsubscriber'
   const pageDescription =
-    'Service terms for Email Unsubscriber. Pay-once license, refund policy, EU consumer rights.'
+    'Service terms for Email Unsubscriber. Free service, optional donations, referral rules, EU consumer rights.'
   const canonical = `${SITE_URL}/terms`
 </script>
 
@@ -45,7 +45,7 @@
       </button>
     </div>
 
-    <p class="text-sm text-slate-500 mb-8">Last Updated: February 25, 2026</p>
+    <p class="text-sm text-slate-500 mb-8">Last Updated: December 6, 2026</p>
 
     <!-- Section 1: Service Description -->
     <section class="mb-8">
@@ -235,9 +235,31 @@
       </p>
     </section>
 
-    <!-- Section 10: Referral Program -->
+    <!-- Section 10: Price and Donations -->
     <section class="mb-8">
-      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">10. Referral Program</h2>
+      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">10. Price and Donations</h2>
+      <p class="text-(--color-text-secondary) leading-relaxed">
+        The service is currently provided free of charge. Every feature is available to every user, with no paywall and no subscription. As described in Section 9, we may change pricing in the future; we will not charge you for anything without asking you first.
+      </p>
+      <ul class="space-y-2 text-(--color-text-secondary) mt-4">
+        <li>
+          <strong>Voluntary donations:</strong> The application may invite you to make an optional, one-time donation to support the service. Donating is entirely voluntary. A donation does not unlock features, create a subscription, or give you any right to additional services, and declining has no effect on your use of the service.
+        </li>
+        <li>
+          <strong>Payment processing:</strong> Donations are processed by Stripe. We do not receive or store your full card details. Applicable taxes may be added at checkout and are shown before you confirm.
+        </li>
+        <li>
+          <strong>Mistaken donations:</strong> If you made a donation by mistake, contact us at the address in Section 13 within 14 days and we will refund it.
+        </li>
+        <li>
+          <strong>Earlier purchases:</strong> Purchases of full access made before the service became free remain valid and are not affected by this change.
+        </li>
+      </ul>
+    </section>
+
+    <!-- Section 11: Referral Program -->
+    <section class="mb-8">
+      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">11. Referral Program</h2>
       <p class="text-(--color-text-secondary) leading-relaxed mb-4">
         We may offer a referral program that allows you to earn bonus discounts by referring new users to our service. Participation in the referral program is subject to the following terms:
       </p>
@@ -299,9 +321,9 @@
       </p>
     </section>
 
-    <!-- Section 11: Governing Law -->
+    <!-- Section 12: Governing Law -->
     <section class="mb-8">
-      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">11. Governing Law</h2>
+      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">12. Governing Law</h2>
       <p class="text-(--color-text-secondary) leading-relaxed">
         These Terms of Service shall be governed by and construed in accordance with the laws of Bulgaria, without regard to its conflict of law provisions.
       </p>
@@ -310,9 +332,9 @@
       </p>
     </section>
 
-    <!-- Section 12: Contact -->
+    <!-- Section 13: Contact -->
     <section class="mb-8">
-      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">12. Contact Us</h2>
+      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">13. Contact Us</h2>
       <p class="text-(--color-text-secondary) leading-relaxed">
         If you have any questions about these Terms of Service, please contact us at:
       </p>
@@ -322,9 +344,9 @@
       </p>
     </section>
 
-    <!-- Section 13: Severability -->
+    <!-- Section 14: Severability -->
     <section class="mb-8">
-      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">13. Severability</h2>
+      <h2 class="text-xl font-semibold text-(--color-text) border-b border-(--color-border) pb-2">14. Severability</h2>
       <p class="text-(--color-text-secondary) leading-relaxed">
         If any provision of these Terms is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary so that these Terms shall otherwise remain in full force and effect.
       </p>

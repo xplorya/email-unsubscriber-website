@@ -13,31 +13,31 @@ export const leaveMeAlone: CompetitorPage = {
   keyword: 'Leave Me Alone alternative',
   metaTitle: 'Best Leave Me Alone Alternative 2026: Runs On-Device',
   metaDescription:
-    'Leave Me Alone scans on its servers and sells passes or subscriptions. Email Unsubscriber scans in your browser, read-only, for one payment. Start now.',
+    'Leave Me Alone scans on its servers and sells passes or subscriptions. Email Unsubscriber scans in your browser, read-only, for free. Start now.',
   comparisonName: 'Leave Me Alone',
   hero: {
     headline: 'The Leave Me Alone alternative that runs on your device and requires no subscription plan',
     subheadline:
-      'Email Unsubscriber is the Leave Me Alone alternative that runs the scan on your own device, doesn\'t need write access, sends real unsubscribes, and charges once.',
+      'Email Unsubscriber is the Leave Me Alone alternative that runs the scan on your own device, doesn\'t need write access, sends real unsubscribes, and is free.',
     bullets: [
       'Scanning runs on your device and your emails never leave it.',
       'We unsubscribe you for real and never act without your consent.',
-      `Transparent pricing without confusing tiers - a single payment gives you ${PRICE.accessDays}d of full access, with no ongoing obligations.`
+      'No pricing tiers at all: every feature is free, with no ongoing obligations.'
     ],
     cta: 'Start unsubscribing now'
   },
   verdict:
-    `Email Unsubscriber is the Leave Me Alone alternative for people who want the scan on their own device. Both tools send real unsubscribes and both serve the EU. Leave Me Alone processes mail on its servers with modify access and charges by pass or subscription. Email Unsubscriber runs in your browser, read-only, with no refresh token, for one payment covering ${PRICE.accessDays} days.`,
+    `Email Unsubscriber is the Leave Me Alone alternative for people who want the scan on their own device. Both tools send real unsubscribes and both serve the EU. Leave Me Alone processes mail on its servers with modify access and charges by pass or subscription. Email Unsubscriber runs in your browser, read-only, with no refresh token, and is free.`,
   comparison: {
     heading: 'Email Unsubscriber vs Leave Me Alone',
     intro:
-      'Both companies publish what they access and what they charge. The rows below come from those pages, and the differences are where the scan runs, what access is kept, and how you pay.',
+      'Both companies publish what they access and what they charge. The rows below come from those pages, and the differences are where the scan runs, what access is kept, and what each one costs.',
     rows: [
       {
         label: 'Price',
         us: {
           status: 'yes',
-          text: `${PRICE.displayWithPeriod}, one payment. Nothing renews.`,
+          text: `${PRICE.display}, donations optional. Nothing renews.`,
           source: '/pricing'
         },
         them: {
@@ -163,7 +163,7 @@ export const leaveMeAlone: CompetitorPage = {
       {
         title: 'A pass or a subscription, after the first 10',
         body:
-          'The free tier stops at 10 unsubscribes. After that you buy a seven-day pass for unlimited unsubscribes, or a monthly or yearly subscription. A pass expires after one burst of cleanup. A subscription fits ongoing use and renews until you stop it. Neither is one payment for a month of full access with nothing to renew.',
+          'The free tier stops at 10 unsubscribes. After that you buy a seven-day pass for unlimited unsubscribes, or a monthly or yearly subscription. A pass expires after one burst of cleanup. A subscription fits ongoing use and renews until you stop it. Neither is free with no cap.',
         source: { label: 'Leave Me Alone pricing page', url: PRICING_URL }
       }
     ]
@@ -186,10 +186,10 @@ export const leaveMeAlone: CompetitorPage = {
         link: { label: 'How access works', href: '/privacy#how-it-works' }
       },
       {
-        title: 'One payment for the whole month',
+        title: 'Free, with no unsubscribe cap',
         body:
-          `You pay once and get every feature for ${PRICE.accessDays} days with no unsubscribe cap. There is no 10-unsubscribe free tier that turns into a pass, and no plan that renews. When the ${PRICE.accessDays} days end, you are not charged again.`,
-        link: { label: 'See the price', href: '/pricing' }
+          'Every feature is free with no unsubscribe cap. There is no 10-unsubscribe free tier that turns into a pass, and no plan that renews. After 10 unsubscribes the app asks once whether you would like to donate, and saying no changes nothing.',
+        link: { label: 'See how it is funded', href: '/pricing' }
       },
       {
         title: 'Real unsubscribes, logged, with a violation flag',
@@ -213,7 +213,7 @@ export const leaveMeAlone: CompetitorPage = {
     {
       question: 'Is there a free tier like Leave Me Alone’s 10 free unsubscribes?',
       answer:
-        `No free tier. You can connect a mailbox and run the scan before the payment step, and the homepage has a live preview that connects to nothing. A single payment then unlocks full access for ${PRICE.accessDays} days with no unsubscribe cap.`
+        'There is no tier to outgrow: the whole app is free, with no unsubscribe cap. After your 10th unsubscribe the app asks once for an optional donation, which unlocks nothing extra.'
     },
     {
       question: 'Does Email Unsubscriber work in the EU?',
@@ -229,12 +229,12 @@ export const leaveMeAlone: CompetitorPage = {
   closing: {
     headline: 'The Leave Me Alone alternative that keeps the scan on your machine',
     body:
-      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. One payment and read-only access, with nothing left open on your mailbox.',
+      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. Free and read-only, with nothing left open on your mailbox.',
     cta: 'Start unsubscribing now'
   },
   blogSlug: 'leave-me-alone-alternative',
   card: {
     summary:
-      'Privacy-minded, but it scans on its servers with modify access and sells passes or subscriptions. Compare it with a read-only, pay-once scan that runs in your browser.'
+      'Privacy-minded, but it scans on its servers with modify access and sells passes or subscriptions. Compare it with a free, read-only scan that runs in your browser.'
   }
 }

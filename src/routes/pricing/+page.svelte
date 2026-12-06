@@ -18,7 +18,7 @@
 
   const pageTitle = 'Pricing - Email Unsubscriber'
   const pageDescription =
-    `One-off payment for full access to Email Unsubscriber for ${PRICE.accessDays} days. No subscription, no tiers, nothing to cancel.`
+    'Email Unsubscriber is free: every feature, unlimited scans and unsubscribes, no paywall and no subscription. Funded by optional donations, never by your data.'
   const canonical = `${SITE_URL}/pricing`
   const ORG_ID = `${SITE_URL}#organization`
 
@@ -26,34 +26,34 @@
   // same strings — Google flags structured data that does not match the page.
   const faq = [
     {
-      question: 'Is Email Unsubscriber a subscription?',
+      question: 'Is Email Unsubscriber really free?',
       answer:
-        `No. It is a one-off payment that unlocks full access for ${PRICE.accessDays} days. Nothing recurs and there is nothing to cancel.`
+        'Yes. Every feature is free for everyone, with no paywall, no trial and no account plan. You can scan and unsubscribe as much as you like.'
     },
     {
-      question: `What happens after the ${PRICE.accessDays} days?`,
+      question: 'How does a free unsubscribe tool make money?',
       answer:
-        'Paid access ends. You are not charged again and no subscription keeps running in the background, because the payment was one-off.'
+        'Through optional one-time donations. After you have unsubscribed from 10 senders, the app asks once whether you would like to chip in. A donation unlocks nothing extra, and saying no changes nothing.'
     },
     {
-      question: 'What do I get for the price?',
+      question: 'Do you sell my data to stay free?',
       answer:
-        `Full access to every feature for ${PRICE.accessDays} days with unlimited usage: in-browser inbox scanning, one-click unsubscribes, unsubscribe violation detection for senders who keep emailing you, and an audit log of every unsubscribe you make.`
+        'No. The scan runs inside your browser, so your email content never reaches our servers and there is nothing for us to sell. We never read, analyze, or monetize your email content.'
+    },
+    {
+      question: 'Is it a subscription?',
+      answer:
+        'No. There is no subscription and nothing to cancel. A donation is a single payment that never renews.'
     },
     {
       question: 'Are there tiers, add-ons or usage caps?',
       answer:
-        'No. There is one price and one level of access. Every feature is included, and there is no per-email or per-scan charge.'
+        'No. There is one level of access and it includes every feature: in-browser inbox scanning, one-click unsubscribes, unsubscribe violation detection for senders who keep emailing you, and an audit log of every unsubscribe you make.'
     },
     {
-      question: 'Is there a way to pay less?',
+      question: 'Does donating give Email Unsubscriber access to my mailbox?',
       answer:
-        'Yes. Every user gets a referral link and earns discount coupons when people who signed up through that link pay. New users who arrive through a referral link may receive a welcome discount.'
-    },
-    {
-      question: 'Does paying give Email Unsubscriber access to my mailbox?',
-      answer:
-        'No. Payment and mailbox access are separate. The scan runs inside your browser under read-only permissions, your email content never reaches our servers, and the access token is never sent to our backend. We do not use refresh tokens, so access expires with your session.'
+        'No. Donations and mailbox access are separate. The scan runs inside your browser under read-only permissions, your email content never reaches our servers, and the access token is never sent to our backend. We do not use refresh tokens, so access expires with your session.'
     }
   ]
 
@@ -71,11 +71,6 @@
       price: PRICE.amount,
       priceCurrency: PRICE.currency,
       availability: 'https://schema.org/InStock',
-      eligibleDuration: {
-        '@type': 'QuantitativeValue',
-        value: PRICE.accessDays,
-        unitCode: 'DAY'
-      },
       seller: { '@id': ORG_ID }
     }
   }).replace(/</g, '\\u003c')

@@ -1,6 +1,7 @@
 ---
 title: "Email bankruptcy: how to declare it without losing important mail"
 date: "2026-06-25"
+updated: "2026-12-06"
 excerpt: "Declaring email bankruptcy resets an overwhelmed inbox in one move. Here is when it is the right call and how to do it without losing important mail."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -129,7 +130,7 @@ Cut the inflow, because a reset only clears the backlog you can see and does not
 
 So make the unsubscribe pass part of the reset, not an afterthought. Leave the lists you stopped reading, and the next wave never arrives. Doing it by hand in Gmail means opening each sender and hunting for the link, which our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail) walks through route by route. If you would rather not chase an empty-inbox counter afterward, our [realistic take on Inbox Zero](/blog/does-inbox-zero-work) covers what to aim for instead.
 
-The unsubscribe pass is the slow part by hand. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. You [pay once](/#pricing), clear the senders in a sitting, then a short monthly pass keeps the inflow low enough that you never have to declare bankruptcy again.
+The unsubscribe pass is the slow part by hand. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. It is [free](/#pricing): clear the senders in a sitting, then a short monthly pass keeps the inflow low enough that you never have to declare bankruptcy again.
 
 ## The takeaway
 

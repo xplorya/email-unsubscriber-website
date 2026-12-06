@@ -16,27 +16,27 @@ export const unrollMe: CompetitorPage = {
   slug: 'unroll-me',
   name: 'Unroll.me',
   keyword: 'Unroll.me alternative',
-  metaTitle: 'Best Unroll.me Alternative 2026: Private, Pay Once',
+  metaTitle: 'Best Unroll.me Alternative 2026: Private and Free',
   metaDescription:
-    'Unroll.me shared inbox data and still blocks the EU. Email Unsubscriber scans in your browser, read-only, and you pay once. Start unsubscribing now.',
+    'Unroll.me shared inbox data and still blocks the EU. Email Unsubscriber scans in your browser, read-only, for free. Start unsubscribing now.',
   comparisonName: 'Unroll.me',
   hero: {
     headline: 'The Unroll.me alternative that never reads your mail',
     subheadline:
-      'Email Unsubscriber is the Unroll.me alternative that scans your inbox in your browser, works in the EU, and charges once.',
+      'Email Unsubscriber is the Unroll.me alternative that scans your inbox in your browser, works in the EU, and is free.',
     bullets: [
       'Our servers never see your email content, let alone selling it.',
       'Read-only access that expires in 1hr and needs no revoking.',
-      `One payment for ${PRICE.accessDays}d of full access and no ongoing subscriptions.`
+      'Free for everyone, funded by optional donations, with no ongoing subscriptions.'
     ],
     cta: 'Start unsubscribing now'
   },
   verdict:
-    `Email Unsubscriber is the Unroll.me alternative for people who want the cleanup without the data trade. The scan runs in your browser, the app asks for read-only access, and the session expires on its own in about an hour. You pay once for ${PRICE.accessDays} days of full access, and it works in the EU.`,
+    `Email Unsubscriber is the Unroll.me alternative for people who want the cleanup without the data trade. The scan runs in your browser, the app asks for read-only access, and the session expires on its own in about an hour. It is free, funded by optional donations rather than your data, and it works in the EU.`,
   comparison: {
     heading: 'Email Unsubscriber vs Unroll.me',
     intro:
-      'The rows below are the ones that change your exposure: who reads your mail, what access the tool keeps, what you pay with, and whether you can use it at all where you live.',
+      'The rows below are the ones that change your exposure: who reads your mail, what access the tool keeps, what funds it, and whether you can use it at all where you live.',
     rows: [
       {
         label: 'What happens to your email content',
@@ -67,7 +67,7 @@ export const unrollMe: CompetitorPage = {
         label: 'Price',
         us: {
           status: 'neutral',
-          text: `${PRICE.displayWithPeriod}, one payment. Nothing renews.`,
+          text: `${PRICE.display}, funded by optional donations. Nothing renews.`,
           source: '/pricing'
         },
         them: {
@@ -180,10 +180,10 @@ export const unrollMe: CompetitorPage = {
         link: { label: 'How the scan and unsubscribe work', href: '/#how-it-works' }
       },
       {
-        title: 'You pay once, and you can check the claims',
+        title: 'It is free, and you can check the claims',
         body:
-          `The authentication service is open source, and Google’s CASA Tier 2 assessment validated the app. One payment covers ${PRICE.accessDays} days of full access, so there is no subscription to cancel and no data-funded free tier behind the product.`,
-        link: { label: 'See the price', href: '/pricing' }
+          `The authentication service is open source, and Google’s CASA Tier 2 assessment validated the app. The app is free and funded by optional donations, so there is no subscription to cancel and no data deal behind the product.`,
+        link: { label: 'See how it is funded', href: '/pricing' }
       }
     ]
   },
@@ -199,9 +199,9 @@ export const unrollMe: CompetitorPage = {
         'The app requests read-only access, runs the scan inside your browser, and never sends your email content or your access token to our servers. It uses no refresh token, so access expires with your session in about an hour. The authentication service is open source and the app passed Google’s CASA Tier 2 security assessment, so you can verify the claim rather than take our word for it.'
     },
     {
-      question: 'Can I try it before I pay?',
+      question: 'Is it free like Unroll.me?',
       answer:
-        `Yes. You can connect a mailbox and run the scan before the payment step, and the homepage has a live preview that connects to nothing at all. A single payment then unlocks full access for ${PRICE.accessDays} days. There is no subscription and nothing to cancel.`
+        'Yes. Connecting a mailbox, scanning and unsubscribing are all free, and the homepage has a live preview that connects to nothing at all. Unlike Unroll.me, it is funded by optional donations, not by your inbox data, and there is no subscription to cancel.'
     },
     {
       question: 'Does Email Unsubscriber work in the EU?',
@@ -223,6 +223,6 @@ export const unrollMe: CompetitorPage = {
   blogSlug: 'unroll-me-alternatives',
   card: {
     summary:
-      'Free, funded by inbox data, and blocked in the EU since 2018. Compare it with a read-only, pay-once scan that runs in your browser.'
+      'Free, funded by inbox data, and blocked in the EU since 2018. Compare it with a free, read-only scan that runs in your browser.'
   }
 }

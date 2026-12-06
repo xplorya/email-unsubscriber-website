@@ -1,11 +1,11 @@
 ---
-title: "Leave Me Alone alternative: browser-based and pay once"
-updated: "2026-09-09"
+title: "Leave Me Alone alternative: browser-based and free"
+updated: "2026-12-06"
 date: "2026-07-09"
-excerpt: "Leave Me Alone is a privacy-minded unsubscriber, but it runs in the cloud, keeps standing access, and charges by pass or subscription. Here's a pay-once, in-browser alternative."
+excerpt: "Leave Me Alone is a privacy-minded unsubscriber, but it runs in the cloud, keeps standing access, and charges by pass or subscription. Here's a free, in-browser alternative."
 author: "Email Unsubscriber Team"
 categories: ["Tools"]
-tags: ["leave-me-alone", "alternative", "privacy", "one-off-payment", "comparison"]
+tags: ["leave-me-alone", "alternative", "privacy", "free", "comparison"]
 cover: "/blog/covers/leave-me-alone-alternative.webp"
 coverAlt: "Flat teal vector illustration of a cream door hanger reading QUIET on a chunky snapped key, beside an hourglass, a browser window, a padlock, a small pass ticket, and a single coin."
 featured: false
@@ -13,19 +13,19 @@ draft: false
 readiness: "Ready for review"
 faq:
   - question: "Is there a free alternative to Leave Me Alone?"
-    answer: "Leave Me Alone itself gives you 10 free unsubscribes before it asks for payment. For a single Gmail account, Gmail's built-in Manage subscriptions view is free and adds no third party. Email Unsubscriber is not free, but it charges one payment instead of a subscription or a per-use pass, so the cost is capped rather than recurring."
+    answer: "Leave Me Alone itself gives you 10 free unsubscribes before it asks for payment. For a single Gmail account, Gmail's built-in Manage subscriptions view is free and adds no third party. Email Unsubscriber is free for everyone and funded by optional donations, and its scan runs in your browser, so your mail never reaches its servers."
   - question: "Is Leave Me Alone safe to use?"
     answer: "Leave Me Alone is a privacy-minded tool. It states it does not sell your data, encrypts sensitive data, and does not keep the content of your emails on its servers long term. The remaining trade-off is architectural: it scans in the cloud and holds a standing connection to act on your behalf, so access continues until you revoke it."
   - question: "How much does Leave Me Alone cost?"
-    answer: "Leave Me Alone offers 10 free unsubscribes, then a paid one-week pass for a burst of cleanup or a subscription for ongoing use. Prices are shown differently by region and change over time, so check the current figure on its pricing page. A one-off tool like Email Unsubscriber charges a single payment with nothing to renew."
+    answer: "Leave Me Alone offers 10 free unsubscribes, then a paid one-week pass for a burst of cleanup or a subscription for ongoing use. Prices are shown differently by region and change over time, so check the current figure on its pricing page. Email Unsubscriber is free and funded by optional donations, with nothing to renew."
   - question: "What is the most private Leave Me Alone alternative?"
     answer: "The most private alternative never copies your mail off your device at all. Email Unsubscriber scans inside your browser, requests read-only access, and keeps no refresh token, so its access expires with your session in about an hour. Leave Me Alone is privacy-minded but still processes your mail on its cloud and holds standing access to act for you."
   - question: "Does Leave Me Alone actually unsubscribe you?"
     answer: "Yes. Leave Me Alone sends genuine unsubscribe requests rather than filing senders into a digest, which is a real strength. Email Unsubscriber also sends real one-click unsubscribes using the sender's own RFC 8058 signal where it exists. Both act on the actual opt-out rather than just hiding mail from view, so senders are told to stop, not just filtered."
   - question: "Is Leave Me Alone or Email Unsubscriber better?"
-    answer: "Leave Me Alone is better if you want broad provider support, rollup digests, and pay-as-you-go passes, and you accept cloud processing. Email Unsubscriber is better if you want the scan to run on your own device, read-only access with no standing token, and a single payment. Both send real unsubscribes and both are available in the EU."
+    answer: "Leave Me Alone is better if you want broad provider support, rollup digests, and pay-as-you-go passes, and you accept cloud processing. Email Unsubscriber is better if you want the scan to run on your own device, read-only access with no standing token, and no cost, since it is funded by optional donations. Both send real unsubscribes and both are available in the EU."
   - question: "Does Leave Me Alone work in Europe?"
-    answer: "Yes. Leave Me Alone is available to EU users, unlike Unroll.me, which stopped serving the EU before GDPR took effect. Email Unsubscriber is also available in the EU and is aligned with GDPR, including account erasure. Both are workable EU options; they differ mainly in where the scan runs and how you pay."
+    answer: "Yes. Leave Me Alone is available to EU users, unlike Unroll.me, which stopped serving the EU before GDPR took effect. Email Unsubscriber is also available in the EU and is aligned with GDPR, including account erasure. Both are workable EU options; they differ mainly in where the scan runs and how each one is funded."
 ---
 
 <!--
@@ -58,13 +58,13 @@ Subject: The hero is a bright-teal key breaking apart into a short trail of smal
 
 -->
 
-You found Leave Me Alone because you cared about privacy, and it is a genuinely privacy-minded tool. The friction shows up later: the scan runs on its servers, it keeps a standing connection to your account to act on your behalf, and you pay by pass or subscription. If what you want is a one-time clean that runs on your own device and never leaves a key behind, here is how a browser-based, pay-once alternative compares.
+You found Leave Me Alone because you cared about privacy, and it is a genuinely privacy-minded tool. The friction shows up later: the scan runs on its servers, it keeps a standing connection to your account to act on your behalf, and you pay by pass or subscription. If what you want is a one-time clean that runs on your own device and never leaves a key behind, here is how a free, browser-based alternative compares.
 
-> The closest Leave Me Alone alternative for on-device privacy is a browser-based, read-only tool you pay for once. Leave Me Alone is privacy-conscious and sends real unsubscribes, but it scans in the cloud and holds standing access. Email Unsubscriber runs the scan inside your browser, keeps no refresh token, and charges a single payment.
+> The closest Leave Me Alone alternative for on-device privacy is a free, browser-based, read-only tool. Leave Me Alone is privacy-conscious and sends real unsubscribes, but it scans in the cloud and holds standing access. Email Unsubscriber runs the scan inside your browser, keeps no refresh token, and is free, funded by optional donations.
 
 For the row-by-row comparison table, the objection FAQ, and a direct start link, see our [Leave Me Alone alternative page](/leave-me-alone-alternative). This article is the longer read.
 
-Leave Me Alone is not one of the data-selling free tools, so this is a closer comparison than most. Both tools send genuine opt-outs, both work in the EU, and both take privacy seriously. The differences come down to where your mail gets read, how long access lasts, and how you pay.
+Leave Me Alone is not one of the data-selling free tools, so this is a closer comparison than most. Both tools send genuine opt-outs, both work in the EU, and both take privacy seriously. The differences come down to where your mail gets read, how long access lasts, and what each one costs.
 
 ## Why do people look for a Leave Me Alone alternative?
 
@@ -90,7 +90,7 @@ Here are the two tools on the axes that matter. Prices and provider lists shift 
 
 | | Leave Me Alone | Email Unsubscriber |
 |---|---|---|
-| **Pricing model** | 10 free, then a one-week pass or a subscription | One-off payment ([see pricing](/#pricing)) |
+| **Pricing model** | 10 free, then a one-week pass or a subscription | Free, funded by optional donations ([see pricing](/#pricing)) |
 | **Where it reads your mail** | Its cloud servers | Your browser, on your device |
 | **Access it needs** | Read and acts for you | Read-only |
 | **Keeps standing access?** | Yes, until you revoke it | No, expires in about 1 hour |
@@ -98,21 +98,21 @@ Here are the two tools on the axes that matter. Prices and provider lists shift 
 | **Sends real unsubscribes?** | Yes | Yes, via RFC 8058 one-click where it exists |
 | **Providers** | Gmail, Outlook, Yahoo, iCloud, and more | Personal Gmail and personal Microsoft only |
 
-Both tools land close on values and both send real opt-outs. The split is where the scan runs, how long the tool holds a key to your inbox, and whether you pay once or by pass.
+Both tools land close on values and both send real opt-outs. The split is where the scan runs, how long the tool holds a key to your inbox, and whether you pay by pass or use it for free.
 
 ## What is the most private Leave Me Alone alternative?
 
 The most private alternative is the one that never copies your mail off your device, so there is no cloud copy to retain in the first place. Email Unsubscriber scans inside your browser, which means your email content never reaches our servers and the access token itself never touches our backend. It requests read-only scopes, so it cannot send or delete anything, and it keeps no refresh token, so access expires with your session in about an hour rather than lingering.
 
-That privacy is verifiable rather than promised: the [authentication service is open source](/security) and the app cleared Google's CASA Tier 2 review. It also adds a "Still Emailing" filter that flags senders who keep mailing after you opt out, plus an audit log of every unsubscribe, and you pay [once for full access](/#pricing) with nothing to renew.
+That privacy is verifiable rather than promised: the [authentication service is open source](/security) and the app cleared Google's CASA Tier 2 review. It also adds a "Still Emailing" filter that flags senders who keep mailing after you opt out, plus an audit log of every unsubscribe. It is [free and funded by optional donations](/#pricing), and the scan runs in your browser, so we never receive your mail to sell.
 
 ## Who is each tool genuinely for?
 
 Match the tool to what you care about most and the decision makes itself.
 
 - **You want broad provider support, rollup digests, and pay-as-you-go passes, and you accept cloud processing:** Leave Me Alone is a strong, privacy-minded fit.
-- **You want the scan on your own device, read-only access with no standing token, and a single payment:** choose Email Unsubscriber.
+- **You want the scan on your own device, read-only access with no standing token, and no cost:** choose Email Unsubscriber.
 - **You have a single Gmail account and want free first:** try Gmail's built-in Manage subscriptions before paying for anything.
 - **You are in the EU:** both tools serve you; skip Unroll.me, which does not.
 
-Email Unsubscriber runs product analytics on how the app is used, with cookie consent, and never reads, analyzes, or monetizes the content of your mail. It supports personal Gmail and personal Microsoft accounts only, not work or school Microsoft accounts. If the on-device, pay-once trade is the one you want, you can [connect your inbox and watch it work](https://app.email-unsubscriber.com). If you would rather weigh the whole field, the [best unsubscribe apps roundup](/blog/best-unsubscribe-app) ranks every mainstream tool by what it is best for.
+Email Unsubscriber runs product analytics on how the app is used, with cookie consent, and never reads, analyzes, or monetizes the content of your mail. It supports personal Gmail and personal Microsoft accounts only, not work or school Microsoft accounts. If an on-device scan at no cost is the trade you want, you can [connect your inbox and watch it work](https://app.email-unsubscriber.com). If you would rather weigh the whole field, the [best unsubscribe apps roundup](/blog/best-unsubscribe-app) ranks every mainstream tool by what it is best for.

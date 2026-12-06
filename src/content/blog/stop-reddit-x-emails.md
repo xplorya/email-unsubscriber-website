@@ -1,7 +1,7 @@
 ---
 title: "How to stop Reddit and X (Twitter) emails"
 date: "2026-07-03"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Reddit and X both hide an email off switch in their settings. Here is the exact path to turn off notification emails in each, step by step."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -142,7 +142,7 @@ If a specific Reddit or X address keeps mailing you past all of that, treat it l
 
 Reddit and X are two senders in a pile of hundreds. Fixing their settings quiets two loud voices, and then the retailer promos, the abandoned-cart nudges, and the newsletters you forgot you signed up for are all still there. Settings pages like these only exist for the handful of platforms big enough to build one. For the long tail, you are back to unsubscribing one message at a time. Unsubscribing is only one of the tools, too, and our guide to [stopping spam emails in Gmail and Outlook](/blog/how-to-stop-spam-emails) covers marking as spam, blocking, filtering, and masked aliases for the mail you cannot simply leave.
 
-That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) was built for. It scans your Gmail or personal Outlook inbox in your own browser, so your email content never reaches our servers, and lists every subscription sender in one place. It sends real unsubscribe requests where senders support the one-click standard, flags the ones who keep mailing after you opt out, and costs a single [one-off payment](/#pricing) rather than a monthly fee. The access is read-only with no lingering tokens, which you can verify on our [security page](/security). Reddit's and X's own toggles are still the right fix for those two; the app handles everything without a settings page. For a Gmail-specific pass over the whole backlog, see our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail).
+That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) was built for. It scans your Gmail or personal Outlook inbox in your own browser, so your email content never reaches our servers, and lists every subscription sender in one place. It sends real unsubscribe requests where senders support the one-click standard, flags the ones who keep mailing after you opt out, and it is [free](/#pricing), funded by optional donations rather than a monthly fee. The access is read-only with no lingering tokens, which you can verify on our [security page](/security). Reddit's and X's own toggles are still the right fix for those two; the app handles everything without a settings page. For a Gmail-specific pass over the whole backlog, see our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail).
 
 ## The takeaway
 

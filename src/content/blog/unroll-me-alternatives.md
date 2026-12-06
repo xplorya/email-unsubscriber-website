@@ -1,6 +1,6 @@
 ---
 title: "Unroll.me alternatives that don't sell your data"
-updated: "2026-09-09"
+updated: "2026-12-06"
 date: "2026-05-29"
 excerpt: "Why people leave Unroll.me, and a fair comparison of the real alternatives — Clean Email, Leave Me Alone, Cleanfox, Gmail's built-in tool, and us — on price, access, and data use."
 author: "Email Unsubscriber Team"
@@ -19,7 +19,7 @@ faq:
   - question: "What is the most private alternative to Unroll.me?"
     answer: "The most private option is one that never copies your mail to its servers. Email Unsubscriber scans inside your browser, requests read-only access, and keeps no refresh token, so its access expires with your session. Gmail's built-in tool is also private because it never involves a third party at all."
   - question: "Is there a free alternative to Unroll.me?"
-    answer: "Yes. Gmail's built-in Manage subscriptions view is free and adds no third party. Cleanfox is free but funds itself by selling aggregated inbox statistics. Leave Me Alone lets you unsubscribe from 10 emails free before you pay. Free tools that hold your inbox usually monetize it somehow, so read the privacy policy."
+    answer: "Yes. Gmail's built-in Manage subscriptions view is free and adds no third party. Cleanfox is free but funds itself by selling aggregated inbox statistics. Leave Me Alone lets you unsubscribe from 10 emails free before you pay. Email Unsubscriber is free, funded by optional donations, and scans in your browser. Free tools that hold your inbox usually monetize it somehow, so read the privacy policy."
   - question: "Does Cleanfox sell your data?"
     answer: "Cleanfox is free because its parent company, Foxintelligence, monetizes anonymized purchase data extracted from your emails, such as e-commerce sales estimates. It says it does not sell personal data for ad targeting and lets you opt out of its statistics panel in settings. The business still runs on inbox-derived market research."
   - question: "Can I unsubscribe from emails without any third-party app?"
@@ -85,7 +85,7 @@ Here are the mainstream options side by side, on the axes that change your expos
 | **Leave Me Alone** | Free for 10 unsubscribes, then a $19 seven-day pass or a subscription | Its cloud servers | Read, acts on your behalf | Yes, ongoing | States it does not sell your data |
 | **Cleanfox** | Free | Its cloud servers | Read | Yes | Sells aggregated, anonymized purchase data (opt-out available) |
 | **Gmail Manage subscriptions** | Free, built in | Google (already your provider) | None extra | Native | Governed by Google's own data policies |
-| **Email Unsubscriber** | One-off payment ([see pricing](/#pricing)) | Your browser | Read-only | No, expires in ~1 hour | Never reads, analyzes, or monetizes email content |
+| **Email Unsubscriber** | Free, funded by optional donations ([see pricing](/#pricing)) | Your browser | Read-only | No, expires in ~1 hour | Never reads, analyzes, or monetizes email content |
 
 Prices move often, especially for the subscription tools, so treat the exact figures as a snapshot and check each site for the current number. The [$19 seven-day pass](https://leavemealone.com/pricing/) and [Clean Email's per-mailbox plans](https://clean.email/plans) both change from time to time; the structure of each model matters more than the digits.
 
@@ -111,7 +111,7 @@ Its limits are what push people to dedicated tools. It works only in Gmail, so a
 
 ## Where does Email Unsubscriber fit, and where doesn't it?
 
-Email Unsubscriber is the pick for people who want the cleanup without handing an app persistent access to their mailbox. It answers the privacy axes the way the table shows: read-only scopes, scanning inside your browser, no refresh token, and a session that dies in about an hour. The [authentication service is open source](/security) and the app cleared [Google's CASA Tier 2 review](/blog/casa-t2-validated), so the privacy claim is verifiable rather than promised. It also adds what Gmail's native tool lacks: a "Still Emailing" filter that flags senders who ignore your opt-out, and an audit log of every unsubscribe. You pay [once for full access](/#pricing) instead of subscribing, so nothing renews and there is no data-driven reason to touch your mail.
+Email Unsubscriber is the pick for people who want the cleanup without handing an app persistent access to their mailbox. It answers the privacy axes the way the table shows: read-only scopes, scanning inside your browser, no refresh token, and a session that dies in about an hour. The [authentication service is open source](/security) and the app cleared [Google's CASA Tier 2 review](/blog/casa-t2-validated), so the privacy claim is verifiable rather than promised. It also adds what Gmail's native tool lacks: a "Still Emailing" filter that flags senders who ignore your opt-out, and an audit log of every unsubscribe. It is [free and funded by optional donations](/#pricing), and the scan runs in your browser, so we never receive your mail to sell.
 
 Fair is fair about the limits. The full cloud suites do more, because holding your mail on their servers lets them run standing filter rules, scheduled digests, and automatic sorting that a browser tool with no persistent access cannot offer. If you want a whole mailbox-management platform, Clean Email or Leave Me Alone will suit you better. Email Unsubscriber also supports personal Gmail and personal Microsoft accounts only, not work or school Microsoft accounts. It trades breadth for an architecture where the privacy is structural. If that is the trade you want, you can [connect your inbox and watch it work](https://app.email-unsubscriber.com).
 
@@ -121,7 +121,7 @@ Match the tool to the one thing you care about most, and the choice gets easy.
 
 - **If you want free and simple on a single Gmail account,** start with Gmail's built-in Manage subscriptions. No app, no new access, no cost.
 - **If you want a full cleanup suite with rules and digests** and you accept cloud storage plus a subscription, pick Clean Email or Leave Me Alone. If you are switching from one of those two in particular, our [Clean Email alternative](/blog/clean-email-alternative) and [Leave Me Alone alternative](/blog/leave-me-alone-alternative) guides cover each move.
-- **If privacy is the whole point and you refuse to hand over standing access,** choose a browser-only, read-only tool like Email Unsubscriber and pay once.
+- **If privacy is the whole point and you refuse to hand over standing access,** choose a browser-only, read-only tool like Email Unsubscriber, which is free and funded by optional donations.
 - **If you are in the EU,** skip Unroll.me entirely; as of 2026 it still does not serve you, and a GDPR-aligned alternative is the only working option.
 
 For the same comparison widened past Unroll.me's replacements to every mainstream tool, our roundup of the [best unsubscribe apps](/blog/best-unsubscribe-app) ranks them by what each one is genuinely best for.

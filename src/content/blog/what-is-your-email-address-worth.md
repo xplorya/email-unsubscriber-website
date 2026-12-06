@@ -1,7 +1,7 @@
 ---
 title: "What is your email address actually worth?"
 date: "2026-06-14"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Your email address sells for a fraction of a cent in bulk yet earns marketers $36+ per dollar. What a subscriber is really worth, and how to lower yours."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety", "Your Inbox"]
@@ -91,7 +91,7 @@ Because losing you means losing every future dollar that address would earn them
 
 You have two moves: give out fewer real addresses, and remove yourself from the lists you are already on. [Masked email aliases](/blog/masked-email-aliases-explained) let you hand every store a different throwaway address that forwards to your real inbox, so a leak or a resale burns the alias instead of you. For the mail already arriving, unsubscribing does more than clear the inbox. It takes you off a real sender's list, and it stops feeding them the opens and clicks that keep your address priced as premium inventory.
 
-Doing that across years of accumulated senders by hand is slow, every unfamiliar footer link carries its own small risk, and not every unsubscribe tool is trustworthy: [some want more inbox access than the job needs](/blog/are-email-unsubscribe-apps-safe). [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. It requests read-only scopes, so it cannot send or delete mail. The scan runs on your device, so your email content never reaches our servers, and we never read, analyze, or monetize it. We charge a [one-off payment](/#pricing) instead, and the architecture that makes the alternative impossible is published on our [security page](/security). A "still emailing" filter flags the senders who ignore you, so you can [run it on your own inbox](https://app.email-unsubscriber.com) and see exactly who has been keeping you on the books.
+Doing that across years of accumulated senders by hand is slow, every unfamiliar footer link carries its own small risk, and not every unsubscribe tool is trustworthy: [some want more inbox access than the job needs](/blog/are-email-unsubscribe-apps-safe). [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. It requests read-only scopes, so it cannot send or delete mail. The scan runs on your device, so your email content never reaches our servers, and we never read, analyze, or monetize it. We are [free](/#pricing) and funded by optional donations instead, and the architecture that makes the alternative impossible is published on our [security page](/security). A "still emailing" filter flags the senders who ignore you, so you can [run it on your own inbox](https://app.email-unsubscriber.com) and see exactly who has been keeping you on the books.
 
 ## The takeaway
 

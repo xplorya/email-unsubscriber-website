@@ -1,6 +1,7 @@
 ---
 title: "Gemini Spark: what a 24/7 AI agent in your inbox actually does"
 date: "2026-07-05"
+updated: "2026-12-06"
 excerpt: "Google's Gemini Spark is a 24/7 AI agent that reads and acts on your Gmail. Here's what it actually does, and the trade-off of the access it needs."
 author: "Email Unsubscriber Team"
 categories: ["AI & I"]
@@ -108,6 +109,6 @@ That confirmation gate is the main safeguard, and it is worth understanding as e
 
 No. An agent is a heavy tool for what is often a simple problem. If the thing wearing you down is volume, years of newsletters and promos you no longer read, the fix is not an assistant that summarizes them faster or drafts around them. It is removing the senders, and that takes no AI and no standing access to your mail.
 
-That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does, and it does it the opposite way to an agent. It reads the standard `List-Unsubscribe` header that bulk senders attach to their mail, not the words inside your messages. The scan runs in your browser, we never read, analyze, or monetize your email content, and there is no model acting on your inbox on our end. You pay [once](/#pricing) and there is nothing to cancel. No agent sitting in your mailbox, no cloud VM reading your mail overnight, just a list of who to cut loose and a few clicks to do it.
+That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does, and it does it the opposite way to an agent. It reads the standard `List-Unsubscribe` header that bulk senders attach to their mail, not the words inside your messages. The scan runs in your browser, we never read, analyze, or monetize your email content, and there is no model acting on your inbox on our end. It is [free](/#pricing), funded by optional donations, and there is nothing to cancel. No agent sitting in your mailbox, no cloud VM reading your mail overnight, just a list of who to cut loose and a few clicks to do it.
 
 Gemini Spark is a genuine shift, from AI that talks about your inbox to AI that works inside it, and for some people that background help will be worth the access it needs. It is worth meeting it clear-eyed: an agent with read and action reach into your mail, running on Google's servers, gated by a confirmation prompt, still new enough to hand you four articles when you asked for five. Know what it touches before you hand it the keys.

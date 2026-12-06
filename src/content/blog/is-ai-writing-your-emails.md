@@ -1,6 +1,7 @@
 ---
 title: "Is AI writing the emails you get? Generative AI and your 2026 inbox"
 date: "2026-06-12"
+updated: "2026-12-06"
 excerpt: "AI now drafts the subject lines, body copy, and send times of the emails you get. What changed in 2026, and why unsubscribing is the counter-move."
 author: "Email Unsubscriber Team"
 categories: ["AI & I", "Your Inbox"]
@@ -122,6 +123,6 @@ Which is the quiet problem with AI on the sending side. It makes unwanted email 
 
 Unsubscribe from the senders you do not want, and ignore how good the writing got. AI changes the quality and the frequency of marketing mail, but it does not change the one decision that matters: whether you want this company in your inbox at all. Deleting or muting a message only hides it, and the next AI-drafted send still arrives on schedule. Unsubscribing takes you off the list, so no amount of machine polish reaches you again.
 
-The counter to AI-written email is not more AI. It is removing yourself from the list, which is a plain mechanical act. That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) was built for. It scans your Gmail or Outlook inbox in your browser, lists every subscription sender, and opts you out in a few clicks. It reads the standard List-Unsubscribe header, not your messages: we never read, analyze, or monetize your email content, and there is no AI reading your mail on our end, just a one-off payment and a cleaner inbox. You can see [what it costs](/#pricing) before you start.
+The counter to AI-written email is not more AI. It is removing yourself from the list, which is a plain mechanical act. That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) was built for. It scans your Gmail or Outlook inbox in your browser, lists every subscription sender, and opts you out in a few clicks. It reads the standard List-Unsubscribe header, not your messages: we never read, analyze, or monetize your email content, and there is no AI reading your mail on our end, just a free tool and a cleaner inbox. It is [free](/#pricing), funded by optional donations.
 
 The senders got smarter tools. Your best answer stayed simple. Decide who you want to hear from, and cut the rest loose in one sitting.

@@ -13,21 +13,21 @@ export const cleanEmail: CompetitorPage = {
   keyword: 'Clean Email alternative',
   metaTitle: 'Best Clean Email Alternative 2026: No Subscription',
   metaDescription:
-    'Clean Email bills monthly and keeps a standing key to your mailbox. Email Unsubscriber scans in your browser, read-only, for one payment. Start now.',
+    'Clean Email bills monthly and keeps a standing key to your mailbox. Email Unsubscriber scans in your browser, read-only, for free. Start now.',
   comparisonName: 'Clean Email',
   hero: {
     headline: 'The Clean Email alternative with no subscription and no standing access',
     subheadline:
-      'Email Unsubscriber is the Clean Email alternative that does the job in your browser, with read-only access and a single payment instead of a subscription.',
+      'Email Unsubscriber is the Clean Email alternative that does the job in your browser, with read-only access, for free instead of a subscription.',
     bullets: [
       'The scan runs in your browser and your mail content stays there.',
       'Read-only access that expires in 1hr without holding a standing key.',
-      `One payment for ${PRICE.accessDays}d of full access with no renewals or annual plans.`
+      'Free for everyone, with no renewals or annual plans.'
     ],
     cta: 'Start unsubscribing now'
   },
   verdict:
-    `Email Unsubscriber is the Clean Email alternative for a one-time cleanup. Clean Email processes your mail on its cloud, keeps access to run its rules, and charges a monthly or yearly subscription. Email Unsubscriber scans inside your browser with read-only access, keeps no refresh token, and charges once for ${PRICE.accessDays} days.`,
+    `Email Unsubscriber is the Clean Email alternative for a one-time cleanup. Clean Email processes your mail on its cloud, keeps access to run its rules, and charges a monthly or yearly subscription. Email Unsubscriber scans inside your browser with read-only access, keeps no refresh token, and is free.`,
   comparison: {
     heading: 'Email Unsubscriber vs Clean Email',
     intro:
@@ -37,7 +37,7 @@ export const cleanEmail: CompetitorPage = {
         label: 'Price',
         us: {
           status: 'yes',
-          text: `${PRICE.displayWithPeriod}, one payment. Nothing renews.`,
+          text: `${PRICE.display}, donations optional. Nothing renews.`,
           source: '/pricing'
         },
         them: {
@@ -161,13 +161,13 @@ export const cleanEmail: CompetitorPage = {
   fixes: {
     heading: 'How Email Unsubscriber fixes each of these',
     intro:
-      'We built the tool around the opposite trade: fewer features, no standing access, one payment. Each point below is a design decision you can inspect.',
+      'We built the tool around the opposite trade: fewer features, no standing access, no bill. Each point below is a design decision you can inspect.',
     items: [
       {
-        title: 'One payment instead of a subscription',
+        title: 'Free instead of a subscription',
         body:
-          `You pay once. Every feature is yours for ${PRICE.accessDays} days with no usage cap. There are no tiers and no per-mailbox pricing. When the ${PRICE.accessDays} days end, you are not charged again, because nothing was set up to charge you.`,
-        link: { label: 'See the price', href: '/pricing' }
+          'Every feature is free, with no usage cap, no tiers and no per-mailbox pricing. Nothing is set up to charge you. If the cleanup was worth it to you, the app offers a one-time donation, and that is optional.',
+        link: { label: 'See how it is funded', href: '/pricing' }
       },
       {
         title: 'Read-only access that expires on its own',
@@ -201,9 +201,9 @@ export const cleanEmail: CompetitorPage = {
         'It asks for less. Clean Email needs read-and-control access and keeps a standing connection to run its rules. Email Unsubscriber requests read-only access, runs the scan inside your browser, never sends your email content or access token to our servers, and uses no refresh token. The authentication service is open source and the app passed Google’s CASA Tier 2 security assessment.'
     },
     {
-      question: 'Can I try it before I pay?',
+      question: 'Do I have to pay for anything?',
       answer:
-        `Yes. You can connect a mailbox and run the scan before the payment step, and the homepage has a live preview that connects to nothing. A single payment then unlocks full access for ${PRICE.accessDays} days with no usage cap.`
+        'No. Connecting a mailbox, scanning and unsubscribing are all free, with no usage cap. The homepage also has a live preview that connects to nothing. Donations are optional and unlock nothing extra.'
     },
     {
       question: 'What do I lose by leaving Clean Email?',
@@ -219,12 +219,12 @@ export const cleanEmail: CompetitorPage = {
   closing: {
     headline: 'The Clean Email alternative for people who want the cleanup, not the platform',
     body:
-      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. One payment, with nothing that renews or keeps running on your mailbox.',
+      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. Free, with nothing that renews or keeps running on your mailbox.',
     cta: 'Start unsubscribing now'
   },
   blogSlug: 'clean-email-alternative',
   card: {
     summary:
-      'A full mailbox suite on a monthly subscription with standing read-write access. Compare it with a one-job, one-payment scan that runs in your browser.'
+      'A full mailbox suite on a monthly subscription with standing read-write access. Compare it with a free, one-job scan that runs in your browser.'
   }
 }

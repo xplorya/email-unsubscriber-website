@@ -1,6 +1,7 @@
 ---
 title: "One-off payments as a business model"
 date: "2026-04-17"
+updated: "2026-12-06"
 excerpt: "Are one-off payments just a subscription in disguise? No — and the difference is what each model forces you to measure, and therefore what user data you end up keeping."
 author: "Email Unsubscriber Team"
 categories: ["Behind the Scenes"]
@@ -117,24 +118,26 @@ A one-off model removes that pull. Whether the product stays well-maintained and
 
 ## Our position
 
-Email Unsubscriber is a one-off purchase: **€2.99 / $3.49**. One transaction, no auto-renew, no card on file pulling money next month.
+**Update, December 2026:** Email Unsubscriber has since become free for everyone, funded by optional one-time donations. Every feature is available without a payment, and a donation unlocks nothing extra. The reasoning in this post describes the one-off model we ran before that change.
 
-What that buys you:
+Under that model, Email Unsubscriber was a one-off purchase. One transaction, no auto-renew, no card on file pulling money next month.
+
+What that bought you:
 
 - Full, unlimited use of the product for a 30-day window.
 - Support via email during that window.
 - A product that runs the scan in your browser and never sends your email content to our servers.
 
-What it doesn't include — and never will:
+What it didn't include:
 
 - A login screen that phones home to check your subscription status.
 - Behavioural logs collected for "improving personalisation."
 - Cohort tracking for churn prevention. There is no churn.
 - A roadmap engineered to manufacture reasons for you to keep paying.
 
-This isn't a "lifetime licence," and we're not pretending it is. It's a one-shot purchase for the bursty kind of work — clear out your inbox, get on with your life. When the inbox fills up again in six months, you can buy another one. Or not. Either way, no recurring charge runs in the background, and no behavioural file on you sits in a database somewhere waiting to be useful.
+It wasn't a "lifetime licence," and we didn't pretend it was. It was a one-shot purchase for the bursty kind of work: clear out your inbox, get on with your life. When the inbox filled up again in six months, you could buy another one. Or not. Either way, no recurring charge ran in the background, and no behavioural file on you sat in a database somewhere waiting to be useful.
 
-That is the trade we think is right for a tool shaped like this. It isn't right for every product. But when people ask whether a one-time payment is "really a subscription in disguise" — no. The incentives are different, the architecture is different because of it, and the data we never collect doesn't exist on our servers, because we never built the table it would have lived in.
+That was the trade we thought right for a tool shaped like this at the time. It isn't right for every product. But when people ask whether a one-time payment is "really a subscription in disguise" — no. The incentives are different, the architecture is different because of it, and the data we never collect doesn't exist on our servers, because we never built the table it would have lived in.
 
 ## Further reading
 

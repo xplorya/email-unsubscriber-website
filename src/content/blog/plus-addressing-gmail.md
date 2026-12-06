@@ -1,7 +1,7 @@
 ---
 title: "Plus addressing in Gmail: the free trick to catch who leaks your email"
 date: "2026-06-23"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Add +anytag to your Gmail address and every variant still reaches your inbox. Give each signup a unique tag to see which company leaked or sold your email."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -139,6 +139,6 @@ Start with plus addressing because it is free and instant. Reach for a forwardin
 
 Finding the leaker is step one; getting off the list is step two, and plus addressing does not do the second part. The tag tells you a company sold or lost your address. It does nothing to stop that company, or the dozen it sold you to, from mailing you tomorrow. For that you have to unsubscribe for real, from every sender already sitting in your inbox before you ever started tagging.
 
-Doing that by hand across years of accumulated senders is slow, and some footer links carry their own risk. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. There is one payment and [nothing to cancel](/#pricing) afterward. If your inbox is already buried, start by [mass-unsubscribing from the senders flooding you now](/blog/mass-unsubscribe-gmail), then let plus tags flag any new leaker that shows up.
+Doing that by hand across years of accumulated senders is slow, and some footer links carry their own risk. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out wherever the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel afterward. If your inbox is already buried, start by [mass-unsubscribing from the senders flooding you now](/blog/mass-unsubscribe-gmail), then let plus tags flag any new leaker that shows up.
 
 Use the two together and your inbox stays quiet for two reasons at once: you can see exactly who betrays your address, and the senders already on your list have been told to stop. A plus tag is the alarm. Unsubscribing is what actually turns the noise off.

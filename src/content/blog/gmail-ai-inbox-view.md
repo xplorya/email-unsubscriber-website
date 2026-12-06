@@ -1,6 +1,7 @@
 ---
 title: "Gmail's AI Inbox: your email as a briefing, not a list"
 date: "2026-07-06"
+updated: "2026-12-06"
 excerpt: "Gmail's AI Inbox turns your email into a briefing of to-dos and topics instead of a message list. What it surfaces, what it hides, and how to switch it off."
 author: "Email Unsubscriber Team"
 categories: ["AI & I"]
@@ -127,4 +128,4 @@ No. The AI Inbox rearranges and summarizes the mail you already get. It does not
 
 The only thing that shrinks it is cutting the senders, and that is a separate job from anything the AI Inbox does. It is also where this whole shift is heading next: an assistant that acts on your mail rather than just describing it, which we cover in [what a 24/7 AI agent in your inbox actually does](/blog/gemini-spark-agentic-inbox).
 
-[Email Unsubscriber](https://app.email-unsubscriber.com) takes the other route. It has no AI in it and does not read the words in your mail. It reads the standard `List-Unsubscribe` header that bulk senders attach to their messages, the scan runs in your browser, and it lists every subscription sender so you can opt out in a few clicks. We never read, analyze, or monetize your email content. You [pay once](/#pricing) with nothing to cancel. A briefing makes a noisy inbox easier to skim. Removing the senders makes it quieter for good.
+[Email Unsubscriber](https://app.email-unsubscriber.com) takes the other route. It has no AI in it and does not read the words in your mail. It reads the standard `List-Unsubscribe` header that bulk senders attach to their messages, the scan runs in your browser, and it lists every subscription sender so you can opt out in a few clicks. We never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel. A briefing makes a noisy inbox easier to skim. Removing the senders makes it quieter for good.

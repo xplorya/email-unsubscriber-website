@@ -1,7 +1,7 @@
 ---
 title: "How data brokers get your email (and how to opt out)"
 date: "2026-06-26"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Data brokers rarely get your email from public records. They collect it from signups, loyalty cards, and list sales, then merge it into a profile they sell."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -137,7 +137,7 @@ Cut the supply, because deletion is a treadmill and prevention is not. Every rea
 
 First, stop handing every site your primary address. [Masked email aliases](/blog/masked-email-aliases-explained) give each store a throwaway forwarding address, so the next leak or list sale burns the alias instead of your real inbox, and you learn exactly who leaked it. If you want to pick one, we [compare the main alias services](/blog/email-alias-services-compared) side by side. Second, get off the marketing lists you are already on. Every legitimate sender you remove is one less company registering your opens and keeping your address priced as live, resellable inventory.
 
-Doing that across years of accumulated senders by hand is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is a [one-off payment](/#pricing) with nothing to cancel. You can [run it on your own inbox](https://app.email-unsubscriber.com) and clear the backlog in one sitting.
+Doing that across years of accumulated senders by hand is slow, and not every unsubscribe tool deserves the inbox access it asks for. [Email Unsubscriber](/) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel. You can [run it on your own inbox](https://app.email-unsubscriber.com) and clear the backlog in one sitting.
 
 ## The takeaway
 

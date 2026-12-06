@@ -1,6 +1,7 @@
 ---
 title: "Unsubscribe laws by country: your email rights by region"
 date: "2026-06-05"
+updated: "2026-12-06"
 excerpt: "Your unsubscribe rights split into two models: opt-out in the US under CAN-SPAM, opt-in across the EU, UK, Canada, and Australia. Here is the map."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -144,6 +145,6 @@ Enforcement reach is the catch. A regulator acts most easily against a sender wi
 
 Knowing your rights is one thing. Proving a sender broke them across dozens of lists is the tedious part. You unsubscribe from thirty senders in an afternoon, and two weeks later you cannot recall who honored it and who kept mailing, which is the exact record a complaint to the FTC, a DPA, the ICO, the CRTC, or ACMA rests on.
 
-That record is what the [Email Unsubscriber app](https://app.email-unsubscriber.com/) keeps. It scans your inbox in your browser, so your email content never reaches our servers, dispatches one-click unsubscribes, logs every action with its date in an audit history, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. The senders who ignored your request stop being invisible, which is the timeline you paste into a complaint. It is a [one-off payment](/#pricing), with nothing to cancel.
+That record is what the [Email Unsubscriber app](https://app.email-unsubscriber.com/) keeps. It scans your inbox in your browser, so your email content never reaches our servers, dispatches one-click unsubscribes, logs every action with its date in an audit history, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. The senders who ignored your request stop being invisible, which is the timeline you paste into a complaint. It is [free](/#pricing), funded by optional donations, with nothing to cancel.
 
 No jurisdiction requires you to track violations yourself. It just helps to have the dates ready when you decide to act.

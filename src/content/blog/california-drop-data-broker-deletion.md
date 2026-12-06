@@ -1,6 +1,7 @@
 ---
 title: "California's DROP is live: delete yourself from data brokers in one request"
 date: "2026-07-05"
+updated: "2026-12-06"
 excerpt: "California's DROP platform is live: one verified request tells every registered data broker to delete your data. Brokers must process it by August 1, 2026."
 author: "Email Unsubscriber Team"
 categories: ["News"]
@@ -108,4 +109,4 @@ DROP pulls your data out of the broker resale market. It does not stop the sende
 
 Two habits close the rest of the gap. First, switch on [Global Privacy Control](/blog/global-privacy-control), a browser signal that tells sites not to sell or share your data, which California and about a dozen other states legally require businesses to honor. Second, clear the marketing lists you are already on, because every sender you remove is one less company keeping your address priced as live inventory.
 
-Doing that across years of senders by hand is the tedious part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is a [one-off payment](/#pricing) with nothing to cancel. DROP handles the brokers; this handles the inbox.
+Doing that across years of senders by hand is the tedious part. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every subscription sender, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel. DROP handles the brokers; this handles the inbox.

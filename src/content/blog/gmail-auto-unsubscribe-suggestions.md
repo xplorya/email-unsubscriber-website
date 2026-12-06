@@ -1,6 +1,7 @@
 ---
 title: "Gmail's unsubscribe suggestions: how they work"
 date: "2026-07-01"
+updated: "2026-12-06"
 excerpt: "Gmail flags senders you've stopped opening and suggests you unsubscribe. Here's how it decides, what clicking does, whether it's safe, and its limits."
 author: "Email Unsubscriber Team"
 categories: ["Behind the Scenes"]
@@ -123,7 +124,7 @@ For every sender the prompt skips, you unsubscribe by hand or in a batch. The su
 
 The manual route is to work the Manage subscriptions list one sender at a time, or open each newsletter and use its link, which the [Gmail mass-unsubscribe guide](/blog/mass-unsubscribe-gmail) walks through. The faster route for a large backlog is a tool that reviews every subscription sender in one pass instead of waiting for Gmail to notice each one.
 
-That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does. It reads the same `List-Unsubscribe` header Gmail's suggestion relies on, lists every subscription sender at once, fires genuine one-click opt-outs where senders support them, and flags the ones who keep mailing after you leave. The scan runs in your browser, so your email content never reaches our servers, the access is read-only, and the session expires in about an hour with no persistent token. It works on Gmail and personal Outlook, for a [one-off payment](/#pricing) with nothing to cancel.
+That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does. It reads the same `List-Unsubscribe` header Gmail's suggestion relies on, lists every subscription sender at once, fires genuine one-click opt-outs where senders support them, and flags the ones who keep mailing after you leave. The scan runs in your browser, so your email content never reaches our servers, the access is read-only, and the session expires in about an hour with no persistent token. It works on Gmail and personal Outlook, for [free](/#pricing), funded by optional donations, with nothing to cancel.
 
 ## The takeaway
 

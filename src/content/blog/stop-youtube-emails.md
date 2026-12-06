@@ -1,7 +1,7 @@
 ---
 title: "How to stop YouTube notification emails"
 date: "2026-07-03"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Turn off YouTube email notifications at the source. Open Settings, Notifications on youtube.com and switch off the Email notifications Permission toggle."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -141,7 +141,7 @@ If a specific YouTube address keeps mailing you past all of that, treat it like 
 
 YouTube is one sender among dozens. Fixing its settings quiets a loud voice, and then the retailer newsletters, the abandoned-cart nudges, and the app updates you forgot you agreed to are still there. That refill is the pattern behind [why your inbox has more newsletters than it used to](/blog/why-your-inbox-has-more-newsletters): you clear the inbox, and it fills back up from senders you never audited in one place. YouTube's toggles only stop YouTube, so for the strangers and stragglers our full guide to [stopping spam emails in Gmail and Outlook](/blog/how-to-stop-spam-emails) walks through marking as spam, blocking, filtering, and aliases as well.
 
-Settings pages like YouTube's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. Rather than clearing them one sender at a time, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every subscription at once. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or personal Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and you pay [once](/#pricing) rather than monthly. YouTube's own toggles are still the right fix for YouTube; the app is for everything without a settings page.
+Settings pages like YouTube's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. Rather than clearing them one sender at a time, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every subscription at once. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or personal Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and it is [free](/#pricing), funded by optional donations rather than a monthly fee. YouTube's own toggles are still the right fix for YouTube; the app is for everything without a settings page.
 
 ## The takeaway
 

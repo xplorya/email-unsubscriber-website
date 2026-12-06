@@ -1,6 +1,7 @@
 ---
 title: "From inbox to DMs: how RCS and messaging are changing marketing"
 date: "2026-06-23"
+updated: "2026-12-06"
 excerpt: "Brands now text, WhatsApp, and RCS-message you, not just email you. Here is what the shift to messaging marketing means, and how to keep control."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -122,7 +123,7 @@ The expected outcome is a phone that pings less and an inbox quiet enough to hea
 
 Email stays the easiest marketing channel to clear in one pass, because the opt-out is standardized. Every bulk sender has to expose a one-click unsubscribe, so instead of hunting through settings across three apps, you can act on a whole inbox at once.
 
-That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does. It scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends a real one-click unsubscribe where the sender supports it. Your email content never reaches a server, because we never read, analyze, or monetize it. You [pay once](/#pricing), clear the backlog, and run a quick pass whenever it fills up again. It will not touch your texts or your WhatsApp chats. For the channel that still holds the most marketing, it turns a two-hour chore into a single sitting.
+That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does. It scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends a real one-click unsubscribe where the sender supports it. Your email content never reaches a server, because we never read, analyze, or monetize it. It is [free](/#pricing): clear the backlog, and run a quick pass whenever it fills up again. It will not touch your texts or your WhatsApp chats. For the channel that still holds the most marketing, it turns a two-hour chore into a single sitting.
 
 ## The takeaway
 

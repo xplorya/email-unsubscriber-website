@@ -13,31 +13,31 @@ export const cleanfox: CompetitorPage = {
   keyword: 'Cleanfox alternative',
   metaTitle: 'Best Cleanfox Alternative 2026: No Data Selling',
   metaDescription:
-    'Cleanfox is free because a market-research firm sells statistics built from your receipts. Email Unsubscriber never reads your mail. Pay once. Start now.',
+    'Cleanfox is free because a market-research firm sells statistics built from your receipts. Email Unsubscriber is free too and never reads your mail. Start now.',
   comparisonName: 'Cleanfox',
   hero: {
     headline: 'The Cleanfox alternative that never sees your receipts',
     subheadline:
-      'Email Unsubscriber is the Cleanfox alternative that keeps your email content in your browser, asks for read-only access, and charges once instead of trading on your inbox.',
+      'Email Unsubscriber is the Cleanfox alternative that keeps your email content in your browser, asks for read-only access, and is free without trading on your inbox.',
     bullets: [
       'Your email content never leaves your browser. There is no data panel, because there is no data.',
       'Read-only access that ends with your session, with no standing connection or background trash rule.',
-      `One payment, ${PRICE.accessDays} days of full access. You pay with money, not with your inbox.`
+      'Free for everyone, funded by optional donations. Your inbox is never the price.'
     ],
     cta: 'Start unsubscribing now'
   },
   verdict:
-    `Email Unsubscriber is the Cleanfox alternative for people who would rather pay once than pay with their inbox. Cleanfox is a free app funded by anonymized e-receipt statistics its parent company sells. Email Unsubscriber scans inside your browser with read-only access, never receives your email content, keeps no refresh token, and charges one payment for ${PRICE.accessDays} days.`,
+    'Email Unsubscriber is the Cleanfox alternative for people who want a free tool that does not trade on their inbox. Cleanfox is a free app funded by anonymized e-receipt statistics its parent company sells. Email Unsubscriber is free too, funded by optional donations. It scans inside your browser with read-only access, never receives your email content, and keeps no refresh token.',
   comparison: {
     heading: 'Email Unsubscriber vs Cleanfox',
     intro:
-      'Cleanfox is open about its business model. The comparison below is between two ways of paying for the same job, and both are documented on each company’s own pages.',
+      'Cleanfox is open about its business model. The comparison below is between two ways of funding the same free job, and both are documented on each company’s own pages.',
     rows: [
       {
         label: 'How the tool is funded',
         us: {
           status: 'yes',
-          text: `${PRICE.displayWithPeriod}, one payment. No data monetization.`,
+          text: `${PRICE.display}, funded by optional donations. No data monetization.`,
           source: '/pricing'
         },
         them: {
@@ -133,7 +133,7 @@ export const cleanfox: CompetitorPage = {
   pitfalls: {
     heading: 'Why people look for a Cleanfox alternative',
     intro:
-      'The reason is almost always the business model. Cleanfox describes it plainly on its own FAQ page, and plenty of people read that page and go looking for a tool that charges money instead.',
+      'The reason is almost always the business model. Cleanfox describes it plainly on its own FAQ page, and plenty of people read that page and go looking for a tool that is not funded by their inbox.',
     items: [
       {
         title: 'Free, because your receipts are the product',
@@ -157,7 +157,7 @@ export const cleanfox: CompetitorPage = {
   fixes: {
     heading: 'How Email Unsubscriber fixes each of these',
     intro:
-      'We charge money so that your mail is never the product. Each point below is a property of the system you can inspect.',
+      'We fund the tool with optional donations so that your mail is never the product. Each point below is a property of the system you can inspect.',
     items: [
       {
         title: 'Your email content never reaches us',
@@ -172,10 +172,10 @@ export const cleanfox: CompetitorPage = {
         link: { label: 'How access works', href: '/privacy#how-it-works' }
       },
       {
-        title: 'One payment instead of a data trade',
+        title: 'Funded by donations instead of a data trade',
         body:
-          `You pay once for ${PRICE.accessDays} days of full access. There is no free tier funded by your inbox, and there are no tiers and nothing to cancel. The business runs on that payment and on nothing else you own.`,
-        link: { label: 'See the price', href: '/pricing' }
+          'Every feature is free for everyone, with no usage cap and nothing to cancel. The app asks once, after you have unsubscribed from 10 senders, whether you would like to donate, and a donation unlocks nothing extra. The scan runs in your browser, so we never receive your mail to sell.',
+        link: { label: 'See how it is funded', href: '/pricing' }
       },
       {
         title: 'Real unsubscribes, with a log and a violation flag',
@@ -197,9 +197,9 @@ export const cleanfox: CompetitorPage = {
         'It sees less. Cleanfox reads the content of your order confirmations on its servers to build statistics. Email Unsubscriber requests read-only access, runs the scan inside your browser, never sends your email content or access token to our servers, and uses no refresh token. The authentication service is open source and the app passed Google’s CASA Tier 2 security assessment.'
     },
     {
-      question: 'Is there a free trial?',
+      question: 'Is Email Unsubscriber free like Cleanfox?',
       answer:
-        `You can connect a mailbox and run the scan before the payment step, and the homepage has a live preview that connects to nothing. A single payment then unlocks full access for ${PRICE.accessDays} days. We do not offer a free tier, because a free tier that holds your inbox has to pay for itself somehow.`
+        'Yes. Every feature is free, with no trial period and no usage cap. The difference is the funding: Cleanfox is paid for by statistics built from your receipts, while Email Unsubscriber is paid for by optional donations and never receives your email content.'
     },
     {
       question: 'Does Cleanfox sell my personal data?',
@@ -213,14 +213,14 @@ export const cleanfox: CompetitorPage = {
     }
   ],
   closing: {
-    headline: 'The Cleanfox alternative that charges money instead of reading your mail',
+    headline: 'The free Cleanfox alternative that never reads your mail',
     body:
-      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. One payment, with no statistics panel or background rule left on your inbox.',
+      'Connect a personal Gmail or Microsoft account, run one scan in your browser, and clear the senders you never wanted. Free, with no statistics panel or background rule left on your inbox.',
     cta: 'Start unsubscribing now'
   },
   blogSlug: 'cleanfox-alternative',
   card: {
     summary:
-      'Free, funded by market-research statistics built from the receipts in your inbox. Compare it with a read-only scan that never sees your mail and charges once.'
+      'Free, funded by market-research statistics built from the receipts in your inbox. Compare it with a free, read-only scan that never sees your mail.'
   }
 }

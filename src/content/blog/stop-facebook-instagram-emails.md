@@ -1,6 +1,7 @@
 ---
 title: "How to stop Facebook and Instagram notification emails"
 date: "2026-06-29"
+updated: "2026-12-06"
 excerpt: "Facebook and Instagram are both Meta apps with the same off switch. Here's how to turn off their email notifications in each, step by step."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -128,7 +129,7 @@ If ordinary activity or promotional emails are still landing after a day, one of
 
 If Facebook and Instagram are two senders in a pile of two hundred, fixing them at the source barely dents the backlog. The in-app toggles are the right move for Meta specifically, because they stop the mail before it is ever sent. But they do nothing about the years of newsletters, retailers, and apps also crowding your inbox, and each of those has its own unsubscribe buried somewhere different. Some need a plain unsubscribe, some a spam report, some a block or a filter, and our guide to [stopping spam emails in Gmail and Outlook](/blog/how-to-stop-spam-emails) sorts which tool fits which sender.
 
-That is the job [Email Unsubscriber](/) was built for. It scans your Gmail or personal Outlook inbox in your own browser, so your email content never reaches our servers, and lists every subscription sender in one place, Meta and everyone else. It sends real unsubscribe requests where senders support the one-click standard, flags the ones who keep mailing after you opt out, and costs a single [one-off payment](/#pricing) rather than a monthly fee. The access is read-only with no lingering tokens, which you can verify on our [security page](/security). When you want the whole inbox reviewed at once instead of one app at a time, you can [run a scan](https://app.email-unsubscriber.com) and see every sender before you touch a thing. For a Gmail-specific walkthrough of the broader cleanup, see our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail).
+That is the job [Email Unsubscriber](/) was built for. It scans your Gmail or personal Outlook inbox in your own browser, so your email content never reaches our servers, and lists every subscription sender in one place, Meta and everyone else. It sends real unsubscribe requests where senders support the one-click standard, flags the ones who keep mailing after you opt out, and it is [free](/#pricing), funded by optional donations rather than a monthly fee. The access is read-only with no lingering tokens, which you can verify on our [security page](/security). When you want the whole inbox reviewed at once instead of one app at a time, you can [run a scan](https://app.email-unsubscriber.com) and see every sender before you touch a thing. For a Gmail-specific walkthrough of the broader cleanup, see our guide to [mass unsubscribing in Gmail](/blog/mass-unsubscribe-gmail).
 
 ## The takeaway
 

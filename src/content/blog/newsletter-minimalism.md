@@ -1,6 +1,7 @@
 ---
 title: "Newsletter minimalism 101: the 5-newsletter rule"
 date: "2026-07-02"
+updated: "2026-12-06"
 excerpt: "Newsletter minimalism keeps a tiny, deliberate set of newsletters and routes the rest away. Here is the 5-newsletter rule and how to decide what earns a slot."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -125,4 +126,4 @@ Keep it lean by defending the cap, because the inflow never stops. New subscript
 
 Newsletter minimalism is a curation habit: keep the few newsletters you would miss, route the maybes to a read-later app or RSS reader, and unsubscribe from the rest. The five-newsletter rule is just a ceiling that forces the choice. You are not aiming for an empty inbox. You are aiming for an inbox where everything that arrives is worth opening.
 
-The culling is the part that takes an afternoon the first time. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. You [pay once](/#pricing), clear the senders that never earned a slot, then let the cap and a quick quarterly pass keep the shelf down to the five that did.
+The culling is the part that takes an afternoon the first time. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. It is [free](/#pricing): clear the senders that never earned a slot, then let the cap and a quick quarterly pass keep the shelf down to the five that did.

@@ -1,6 +1,7 @@
 ---
 title: "Exactly what we can and can't see when you connect your inbox"
 date: "2026-07-07"
+updated: "2026-12-06"
 excerpt: "A plain, itemized list of what our unsubscribe app can and can't see when you connect Gmail or Outlook: read-only headers, in your browser, nothing stored."
 author: "Email Unsubscriber Team"
 categories: ["Behind the Scenes"]
@@ -121,4 +122,4 @@ You never have to wait for the clock, though. Google lists every app you have co
 
 Because a list is checkable and a promise is not. Every claim on this page maps to something you can verify without taking our word for it: the scope on your consent screen, the provider's public scope documentation, the network tab in your browser during a scan, and the connected-apps page where you can cut access off. Trust that rests on those is trust you can confirm. Trust that rests on a paragraph in a privacy policy is trust you have to assume.
 
-If you want the broader version of this reasoning, the question of how to vet any unsubscribe app, ours included, gets a full checklist in [are email unsubscribe apps safe](/blog/are-email-unsubscribe-apps-safe), and the independent CASA Tier 2 review of our code sits on our [security page](/security). When you are ready to see the list in action, [connect your inbox](https://app.email-unsubscriber.com), watch the scan build your sender list in the browser, and remove access the moment you are done. That is the whole deal: read-only, on your device, gone in an hour, and [paid for once](/#pricing) so there is nothing about your mail we have any reason to keep.
+If you want the broader version of this reasoning, the question of how to vet any unsubscribe app, ours included, gets a full checklist in [are email unsubscribe apps safe](/blog/are-email-unsubscribe-apps-safe), and the independent CASA Tier 2 review of our code sits on our [security page](/security). When you are ready to see the list in action, [connect your inbox](https://app.email-unsubscriber.com), watch the scan build your sender list in the browser, and remove access the moment you are done. That is the whole deal: read-only, on your device, gone in an hour, and [free](/#pricing), funded by optional donations, so there is nothing about your mail we have any reason to keep.

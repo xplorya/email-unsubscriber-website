@@ -2,7 +2,6 @@
   import { onMount, onDestroy } from 'svelte'
   import { browser } from '$app/environment'
   import { page } from '$app/state'
-  import { PRICE } from '$lib/utilities/constants'
   import { buildAppUrl } from '$lib/utilities/app-url'
   import { captureEvent } from '$lib/utilities/posthog'
   import { loadGsap, prefersReducedMotion } from '$lib/utilities/gsap-utils'
@@ -29,14 +28,14 @@
   let {
     headline,
     subtitle = 'Break the chains of your mailbox once and for all.',
-    description = 'Scan your inbox, find every subscription, and unsubscribe in few clicks. Achieve a clean inbox without ongoing fees or data harvesting.',
+    description = 'Scan your inbox, find every subscription, and unsubscribe in a few clicks. Achieve a clean inbox for free, without data harvesting.',
     bullets,
     ctaLabel = 'Unchain Your Inbox Now',
     ctaHref,
     ctaLocation = 'hero',
     secondaryLabel,
     secondaryHref,
-    note = `No monthly or annual plans. A one-off payment grants you ${PRICE.accessDays}d of unlimited access.`
+    note = 'Free for everyone. No paywall, no plans, no limits.'
   }: Props = $props()
 
   // Forward incoming UTM params through the homepage -> app hop (SSR-safe:

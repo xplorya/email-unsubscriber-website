@@ -23,26 +23,18 @@ export const API_URL = ((): string => {
   return env?.DEV ? 'http://localhost:3020' : 'https://api.email-unsubscriber.com/api'
 })()
 
-const PRICE_AMOUNT = '2.99'
-const PRICE_SYMBOL = '€'
-const PRICE_CURRENCY = 'EUR'
-const ACCESS_DAYS = 30
-
 /**
- * Placeholder price — the only place the number lives. Every surface (pricing
- * card, comparison table, JSON-LD offers, /pricing.md) reads from here.
+ * The product is free (since December 2026), funded by optional donations in
+ * the app. This is still the only place the price lives: every surface
+ * (pricing card, comparison table, JSON-LD offers, /pricing.md) reads from here.
  */
 export const PRICE = {
   /** Machine-readable amount for schema.org `Offer.price` */
-  amount: PRICE_AMOUNT,
+  amount: '0',
   /** ISO 4217 code for schema.org `Offer.priceCurrency` */
-  currency: PRICE_CURRENCY,
-  symbol: PRICE_SYMBOL,
-  display: `${PRICE_SYMBOL}${PRICE_AMOUNT}`,
-  accessDays: ACCESS_DAYS,
-  /** ISO 8601 duration for schema.org `Offer.eligibleDuration` */
-  accessDuration: `P${ACCESS_DAYS}D`,
-  displayWithPeriod: `${PRICE_SYMBOL}${PRICE_AMOUNT} / ${ACCESS_DAYS} days`
+  currency: 'EUR',
+  display: 'Free',
+  displayWithPeriod: 'Free'
 } as const
 
 export const SOCIAL_LINKS = {

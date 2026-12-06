@@ -87,7 +87,7 @@
     { label: 'GDPR Compliant', icon: icons.gdprBadge },
     { label: 'No Data Selling', icon: icons.noDataSellingIcon },
     { label: 'Browser-Only Processing', icon: icons.monitor },
-    { label: 'One-Off Payments', icon: icons.creditCard },
+    { label: 'Free, No Paywall', icon: icons.gift },
     { label: 'CCPA Compliant', icon: icons.shieldCheck }
   ] as const
 
@@ -175,7 +175,7 @@
     },
     {
       quote:
-        'What sold me was that the scanning happens in my browser. No inbox access parked on someone else’s server. Paid once, done.',
+        'What sold me was that the scanning happens in my browser. No inbox access parked on someone else’s server. And it was free.',
       name: 'Placeholder Name',
       role: 'Privacy-minded user'
     },

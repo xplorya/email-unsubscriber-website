@@ -14,8 +14,8 @@ const STATIC_LASTMOD: Record<string, string> = {
   '/terms': '2026-05-01',
   '/security': '2026-05-01',
   '/blog': '2026-05-07',
-  '/pricing': '2026-08-05',
-  '/pricing.md': '2026-08-05',
+  '/pricing': '2026-12-06',
+  '/pricing.md': '2026-12-06',
   '/alternatives': ALTERNATIVES_LASTMOD
 }
 

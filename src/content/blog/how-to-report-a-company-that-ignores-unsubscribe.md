@@ -1,7 +1,7 @@
 ---
 title: "How to report a company that keeps ignoring your unsubscribe"
 date: "2026-05-28"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Still emailing you past day 10? Pull the full headers, log the dates, and file with the FTC, your EU DPA, or the UK ICO. Here is the step-by-step."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -134,4 +134,4 @@ Documented timestamps are the difference between a complaint a regulator can act
 
 Tracking who honored the opt-out and who blew past it is the tedious part of this whole process. You unsubscribe from dozens of lists in one sitting, and two weeks later you cannot recall which sender is now in violation and which quietly complied.
 
-That record-keeping is what the [Email Unsubscriber app](https://app.email-unsubscriber.com/) is built to keep. It scans your inbox in your browser, so your email content never reaches our servers, dispatches one-click unsubscribes, logs every action with its date in an audit history, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. The senders who ignore the 10-day rule stop being invisible, which is the timeline you paste into the complaint form. It is a [one-off payment](/#pricing), with nothing to cancel.
+That record-keeping is what the [Email Unsubscriber app](https://app.email-unsubscriber.com/) is built to keep. It scans your inbox in your browser, so your email content never reaches our servers, dispatches one-click unsubscribes, logs every action with its date in an audit history, and flags any sender still mailing you after you opted out with a "Still Emailing" marker. The senders who ignore the 10-day rule stop being invisible, which is the timeline you paste into the complaint form. It is [free](/#pricing), funded by optional donations, with nothing to cancel.

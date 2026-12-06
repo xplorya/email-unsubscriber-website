@@ -1,7 +1,7 @@
 ---
 title: "Burner email addresses: when a throwaway inbox makes sense"
 date: "2026-06-21"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "A burner email is a throwaway address you use once and abandon. When a disposable inbox actually helps, the tools that make one, and where it breaks."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -129,4 +129,4 @@ Bottom line: reach for plus-addressing when you just want to label where mail ca
 
 A burner is forward-looking. It guards the next signup and does nothing about the senders already sitting in your real inbox. If you have been handing out your real address for years, those newsletters, promos, and abandoned-cart reminders keep arriving, and no throwaway address reaches back in time to stop them. The [FTC's own advice for getting less spam](https://consumer.ftc.gov/how-get-less-spam-your-email) splits the same way: guard where you share your address going forward, and separately opt out of, block, or report the mail already reaching you.
 
-That backlog needs a different tool. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender still mailing you, and opts you out for real. The scan runs on your device, we never read, analyze, or monetize your email content, and there is nothing to cancel afterwards because it is a [one-off payment](/#pricing). Clear the senders you already have, then let burners and aliases keep the new ones out. The two jobs are separate, and doing both is what keeps an inbox quiet for good.
+That backlog needs a different tool. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender still mailing you, and opts you out for real. The scan runs on your device, we never read, analyze, or monetize your email content, and there is nothing to cancel afterwards because it is [free](/#pricing), funded by optional donations. Clear the senders you already have, then let burners and aliases keep the new ones out. The two jobs are separate, and doing both is what keeps an inbox quiet for good.

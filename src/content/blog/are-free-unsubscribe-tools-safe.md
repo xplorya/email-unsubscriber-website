@@ -1,7 +1,8 @@
 ---
 title: "Free vs paid unsubscribe tools: what 'free' costs you"
 date: "2026-06-01"
-excerpt: "A free unsubscribe tool still has to make money somewhere. Here's how the free, freemium, subscription, and one-off models each treat your inbox."
+updated: "2026-12-06"
+excerpt: "A free unsubscribe tool still has to make money somewhere. Here's how the free, freemium, subscription, and donation-funded models each treat your inbox."
 author: "Email Unsubscriber Team"
 categories: ["Tools", "Privacy & Safety"]
 tags: ["free-tools", "privacy", "business-model", "unroll-me", "cleanfox", "data-selling"]
@@ -79,10 +80,10 @@ Inbox tools run on five business models, and each one points the company at your
 | Free, data-monetized | Sells aggregated purchase and inbox data | Unroll.me (historically), Cleanfox | Read your mail and extract commercial data worth reselling |
 | Freemium | Free tier, then upsell to a paid plan | Leave Me Alone (10 free unsubscribes) | Store your mail to power the paid features it wants you to buy |
 | Subscription | Recurring monthly or yearly fee | Clean Email, Leave Me Alone | Keep you subscribed and retain mailbox access to justify renewal |
-| One-off payment | A single charge, nothing renews | Email Unsubscriber | Finish the job, with no revenue reason to retain anything |
+| Free, donation-funded | Optional one-time donations that unlock nothing | Email Unsubscriber | Finish the job, with no revenue reason to read or retain anything |
 | Built into your provider | Bundled into the account you already have | Gmail Manage subscriptions | Nothing new, governed by the provider's existing data policy |
 
-Data-monetized is the model that turns your mailbox into inventory. The other four have weaker reasons, or none, to keep reading your mail after the job is done, which is what makes them lower risk. Price is a rough proxy for that incentive, and the two free rows sit at opposite extremes: one funds itself with your data, the other is bundled into an account you already trust.
+Data-monetized is the model that turns your mailbox into inventory. The other four have weaker reasons, or none, to keep reading your mail after the job is done, which is what makes them lower risk. Price is a rough proxy for that incentive, and the free rows show its limits: one funds itself with your data, one is bundled into an account you already trust, and one runs on donations and never receives your mail.
 
 ## Which free unsubscribe tools sell your data?
 
@@ -108,7 +109,7 @@ Paying removes the structural reason to mine your inbox, though it is not automa
 
 The two paid models differ in what they pull the company toward. A recurring subscription funds a business that needs you to stay, which nudges it toward retaining your account and your data to justify each renewal. A one-off payment books its revenue once, so nothing about your inbox after checkout moves the company's numbers.
 
-Email Unsubscriber sits at the one-off end and pushes it further with architecture. The scan runs in your browser, your email content never reaches our servers, and we keep no refresh tokens, so access expires with your session in about an hour. You pay [once for full access](/#pricing) instead of subscribing. To be exact about our own guard rails, we run product analytics on how the app is used, with cookie consent. We never read, analyze, or monetize the content of your mail.
+Email Unsubscriber takes a third route. It is free for everyone and funded by optional one-time donations, so nothing about your inbox moves our revenue. The architecture backs that up. The scan runs in your browser, your email content never reaches our servers, and we keep no refresh tokens, so access expires with your session in about an hour. We never receive your mail, so there is nothing to sell. You can read how we are funded on our [pricing page](/#pricing). To be exact about our own guard rails, we run product analytics on how the app is used, with cookie consent. We never read, analyze, or monetize the content of your mail.
 
 ## How do I judge a free unsubscribe tool before I connect it?
 
@@ -118,7 +119,7 @@ Find the sentence in the privacy policy that explains how the tool stays in busi
 2. **Check where it reads your mail.** On-device scanning, inside your browser, means the company never receives your content. Cloud scanning means it does, and its business model now matters to you.
 3. **Check whether access ends.** A tool that keeps working after you close the tab is holding a standing key to your inbox. One that loses access when your session ends cannot reach your mail next week.
 
-Those three answers, not the sticker price, tell you whether a free tool is safe. Our guide on [whether email unsubscribe apps are safe](/blog/are-email-unsubscribe-apps-safe) walks through the exact OAuth scopes and consent-screen wording to check for any specific app. If you want the cleanup without the free-tier trade-offs, you can [connect your inbox and watch it work](https://app.email-unsubscriber.com).
+Those three answers, not the sticker price, tell you whether a free tool is safe. Our guide on [whether email unsubscribe apps are safe](/blog/are-email-unsubscribe-apps-safe) walks through the exact OAuth scopes and consent-screen wording to check for any specific app. If you want a free cleanup that never sends your mail to a server, you can [connect your inbox and watch it work](https://app.email-unsubscriber.com).
 
 ## The bottom line
 

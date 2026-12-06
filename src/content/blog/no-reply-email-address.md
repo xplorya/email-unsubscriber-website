@@ -1,7 +1,7 @@
 ---
 title: "What is a no-reply email address (and why you can't reply)"
 date: "2026-07-06"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "A no-reply email address sends automated mail but ignores your replies. Here is why you can't reply, why companies use it, and how to opt out anyway."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -133,4 +133,4 @@ Doing this across years of no-reply senders is the slow part. If you want to com
 
 A no-reply email address is a one-way street the sender built on purpose. Replying to it does nothing, because the mailbox on the other end either does not exist or nobody reads it. That does not leave you stuck. Every legitimate sender has to keep an unsubscribe route open, so use the link at the top or bottom of the message to opt out, look past the From line to the company's real support channel when you need to talk to someone, and block the sender if they will not take the hint.
 
-Clearing years of noreply@ senders by hand is the tedious version. [Email Unsubscriber](/) does the same job in an afternoon, and you [pay once](/#pricing) with nothing to cancel.
+Clearing years of noreply@ senders by hand is the tedious version. [Email Unsubscriber](/) does the same job in an afternoon, and it is [free](/#pricing), funded by optional donations, with nothing to cancel.

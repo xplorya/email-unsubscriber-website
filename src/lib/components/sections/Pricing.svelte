@@ -7,7 +7,6 @@
   import { buildAppUrl } from '$lib/utilities/app-url'
   import { captureEvent } from '$lib/utilities/posthog'
   import { icons } from '$lib/icons'
-  import StepConnector from '$lib/components/StepConnector.svelte'
 
   // `h1` on the standalone /pricing route, `h2` as a homepage section.
   let { headingTag = 'h2' }: { headingTag?: 'h1' | 'h2' } = $props()
@@ -18,47 +17,22 @@
 
   const headingClass = 'text-3xl sm:text-4xl font-bold text-center text-(--color-text)'
 
-  const referralSteps = [
-    {
-      number: 1,
-      title: 'Share',
-      description: 'Share your unique referral link with friends and family',
-      icon: icons.share
-    },
-    {
-      number: 2,
-      title: 'Friends Join',
-      description: 'When they sign up using your link, they get a discount on their purchase',
-      icon: icons.userPlus
-    },
-    {
-      number: 3,
-      title: 'You Earn',
-      description: 'You receive discount coupons as rewards when your referrals pay - everyone wins',
-      icon: icons.wallet
-    }
-  ] as const
-
   const ourPricingProposition = [
     {
-    statement: 'No commitment:',
-    explanation: 'You owe us nothing extra.'
+      statement: 'No paywall:',
+      explanation: 'Every feature is free for everyone.'
+    },
+    {
+      statement: 'No limits:',
+      explanation: 'Scan and unsubscribe as much as you like.'
     },
     {
       statement: 'No subscription:',
-      explanation: 'Nothing to cancel to stop paying.'
+      explanation: 'There is nothing to cancel.'
     },
     {
-      statement: 'No pay-as-you-go:',
-      explanation: 'You get unlimited access.'
-    },
-    {
-      statement: 'No tiers:',
-      explanation: 'You get Full Access to all features.'
-    },
-    {
-      statement: 'No caps to referrals and bonuses:',
-      explanation: 'The more you share, the more you get.'
+      statement: 'No data deals:',
+      explanation: 'Funded by optional donations, never by your inbox.'
     },
   ]
 
@@ -153,10 +127,10 @@
             {PRICE.display}
           </p>
           <p class="mt-2 text-lg font-medium text-(--color-accent-text)">
-            One-Off Payment
+            Every feature, for everyone
           </p>
           <p class="mt-4 text-(--color-text-secondary)">
-            One price. Full Access for {PRICE.accessDays} days. Unlimited usage. No strings attached.
+            Unlimited scans and unsubscribes. If it saves you time, you can chip in with a one-time donation from the app.
           </p>
 
           <a
@@ -185,31 +159,5 @@
       </div>
     </div>
 
-    <div id="pricing-referral" class="mt-32 border-t border-(--color-border) pt-6">
-      <p class="text-sm italic text-(--color-text-secondary)">
-        We also have a Referral Program
-      </p>
-      <div class="pt-4">
-        <div class="flex flex-col md:flex-row items-center justify-center gap-2 md:gap-0">
-          {#each referralSteps as step, i (step.number)}
-            <div class="group card-elevated p-4 sm:p-6 rounded-xl border border-(--color-border) bg-(--color-bg-secondary-solid) flex flex-col items-center text-center w-full max-w-xs md:max-w-70 lg:max-w-sm">
-              <div class="relative">
-                <div class="icon-glow w-12 h-12 rounded-full border-2 border-(--color-accent-border) bg-(--color-accent-light) flex items-center justify-center">
-                  <span class="icon-hover-scale w-6  h-6 text-(--color-accent-text) [&>svg]:w-full [&>svg]:h-full">{@html step.icon}</span>
-                </div>
-                <span class="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-(--color-accent) text-white text-xs font-bold flex items-center justify-center">
-                  {step.number}
-                </span>
-              </div>
-              <p class="mt-3 font-semibold text-(--color-text)">{step.title}</p>
-              <p class="mt-1 text-sm text-(--color-text-secondary)">{step.description}</p>
-            </div>
-            {#if i < referralSteps.length - 1}
-              <StepConnector class="shrink-0 my-1 md:mx-4 lg:mx-8" />
-            {/if}
-          {/each}
-        </div>
-      </div>
-    </div>
   </div>
 </section>

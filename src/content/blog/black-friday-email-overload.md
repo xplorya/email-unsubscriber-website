@@ -1,6 +1,7 @@
 ---
 title: "Black Friday email overload: why brands blast you (and how to survive it)"
 date: "2026-06-16"
+updated: "2026-12-06"
 excerpt: "Your inbox floods around Black Friday and Prime Day. Here is how much email volume really jumps, why brands front-load these windows, and how to survive it."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -109,4 +110,4 @@ The catch is that unsubscribing is a one-time subtraction while subscribing is c
 
 The seasonal spike is the one time of year even the disciplined senders blast you, so the mail you opted into and the mail you forgot about all arrive at once. Ignoring it does nothing, and marking it as spam punishes senders you might still want. The move that works is the one it always is: unsubscribe from what you no longer want, before the wave rather than during it.
 
-[Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inbox in your browser, lists every subscription sender in one place, and sends a real one-click unsubscribe where the sender supports it. Your email content never reaches a server, and you [pay once](/#pricing) instead of subscribing. Run a pass in October and the Black Friday flood arrives a lot quieter. Run another before Prime Day and it stays that way.
+[Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook inbox in your browser, lists every subscription sender in one place, and sends a real one-click unsubscribe where the sender supports it. Your email content never reaches a server, and it is [free](/#pricing), funded by optional donations instead of a subscription. Run a pass in October and the Black Friday flood arrives a lot quieter. Run another before Prime Day and it stays that way.

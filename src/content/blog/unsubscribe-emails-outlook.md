@@ -1,6 +1,7 @@
 ---
 title: "How to unsubscribe from emails in Outlook (2026)"
 date: "2026-05-30"
+updated: "2026-12-06"
 excerpt: "Outlook has no single button that unsubscribes from everything. The real routes across new Outlook, classic desktop, web, and mobile, why Sweep and Block don't opt you out, and where unsubscribe add-ins fit."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -149,7 +150,7 @@ The category has earned its skepticism. In 2019 the FTC settled with Unroll.me a
 
 Full-service cloud tools such as Clean Email or Leave Me Alone do more than unsubscribe. They add auto-rules, digests, and automatic deletion, and for that breadth they need broad read/write access and a recurring subscription. If you want a whole mailbox suite, that is a fair trade. If you only want to unsubscribe, it is more access than the job requires.
 
-That gap is what Email Unsubscriber was built for. The scan runs in your browser, so your email content never reaches our servers. The access is read-only, there are no refresh tokens, and the session dies in about an hour instead of lingering. It flags senders who keep emailing after you opt out, keeps a log of every unsubscribe, and costs a single one-off payment rather than a monthly fee. It connects personal Microsoft accounts (Outlook.com, Hotmail, Live) and Gmail; it does not support work or school Microsoft accounts. You do not have to take that on faith: the architecture is documented on our [security page](/security), and the auth service is open source. When you are ready, you can [run a scan](https://app.email-unsubscriber.com) and review every sender at once.
+That gap is what Email Unsubscriber was built for. The scan runs in your browser, so your email content never reaches our servers. The access is read-only, there are no refresh tokens, and the session dies in about an hour instead of lingering. It flags senders who keep emailing after you opt out, keeps a log of every unsubscribe, and is free for everyone, funded by optional donations rather than a monthly fee. It connects personal Microsoft accounts (Outlook.com, Hotmail, Live) and Gmail; it does not support work or school Microsoft accounts. You do not have to take that on faith: the architecture is documented on our [security page](/security), and the auth service is open source. When you are ready, you can [run a scan](https://app.email-unsubscriber.com) and review every sender at once.
 
 ## Which Outlook method should you use?
 
@@ -163,7 +164,7 @@ It depends on how many senders you are clearing, whether you also use Gmail, and
 | Block sender | No, routes to Junk | No | No | None | Free |
 | Outlook unsubscribe add-in | Yes | Yes, inside Outlook | No, Outlook only | Reads your mailbox, varies by version | Free or paid |
 | Cloud unsubscribe suite | Yes | Yes | Often | Full read/write, persistent | Subscription |
-| Email Unsubscriber | Yes | Yes | Outlook + Gmail | Read-only, browser-only, ~1h session | One-off, see [pricing](/#pricing) |
+| Email Unsubscriber | Yes | Yes | Outlook + Gmail | Read-only, browser-only, ~1h session | Free, donation-funded, see [pricing](/#pricing) |
 
 Bottom line: for a light cleanup, the built-in Unsubscribe prompt and the Subscriptions panel do the job and cost nothing. Use Block for spammers who will not stop. Skip Sweep if your goal is to actually leave a list. For years of buildup across a large inbox, or if you want to catch senders who keep mailing after you leave, a browser-based app that reviews everything at once saves the repetitive clicking without asking for standing access to your mail.
 

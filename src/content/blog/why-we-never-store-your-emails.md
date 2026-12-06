@@ -1,6 +1,7 @@
 ---
 title: "Why we never store your emails: an architecture walkthrough"
 date: "2026-06-15"
+updated: "2026-12-06"
 excerpt: "A plain-language walkthrough of how our privacy-first unsubscribe tool scans your inbox in the browser, keeps no refresh token, and never sees your email."
 author: "Email Unsubscriber Team"
 categories: ["Behind the Scenes"]
@@ -114,6 +115,6 @@ Run any one of these and you will see the same thing: the mail stays with you. T
 
 ## So you really keep nothing?
 
-We keep nothing from your email. We are not a zero-analytics company, though, and pretending otherwise would undercut the point of this post. We run product analytics with PostHog to see how the app itself is used, and only after you accept cookies. What we never do is read, analyze, or monetize the content of your email, because our servers never receive it in the first place. The [one-off payment](/#pricing) is part of the same logic: you pay once, so we have no retention target to chase and no reason to hoard data you never handed us.
+We keep nothing from your email. We are not a zero-analytics company, though, and pretending otherwise would undercut the point of this post. We run product analytics with PostHog to see how the app itself is used, and only after you accept cookies. What we never do is read, analyze, or monetize the content of your email, because our servers never receive it in the first place. How we are funded follows the same logic. The app is [free](/#pricing) and funded by optional donations, so we have no retention target to chase and no reason to hoard data you never handed us.
 
 If the architecture is the proof, the last step is to watch it work. Connect Gmail or a personal Microsoft account at [app.email-unsubscriber.com](https://app.email-unsubscriber.com), run a scan, and see your inbox stay exactly where it is. And if you are still weighing the whole category, [are email unsubscribe apps safe?](/blog/are-email-unsubscribe-apps-safe) lays out the questions worth asking before you connect any of them.

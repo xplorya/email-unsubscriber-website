@@ -39,14 +39,13 @@ export const COMPETITOR_PRICING_AS_OF_LABEL = formatAsOf(COMPETITOR_PRICING_AS_O
 export const US: ComparisonEntry = {
   name: 'Email Unsubscriber',
   privacy: 'On your device in full isolation',
-  pricing: PRICE.displayWithPeriod,
+  pricing: `${PRICE.display}, donations optional`,
   pricingSource: '/pricing',
   dataAccess: 'Read-only, <a href="/privacy#how-it-works" target="_blank" rel="noopener noreferrer" class="underline hover:text-(--color-accent)">browser-contained</a>',
   features: 'Unwanted emails detection<br>' +
     'Real unsubscribing assistance<br>' +
     'Filtering and cleanup assistance<br>' +
     'Unsubscribe Violation Detection<br>' +
-    'Coupons & discounts<br>' +
     'Audit Log',
   persistentAccess: 'No, refresh tokens not utilized by design'
 }

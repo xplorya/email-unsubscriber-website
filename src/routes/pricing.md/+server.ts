@@ -5,15 +5,15 @@ export const prerender = true
 export function GET() {
   const body = `# Email Unsubscriber — Pricing
 
-Email Unsubscriber is a privacy-first email unsubscribe tool for Gmail and personal Microsoft/Outlook accounts. It has one paid tier and no subscription.
+Email Unsubscriber is a privacy-first email unsubscribe tool for Gmail and personal Microsoft/Outlook accounts. It is free, with no paywall and no subscription.
 
-## Full Access
+## Price
 
 - **Price:** ${PRICE.display} (${PRICE.amount} ${PRICE.currency})
-- **Billing:** one-off payment. Not a subscription — nothing recurs and there is nothing to cancel.
-- **Access period:** ${PRICE.accessDays} days from purchase.
-- **Tiers:** none. One price, one level of access.
-- **Usage limits:** none. Unlimited scans and unlimited unsubscribes for the ${PRICE.accessDays} days.
+- **Billing:** none. Not a subscription — nothing recurs and there is nothing to cancel.
+- **Tiers:** none. Everyone gets every feature.
+- **Usage limits:** none. Unlimited scans and unlimited unsubscribes.
+- **Funding:** optional one-time donations, offered once in the app after you have unsubscribed from 10 senders. A donation unlocks nothing extra. The product is never funded by user data.
 
 ### What is included
 
@@ -21,15 +21,10 @@ Email Unsubscriber is a privacy-first email unsubscribe tool for Gmail and perso
 - RFC 8058 one-click unsubscribes, plus assisted unsubscribing for senders without one-click support.
 - Unsubscribe violation detection ("Still Emailing") for senders that keep mailing after you unsubscribe.
 - An audit log of every unsubscribe action you take.
-- Referral program: earn discount coupons when people who sign up through your referral link pay.
-
-### What happens after ${PRICE.accessDays} days
-
-Paid access ends. You are not charged again and no subscription continues in the background.
 
 ### Access and permissions
 
-Paying does not grant Email Unsubscriber access to your mailbox. The scan runs in your browser under read-only OAuth scopes, the email access token is never sent to our backend, and no refresh tokens are used — access expires with your session.
+Donating does not grant Email Unsubscriber access to your mailbox. The scan runs in your browser under read-only OAuth scopes, the email access token is never sent to our backend, and no refresh tokens are used — access expires with your session.
 
 Work and school Microsoft accounts are not supported. Personal Microsoft accounts and Gmail only.
 

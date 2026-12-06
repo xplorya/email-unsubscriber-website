@@ -1,7 +1,7 @@
 ---
 title: "Are email unsubscribe apps safe? What inbox access really means"
 date: "2026-05-22"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Some unsubscribe apps are safe, some sell your data. Learn what OAuth scopes, refresh tokens, and cloud processing mean so you can vet any app before you connect it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -140,12 +140,12 @@ Fair is fair, so here are our own answers to the five questions, and one thing c
 - **Scope:** read-only. We request read access, never send or delete permissions. We cannot email as you or erase anything.
 - **Persistent access:** none by design. We do not use refresh tokens. Your session dies with your provider's access token in about an hour, and there is no standing key to reopen later.
 - **Processing location:** your browser. The scan runs on your device, your email content never reaches our servers, and the email access token itself is never sent to or through our backend. You do not have to take our word for it. The service that performs the token exchange is published at [github.com/micro-solutions-llc/email-unsubscriber-open-oauth](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth), so you can read how the token is isolated, and the rest of the architecture is laid out on our [security page](/security).
-- **Money:** a one-off payment, not a data business. You pay [once for full access](/#pricing), so we have no reason to touch your mail beyond helping you clean it. To be precise about our own guard rails, we do run product analytics on how the app is used, with cookie consent. We never read, analyze, or monetize the content of your emails.
+- **Money:** free, funded by optional donations, not a data business. Every feature is [free for everyone](/#pricing), and the scan runs in your browser, so we never receive your mail to sell. To be precise about our own guard rails, we do run product analytics on how the app is used, with cookie consent. We never read, analyze, or monetize the content of your emails.
 - **Verification:** independently reviewed. We cleared [Google's CASA Tier 2](/blog/casa-t2-validated) with an authorized assessor, and we run continuous static analysis and dependency scanning against the full OWASP ASVS catalog rather than the 73 CWEs Tier 2 requires. The current finding count is published on the [security page](/security) so you can check it against what we say here.
 
 Competitors beat us in one area: the full cloud tools do more. Because they hold your mail on their servers, they can offer standing filter rules, scheduled digests, automatic sorting, and inbox analytics that an in-browser tool with no persistent access simply cannot. If you want a mailbox-management suite, one of them may suit you better. We traded that breadth for an architecture where the privacy is structural, not a policy you have to trust.
 
-If read-only, on-device, pay-once is the trade you want, you can [connect your inbox and see it work](https://app.email-unsubscriber.com). And if your worry is less about apps and more about the unsubscribe links inside individual emails, our full guide on whether [it is safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) answers that separate question in depth.
+If read-only, on-device, and free is the trade you want, you can [connect your inbox and see it work](https://app.email-unsubscriber.com). And if your worry is less about apps and more about the unsubscribe links inside individual emails, our full guide on whether [it is safe to click unsubscribe](/blog/is-it-safe-to-click-unsubscribe) answers that separate question in depth.
 
 ## The takeaway
 

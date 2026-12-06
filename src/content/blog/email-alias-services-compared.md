@@ -1,6 +1,7 @@
 ---
 title: "Email alias services compared: Hide My Email, Firefox Relay, DuckDuckGo, SimpleLogin"
 date: "2026-06-25"
+updated: "2026-12-06"
 excerpt: "Apple Hide My Email, Firefox Relay, DuckDuckGo, and SimpleLogin compared on price, alias limits, reply support, tracker removal, and portability."
 author: "Email Unsubscriber Team"
 categories: ["Tools"]
@@ -106,7 +107,7 @@ That last part is the whole game for long-term control. When your aliases live o
 
 Every service here shares one limit: an alias hides who you are, not how much mail arrives. A message sent to a live alias forwards straight to your inbox and stacks up exactly like before. You keep getting it until you disable that alias or unsubscribe from the sender. Worse, none of these tools touches the senders already in your real inbox, the two hundred newsletters you signed up for years before you installed a mask.
 
-So aliases and unsubscribing do different jobs, and you need both. An alias guards the next signup, keeping your real address out of the [data-broker pipeline](/blog/how-data-brokers-get-your-email). Unsubscribing removes a sender that already has you, at the source, on every device and every alias at once. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender mailing you, and opts you out for real, whether you signed up with an alias or with your real address. The scan runs on your device, your email content never reaches our servers, and you [pay once](/#pricing) with nothing to cancel. If you only need cover for a single throwaway signup, a [burner email address](/blog/burner-email-address) or a free [plus-address in Gmail](/blog/plus-addressing-gmail) is lighter than a full alias account.
+So aliases and unsubscribing do different jobs, and you need both. An alias guards the next signup, keeping your real address out of the [data-broker pipeline](/blog/how-data-brokers-get-your-email). Unsubscribing removes a sender that already has you, at the source, on every device and every alias at once. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in the browser, lists every sender mailing you, and opts you out for real, whether you signed up with an alias or with your real address. The scan runs on your device, your email content never reaches our servers, and it is [free](/#pricing), funded by optional donations, with nothing to cancel. If you only need cover for a single throwaway signup, a [burner email address](/blog/burner-email-address) or a free [plus-address in Gmail](/blog/plus-addressing-gmail) is lighter than a full alias account.
 
 ## Which alias service should you pick?
 

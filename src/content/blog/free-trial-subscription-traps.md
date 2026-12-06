@@ -1,7 +1,7 @@
 ---
 title: "Free-trial subscription traps: how the email funnel charges you"
 date: "2026-06-26"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "A free trial becomes a recurring charge when the cancel path is buried. Here is how the email funnel springs the trap, and how to cancel and stop the mail."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -129,7 +129,7 @@ Cancelling the billing and stopping the emails are two different jobs on two dif
 
 This is the mix-up traps count on. Clicking "unsubscribe" in a trial email stops the mail but never touches your billing, and cancelling your plan never touches the mailing list. Do the cancellation first so the money is safe, then clean up the inbox. Unsubscribe from a marketing email you recognize, and if the sender ignores you or has no working link, [block the address in your email app](/blog/how-to-block-email-sender). For choosing between the two, our guide to [unsubscribe versus mark as spam](/blog/unsubscribe-vs-mark-as-spam) covers which button fits which sender. One caution: if the trial mail looks like outright junk from a name you do not recognize, clicking its unsubscribe link can [confirm your address is live and bring more spam](/blog/more-spam-after-unsubscribing), so mark it as spam instead.
 
-When years of these leftovers pile up, checking each one by hand is slow. [Email Unsubscriber](/) scans your Gmail or personal Outlook in your own browser, lists every subscription sender, and fires a real one-click unsubscribe wherever the sender supports the standard. Its "still emailing" filter flags the senders who keep mailing after you left, so you know which addresses to block. Your email content never reaches our servers, and you [run it on your own inbox](https://app.email-unsubscriber.com) and review the full list before you touch a thing. We charge [once, with nothing to cancel](/#pricing), which is the opposite of the model this whole article is about.
+When years of these leftovers pile up, checking each one by hand is slow. [Email Unsubscriber](/) scans your Gmail or personal Outlook in your own browser, lists every subscription sender, and fires a real one-click unsubscribe wherever the sender supports the standard. Its "still emailing" filter flags the senders who keep mailing after you left, so you know which addresses to block. Your email content never reaches our servers, and you [run it on your own inbox](https://app.email-unsubscriber.com) and review the full list before you touch a thing. It is [free, with nothing to cancel](/#pricing), which is the opposite of the model this whole article is about.
 
 ## The takeaway
 

@@ -1,7 +1,7 @@
 ---
 title: "The unsubscribe confirmation email scam"
 date: "2026-07-03"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "An unsolicited 'you've been unsubscribed' email is bait. Here's why the confirmation click is the trap, and what to do instead of clicking it."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -123,7 +123,7 @@ If you already clicked and only saw a page, close the tab and you are almost cer
 
 Shrink the real inbox so the fakes stand out. When your inbox is buried under hundreds of genuine newsletters and promos, a fraudulent "you've been unsubscribed" email blends into the noise, and blending in is exactly what it needs. A clean inbox does the opposite. An unexpected confirmation in a quiet inbox looks wrong immediately.
 
-Clearing the legitimate clutter by hand is slow, and every footer link you open is one more small gamble. A tool that reads each sender's unsubscribe headers and fires the safe one-click request wherever it is supported keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest so you know which ones only offer an old-style link. The scan runs on your device, so your email content never reaches our servers, and you [pay once](/#pricing) instead of renting the cleanup.
+Clearing the legitimate clutter by hand is slow, and every footer link you open is one more small gamble. A tool that reads each sender's unsubscribe headers and fires the safe one-click request wherever it is supported keeps you off landing pages entirely. Our [Email Unsubscriber app](https://app.email-unsubscriber.com) does this from inside your browser, dispatching genuine one-click unsubscribes where senders support them and flagging the rest so you know which ones only offer an old-style link. The scan runs on your device, so your email content never reaches our servers, and it is [free](/#pricing), funded by optional donations instead of a subscription.
 
 Handing your inbox to a cleanup tool deserves the same suspicion as the confirmation email, so check ours rather than trust it. The mailbox scopes are read-only, the email access token never travels to our backend, and we issue no refresh token, so the session expires in about an hour. Our [security page](/security) lists the ADA CASA Tier 2 validation and the FluidAttacks assessment, and the [auth service is open source](https://github.com/micro-solutions-llc/email-unsubscriber-open-oauth) if you would rather read the code.
 

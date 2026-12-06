@@ -11,7 +11,7 @@
 
   const pageTitle = 'Compare Unsubscribe App Alternatives 2026'
   const pageDescription =
-    'Unroll.me, Clean Email, Cleanfox and Leave Me Alone compared one at a time with a read-only, pay-once unsubscribe app that scans in your browser.'
+    'Unroll.me, Clean Email, Cleanfox and Leave Me Alone compared one at a time with a free, read-only unsubscribe app that scans in your browser.'
   const canonical = `${SITE_URL}/alternatives`
 
   // SSR-safe: searchParams is only read in the browser, so prerender gets the
@@ -39,9 +39,9 @@
     },
     {
       icon: icons.creditCard,
-      title: 'What you pay with',
+      title: 'What funds it',
       body:
-        'Free tools that hold your inbox usually pay for themselves with your inbox. A one-off payment removes that incentive.'
+        'Free tools that hold your inbox usually pay for themselves with your inbox. Email Unsubscriber is free too, but it is funded by optional donations and never receives your mail.'
     }
   ]
 

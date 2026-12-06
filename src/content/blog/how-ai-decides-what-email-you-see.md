@@ -1,6 +1,7 @@
 ---
 title: "How AI decides what email you see: Gmail's inbox gatekeepers"
 date: "2026-06-18"
+updated: "2026-12-06"
 excerpt: "Gmail's AI sorts every message into a category, an importance level, and a spam verdict before you see it. How it decides, and how to correct it."
 author: "Email Unsubscriber Team"
 categories: ["AI & I", "Your Inbox"]
@@ -129,6 +130,6 @@ Yes. The AI can only sort the mail that arrives, so the less unwanted mail you g
 
 Removing senders shrinks the pile the classifier works on. Gmail's built-in [Manage subscriptions panel](/blog/gmail-manage-subscriptions) handles this one sender at a time, and for a large backlog a dedicated tool clears it in one pass.
 
-That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does, and it does it without any AI of its own. There is no model reading your mail on our end. The app reads the standard `List-Unsubscribe` header that bulk senders attach to their messages, not the words inside them, and the scan runs in your browser. We never read, analyze, or monetize your email content. It lists every subscription sender, opts you out in a few clicks, and flags the ones who keep mailing after you leave, for a [one-off payment](/#pricing) with nothing to cancel.
+That is the job [Email Unsubscriber](https://app.email-unsubscriber.com) does, and it does it without any AI of its own. There is no model reading your mail on our end. The app reads the standard `List-Unsubscribe` header that bulk senders attach to their messages, not the words inside them, and the scan runs in your browser. We never read, analyze, or monetize your email content. It lists every subscription sender, opts you out in a few clicks, and flags the ones who keep mailing after you leave, for [free](/#pricing), funded by optional donations, with nothing to cancel.
 
 Gmail's gatekeepers are staying, and mostly they earn their keep. Knowing how they decide, and correcting them when they miss, keeps the important mail in front of you. Cutting the senders you never wanted gives the AI less to get wrong in the first place.

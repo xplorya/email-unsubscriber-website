@@ -1,6 +1,7 @@
 ---
 title: "New privacy laws in 2026: what changed for your data and inbox"
 date: "2026-06-22"
+updated: "2026-12-06"
 excerpt: "Three new state privacy laws took effect on January 1, 2026, bringing the total near 20 states. Here is what changed for your data rights and your marketing email."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -134,6 +135,6 @@ Pick the tools that match your state and your goal. The steps below move from ea
 3. **Exercise access and deletion rights** with companies that hold too much of your data. Look for a "Do Not Sell or Share My Personal Information" or "Your Privacy Choices" link in the footer.
 4. **Keep unsubscribing from senders you still hear from.** Privacy rights slow new lists; the unsubscribe link stops the ones already reaching you.
 
-That last step is where the pile-up lives, and doing it by hand across dozens of senders is the tedious part. The [Email Unsubscriber app](https://app.email-unsubscriber.com) scans your inbox in your browser, so your email content never leaves your device, lists every subscription sender, and dispatches one-click unsubscribes while logging each one with its date. It flags any sender still mailing you after you opted out, which is the exact record you would need if you ever report a violation. It is a [one-off payment](/#pricing), with nothing to cancel. We never read, analyze, or monetize your email content.
+That last step is where the pile-up lives, and doing it by hand across dozens of senders is the tedious part. The [Email Unsubscriber app](https://app.email-unsubscriber.com) scans your inbox in your browser, so your email content never leaves your device, lists every subscription sender, and dispatches one-click unsubscribes while logging each one with its date. It flags any sender still mailing you after you opted out, which is the exact record you would need if you ever report a violation. It is [free](/#pricing), funded by optional donations, with nothing to cancel. We never read, analyze, or monetize your email content.
 
 New privacy laws hand you the levers. Pulling them, and cleaning out the senders already in your inbox, is what turns the rights on paper into a quieter inbox.

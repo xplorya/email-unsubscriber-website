@@ -1,6 +1,7 @@
 ---
 title: "How to unsubscribe from emails on iPhone and Apple Mail"
 date: "2026-06-20"
+updated: "2026-12-06"
 excerpt: "Unsubscribe in Apple Mail by tapping the banner at the top of a promo email on your iPhone, or clear senders in bulk with iCloud Mail Cleanup."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -132,7 +133,7 @@ A few days of continued mail after a clean unsubscribe is normal, because the se
 
 The slower problem is scale. Doing this one message at a time is fine for a handful of senders, but years of subscriptions spread across an Apple Mail inbox, a Gmail account, and an Outlook account turn it into a scavenger hunt, with a different control hidden in each app. iCloud Mail Cleanup batches the iCloud side, and that is worth a first pass, but it stops at the iCloud boundary.
 
-For the Gmail and personal Microsoft accounts you read on your iPhone, [Email Unsubscriber](https://app.email-unsubscriber.com) reads the unsubscribe header for every sender in one pass and fires a genuine one-click opt-out wherever the sender supports it, flagging the ones that only offer an old-style link. It scans from inside your browser, so we never read, analyze, or monetize your email content, the access is read-only, and the session expires in about an hour with no lingering token. It connects to Gmail and personal Microsoft accounts, not iCloud Mail, and you [pay once](/#pricing) rather than subscribing.
+For the Gmail and personal Microsoft accounts you read on your iPhone, [Email Unsubscriber](https://app.email-unsubscriber.com) reads the unsubscribe header for every sender in one pass and fires a genuine one-click opt-out wherever the sender supports it, flagging the ones that only offer an old-style link. It scans from inside your browser, so we never read, analyze, or monetize your email content, the access is read-only, and the session expires in about an hour with no lingering token. It connects to Gmail and personal Microsoft accounts, not iCloud Mail, and it is [free](/#pricing), funded by optional donations rather than a subscription.
 
 ## The takeaway
 

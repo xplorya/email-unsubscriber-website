@@ -1,6 +1,7 @@
 ---
 title: "The newsletter boom: why your inbox has more newsletters than ever"
 date: "2026-06-15"
+updated: "2026-12-06"
 excerpt: "Your inbox is full of newsletters you actually signed up for. Here is what drove the newsletter boom, why these are harder to leave than promos, and how to prune them without guilt."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -105,4 +106,4 @@ The outcome is an inbox that reflects what you read now, not everything you were
 
 The newsletter boom is real and it is not slowing down, so your inbox will keep collecting opt-in mail faster than promos ever arrived. The senders are easier to acquire and harder to leave than the junk of a decade ago, which means the clutter now comes with a side of guilt. The answer is the same either way: keep the few you read, drop the rest, and do it on a schedule.
 
-Clearing years of half-remembered signups by hand is the slow way to start. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where the sender supports the one-click standard, without your email content ever reaching a server. You [pay once](/#pricing), clear the backlog in a sitting, then run a quick pass every month or two as new newsletters find their way in. Keep the writing you love. Let the rest go.
+Clearing years of half-remembered signups by hand is the slow way to start. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where the sender supports the one-click standard, without your email content ever reaching a server. It is [free](/#pricing): clear the backlog in a sitting, then run a quick pass every month or two as new newsletters find their way in. Keep the writing you love. Let the rest go.

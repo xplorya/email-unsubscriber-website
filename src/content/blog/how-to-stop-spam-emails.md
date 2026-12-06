@@ -1,7 +1,7 @@
 ---
 title: "How to stop spam emails on Gmail and Outlook"
 date: "2026-06-22"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Every way to cut spam in Gmail and Outlook: unsubscribe, mark as spam, block, filter, mask your address, and report. Match each tool to the right sender."
 author: "Email Unsubscriber Team"
 categories: ["Privacy & Safety"]
@@ -143,7 +143,7 @@ You do not need a whole weekend. Here is the order that clears the most mail in 
 4. **Minutes 11 to 13: Set two filters.** One to auto-file the marketing you tolerate, one to bin anything from an address you already reported.
 5. **Minutes 13 to 15: Set up an alias.** Create one masked alias and use it for your next three signups. That is prevention running from now on.
 
-Then note the date. Spam refills every inbox, so a five-minute pass every month or two keeps the count near zero, and with a [one-off cleanup](/#pricing) there is nothing to cancel once it is done.
+Then note the date. Spam refills every inbox, so a five-minute pass every month or two keeps the count near zero, and with a [free, donation-funded cleanup](/#pricing) there is nothing to cancel once it is done.
 
 ## The takeaway
 

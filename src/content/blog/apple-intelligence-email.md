@@ -1,7 +1,7 @@
 ---
 title: "Apple Intelligence and your email: summaries, Priority, and on-device privacy"
 date: "2026-06-24"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Apple Intelligence adds Priority messages, inbox summaries, and on-device processing to Apple Mail. Here is what each does, and how to switch it off."
 author: "Email Unsubscriber Team"
 categories: ["AI & I", "Privacy & Safety"]
@@ -132,6 +132,6 @@ The end state is a plain inbox: first-line previews, newest mail on top, no Prio
 
 No. Priority messages, summaries, and Categories all rearrange or describe the mail you already receive. None of them cut the volume. If forty newsletters land every morning, Apple sorts them into four tabs and writes forty little recaps of mail you never wanted. The pile is the same size; it is just better organized.
 
-The only thing that shrinks the pile is removing the senders, and that is a separate job. Apple Mail can unsubscribe you one sender at a time from the banner at the top of a message, which we walk through in [how to unsubscribe on iPhone and Apple Mail](/blog/unsubscribe-on-iphone-apple-mail). For a backlog spread across a Gmail and a personal Microsoft account, [Email Unsubscriber](https://app.email-unsubscriber.com) reads the standard `List-Unsubscribe` header every bulk sender attaches, lists who to leave, and opts you out in a few clicks. It has no AI in it, the scan runs in your browser, and we never read, analyze, or monetize your email content. You [pay once](/#pricing) with nothing to cancel.
+The only thing that shrinks the pile is removing the senders, and that is a separate job. Apple Mail can unsubscribe you one sender at a time from the banner at the top of a message, which we walk through in [how to unsubscribe on iPhone and Apple Mail](/blog/unsubscribe-on-iphone-apple-mail). For a backlog spread across a Gmail and a personal Microsoft account, [Email Unsubscriber](https://app.email-unsubscriber.com) reads the standard `List-Unsubscribe` header every bulk sender attaches, lists who to leave, and opts you out in a few clicks. It has no AI in it, the scan runs in your browser, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel.
 
 Apple Intelligence in Mail is a reader and an organizer sitting between you and your inbox, mostly on your device, occasionally wrong, and easy to switch off. Knowing what each piece does lets you keep the parts that help and drop the rest. Just remember that none of it makes the inbox smaller. That still takes cutting the senders.

@@ -1,7 +1,7 @@
 ---
 title: "How to stop political campaign texts and emails"
 date: "2026-06-30"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Political email escapes CAN-SPAM and many mass texts sidestep the TCPA, so opt-outs are voluntary. Here is the practical playbook that makes them stop."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -141,4 +141,4 @@ Two limits are worth knowing up front. The National Do Not Call Registry does no
 
 An inbox cleanup tool solves the email half of this problem and none of the SMS half, and the honest version of that boundary matters here. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every sender still mailing you, and fires the real one-click opt-out on any message that carries one, including a campaign email that chose to include the link. Its "Still Emailing" flag then tells you which senders ignored the request, so the committees that kept mailing stop being invisible.
 
-What it cannot do is override the law's gaps. No app forces a political sender that CAN-SPAM does not cover to honor an opt-out, and no app touches text messages at all. What it does well is clear the far larger flood of newsletters, promotions, and retail lists surrounding the campaign mail, and keep a dated record of who honored your request and who did not. The scan runs on your device, we never read or monetize your email content, and it is a [one-off payment](/#pricing) with nothing to cancel. For the campaign texts, your phone's STOP reply and the block button remain the tools that count.
+What it cannot do is override the law's gaps. No app forces a political sender that CAN-SPAM does not cover to honor an opt-out, and no app touches text messages at all. What it does well is clear the far larger flood of newsletters, promotions, and retail lists surrounding the campaign mail, and keep a dated record of who honored your request and who did not. The scan runs on your device, we never read or monetize your email content, and it is [free](/#pricing), funded by optional donations, with nothing to cancel. For the campaign texts, your phone's STOP reply and the block button remain the tools that count.

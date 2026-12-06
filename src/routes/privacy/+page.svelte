@@ -44,7 +44,7 @@
         <span class="inline-block w-5 h-5 [&>svg]:w-full [&>svg]:h-full">{@html icons.xMark}</span>
       </button>
     </div>
-    <p class="text-sm text-slate-500 mb-8">Last Updated: April 22, 2026</p>
+    <p class="text-sm text-slate-500 mb-8">Last Updated: December 6, 2026</p>
 
     <!-- Privacy-First Hero Section -->
     <div class="bg-teal-50 dark:bg-teal-900/20 border border-teal-200 dark:border-teal-800 rounded-lg p-4 mb-8">
@@ -126,7 +126,7 @@
         </li>
         <li class="flex items-start gap-2">
           <span class="inline-block w-5 h-5 text-teal-500 shrink-0 mt-0.5 [&>svg]:w-full [&>svg]:h-full">{@html icons.checkBold}</span>
-          <span><strong>Subscription Status:</strong> For paid users, we track payment status to provide full access to all features</span>
+          <span><strong>Donation and Payment Records:</strong> If you make a donation, or purchased access before the service became free, we record the payment amount, date, currency and status. The service is free for everyone, so this record does not affect what you can use</span>
         </li>
         <li class="flex items-start gap-2">
           <span class="inline-block w-5 h-5 text-teal-500 shrink-0 mt-0.5 [&>svg]:w-full [&>svg]:h-full">{@html icons.checkBold}</span>
@@ -151,7 +151,7 @@
       </p>
       <ul class="space-y-3 text-(--color-text-secondary)">
         <li>
-          <strong>Contract Performance (Art. 6(1)(b)):</strong> Processing your email address and account data to provide the email unsubscription service, process payments, and maintain your account.
+          <strong>Contract Performance (Art. 6(1)(b)):</strong> Processing your email address and account data to provide the email unsubscription service, process any donations or payments you choose to make, and maintain your account.
         </li>
         <li>
           <strong>Consent (Art. 6(1)(a)):</strong> Analytics cookies, session recording, and behavioral tracking, activated only when you explicitly consent via our cookie banner.
@@ -238,7 +238,7 @@
           <strong>Microsoft (OAuth & Outlook API):</strong> We use Microsoft's OAuth 2.0 for authentication. Your browser communicates directly with Microsoft's Graph API to read email data. <a href="https://privacy.microsoft.com/privacystatement" target="_blank" rel="noopener noreferrer" class="text-slate-600 dark:text-slate-400 underline hover:text-slate-800 dark:hover:text-slate-200">Microsoft's privacy statement</a> applies to data they process.
         </li>
         <li>
-          <strong>Stripe (Payment Processing):</strong> If you purchase access to our service, Stripe handles payment processing. We never see or store your full credit card information. Please note that after account deletion, your email address and payment details may still be retained by Stripe in accordance with their own data retention policies. We anonymize all payment records stored on our servers, but cannot force deletion of data held by Stripe. <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer" class="text-slate-600 dark:text-slate-400 underline hover:text-slate-800 dark:hover:text-slate-200">Stripe's privacy policy</a> applies to data they process.
+          <strong>Stripe (Payment Processing):</strong> If you make a donation, or purchased access before the service became free, Stripe handles payment processing. We never see or store your full credit card information. Please note that after account deletion, your email address and payment details may still be retained by Stripe in accordance with their own data retention policies. We anonymize all payment records stored on our servers, but cannot force deletion of data held by Stripe. <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer" class="text-slate-600 dark:text-slate-400 underline hover:text-slate-800 dark:hover:text-slate-200">Stripe's privacy policy</a> applies to data they process.
         </li>
         <li>
           <strong>Cloudflare (Hosting & CDN):</strong> Our service is hosted on Cloudflare. Cloudflare may collect standard server logs (IP addresses, request times) as part of their service. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener noreferrer" class="text-slate-600 dark:text-slate-400 underline hover:text-slate-800 dark:hover:text-slate-200">Cloudflare's privacy policy</a> applies to data they process.
@@ -575,7 +575,7 @@
         </li>
         <li class="flex items-start gap-2">
           <span class="inline-block w-5 h-5 text-teal-500 shrink-0 mt-0.5 [&>svg]:w-full [&>svg]:h-full">{@html icons.checkBold}</span>
-          <span><strong>Commercial information:</strong> payment amounts, transaction identifiers, and subscription/payment status.</span>
+          <span><strong>Commercial information:</strong> donation and payment amounts, transaction identifiers, and payment status.</span>
         </li>
         <li class="flex items-start gap-2">
           <span class="inline-block w-5 h-5 text-teal-500 shrink-0 mt-0.5 [&>svg]:w-full [&>svg]:h-full">{@html icons.checkBold}</span>
@@ -636,7 +636,7 @@
       </p>
       <ul class="space-y-3 text-(--color-text-secondary)">
         <li><strong>Identifiers (email address):</strong> collected directly from you via OAuth sign-in with your email provider. Used for authentication, account identification, transactional communication, and service provision. Shared with Google or Microsoft (your chosen identity provider for sign-in), Stripe (for payment receipt and customer matching), Cloudflare (CDN/edge processing of authentication requests), and PostHog (only if you have consented to analytics &mdash; as a hashed identifier for product analytics).</li>
-        <li><strong>Commercial information (payment data):</strong> collected from Stripe upon successful payment. Used to determine your subscription/payment status and provide paid features. Shared with Stripe (the source and processor of this data) and stored on our backend.</li>
+        <li><strong>Commercial information (payment data):</strong> collected from Stripe upon a successful donation or payment. Used to keep a record of your donations and earlier purchases and for tax and financial reporting; it does not affect access, because the service is free. Shared with Stripe (the source and processor of this data) and stored on our backend.</li>
         <li><strong>Internet/network activity (analytics, session recordings):</strong> collected from your browser/device when you interact with our service. Used for product analytics, debugging, and improving the user experience. Shared only with PostHog, and only if you have granted analytics consent through our cookie banner.</li>
         <li><strong>Inferences (usage statistics):</strong> derived internally from your interactions with the service. Used to inform product decisions and personalize your experience. Not shared with third parties.</li>
       </ul>

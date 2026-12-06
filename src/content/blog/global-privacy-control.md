@@ -1,6 +1,7 @@
 ---
 title: "Global Privacy Control: the browser setting that opts you out automatically"
 date: "2026-06-22"
+updated: "2026-12-06"
 excerpt: "Global Privacy Control is a browser signal that tells every site not to sell your data. Here's what it does, which browsers send it, and how to switch it on."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -126,4 +127,4 @@ No. GPC governs what websites do with your data, not what lands in your inbox. I
 
 Email opt-out runs on a separate track with its own rules, which vary by where you live. Those are the CAN-SPAM and GDPR-style regimes covered in [unsubscribe laws by country](/blog/unsubscribe-laws-by-country). GPC and email unsubscribing solve two different problems, and turning one on does nothing for the other.
 
-To clear the email flood you still have to leave each list. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every sender still mailing you, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is a [one-off payment](/#pricing), with nothing to cancel. Switch on GPC for the web, and clear your inbox separately. Together they cover both halves of the same instinct: keep your data yours.
+To clear the email flood you still have to leave each list. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your own browser, lists every sender still mailing you, and fires the real one-click opt-out where the sender supports it. The scan runs on your device, and we never read, analyze, or monetize your email content. It is [free](/#pricing), funded by optional donations, with nothing to cancel. Switch on GPC for the web, and clear your inbox separately. Together they cover both halves of the same instinct: keep your data yours.

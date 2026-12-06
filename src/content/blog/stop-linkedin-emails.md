@@ -1,7 +1,7 @@
 ---
 title: "How to stop LinkedIn emails (2026)"
 date: "2026-06-30"
-updated: "2026-08-05"
+updated: "2026-12-06"
 excerpt: "Stop LinkedIn notification emails at the source. Set the frequency of all email notifications to No email under Settings, Communications, Email."
 author: "Email Unsubscriber Team"
 categories: ["Guides"]
@@ -142,7 +142,7 @@ If a specific LinkedIn address keeps mailing you past all of that, treat it like
 
 LinkedIn is one sender among dozens. Fixing its settings quiets a loud voice, and then the retailer newsletters, the abandoned-cart nudges, and the SaaS product updates you forgot you signed up for are still there. That refill is the pattern behind [email subscription fatigue](/blog/email-subscription-fatigue): you clear the inbox, and it fills back up from senders you never audited in one place. Unsubscribing is only one lever, too; for the senders you cannot leave, our guide to [stopping spam emails in Gmail and Outlook](/blog/how-to-stop-spam-emails) covers marking as spam, blocking, filtering, and masked aliases in one place.
 
-Settings pages like LinkedIn's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. Rather than clearing them one sender at a time, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every subscription at once. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and you pay [once](/#pricing) rather than monthly. LinkedIn's own toggles are still the right fix for LinkedIn; the app is for everything without a settings page.
+Settings pages like LinkedIn's only exist for the handful of platforms big enough to build one. For the long tail of newsletters, you are back to unsubscribing one by one. Rather than clearing them one sender at a time, you can [mass unsubscribe in Gmail](/blog/mass-unsubscribe-gmail) or compare the [best unsubscribe apps](/blog/best-unsubscribe-app) that review every subscription at once. [Email Unsubscriber](https://app.email-unsubscriber.com) reviews every subscription sender in your Gmail or Outlook inbox in a single pass, so you decide about all of them at once instead of hunting through separate settings menus. The scan runs in your browser, your email content never reaches our servers, the access is read-only, and it is [free](/#pricing), funded by optional donations rather than a monthly fee. LinkedIn's own toggles are still the right fix for LinkedIn; the app is for everything without a settings page.
 
 ## The takeaway
 

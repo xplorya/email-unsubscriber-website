@@ -1,6 +1,7 @@
 ---
 title: "Email anxiety: the psychology of a stressful inbox"
 date: "2026-07-05"
+updated: "2026-12-06"
 excerpt: "Email anxiety is real and it runs on a mechanism. Here is the psychology behind a stressful inbox, and calm, practical ways to lower the load."
 author: "Email Unsubscriber Team"
 categories: ["Your Inbox"]
@@ -118,7 +119,7 @@ Do the first three and the inbox gets quieter to open within a week. Do all five
 
 Yes, because it removes open loops permanently instead of asking you to keep closing them. Deleting a newsletter clears one message and leaves you on the list, so the loop reopens next week and you make the same small decision again. Unsubscribing removes the sender, so the message never arrives and the loop never comes back. Each sender you leave is one fewer notification, one fewer unread badge, and one fewer decision every week.
 
-The catch is that doing it by hand for years of accumulated senders is the slow, tedious part, which is exactly the work most people avoid. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. You [pay once](/#pricing), cut the ambient pile in a sitting, and the inbox gets lighter to open. If the backlog is genuinely overwhelming, a one-time [email bankruptcy](/blog/email-bankruptcy) reset clears the deck first, and then a quiet inbox is something you maintain rather than chase.
+The catch is that doing it by hand for years of accumulated senders is the slow, tedious part, which is exactly the work most people avoid. [Email Unsubscriber](https://app.email-unsubscriber.com) scans your Gmail or Outlook in your browser, lists every subscription sender in one place, and sends real unsubscribe requests where senders support the one-click standard, without your email content ever reaching a server. It is [free](/#pricing): cut the ambient pile in a sitting, and the inbox gets lighter to open. If the backlog is genuinely overwhelming, a one-time [email bankruptcy](/blog/email-bankruptcy) reset clears the deck first, and then a quiet inbox is something you maintain rather than chase.
 
 ## The takeaway
 

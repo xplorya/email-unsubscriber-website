@@ -1,6 +1,7 @@
 ---
 title: "Email Unsubscriber is now CASA Tier 2 validated"
 date: "2026-04-17"
+updated: "2026-12-06"
 excerpt: "Email Unsubscriber cleared ADA's CASA Tier 2. The validation unlocks Gmail support and confirms what we built behind the scenes."
 author: "Email Unsubscriber Team"
 categories: ["News"]
@@ -60,7 +61,7 @@ TAC Security, Google's authorized assessment lab, ran the assessment. The audit 
 
 - **Independent proof of our security claims.** A third-party lab, authorized by ADA, reviewed our code and our operating practices. Outside validation now backs the word "secure" on our site.
 - **Validation of "No access to email data."** A recurring theme in the review: "Where does user data live and how do you protect it?" Our answer is short. We don't store users' email data because we never access it. The scanner runs in the user's browser. Our servers see nothing.
-- **Formal sign-off on what we built.** The assessment validates the architecture we picked from day one: read-only OAuth scopes, AES-256 encryption at rest, browser-side scanning, and one-off payments that remove the incentive to hoard data for retention metrics.
+- **Formal sign-off on what we built.** The assessment validates the architecture we picked from day one: read-only OAuth scopes, AES-256 encryption at rest, browser-side scanning, and a business model that never depends on your data.
 
 ## What this unlocks
 

@@ -1,6 +1,7 @@
 ---
 title: "Is requiring a login to unsubscribe even legal?"
 date: "2026-06-19"
+updated: "2026-12-06"
 excerpt: "A login wall on an unsubscribe page is legally suspect: CAN-SPAM bars extra steps beyond your email address, and GDPR says leaving must be as easy as joining."
 author: "Email Unsubscriber Team"
 categories: ["Your Rights"]
@@ -126,4 +127,4 @@ Expected outcome: you are off the list within a click or two through your own em
 
 Doing this once is a nuisance. Doing it across the hundred senders buried in a personal inbox is the tedious part, especially when a third of them front the exit with a login you would rather not touch. That is the job the [Email Unsubscriber app](https://app.email-unsubscriber.com) is built for. It scans your inbox in your browser, reads each sender's `List-Unsubscribe` header, and dispatches the one-click POST unsubscribe where the sender supports it, which needs no login and no password. The senders that only offer a sign-in wall get surfaced too, so you can decide whether to chase them or just block them.
 
-Your email content never reaches our servers, the access is read-only, and we never read, analyze, or monetize your email content. Every action lands in an audit log with its date, and any sender still mailing you after you opted out gets a "Still Emailing" flag, which is the exact timeline a complaint to the FTC or a DPA rests on. It is a [one-off payment](/#pricing), with nothing to cancel. No login wall required to escape a login wall.
+Your email content never reaches our servers, the access is read-only, and we never read, analyze, or monetize your email content. Every action lands in an audit log with its date, and any sender still mailing you after you opted out gets a "Still Emailing" flag, which is the exact timeline a complaint to the FTC or a DPA rests on. It is [free](/#pricing), funded by optional donations, with nothing to cancel. No login wall required to escape a login wall.

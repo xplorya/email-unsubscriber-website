@@ -16,7 +16,7 @@
 
   const pageTitle = 'Email Unsubscriber - Privacy First Inbox Cleanup'
   const pageDescription =
-    'Scan Gmail or Outlook in one go, find every subscription, unsubscribe in clicks. Pay once. Privacy-first.'
+    'Scan Gmail or Outlook in one go, find every subscription, unsubscribe in clicks. Free and privacy-first.'
   const canonical = SITE_URL
 
   const softwareApplicationJsonLd = JSON.stringify({
