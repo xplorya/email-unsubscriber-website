@@ -52,5 +52,5 @@ export const SOCIAL_LINKS = {
 export const ANNOUNCEMENT: { id: string; text: string; detail?: string } | null = {
   id: 'now-free-2026-12',
   text: 'Email Unsubscriber is now FREE',
-  detail: 'No paywall. Scan and unsubscribe as much as you like.'
+  detail: 'Scan and unsubscribe as much as you like.'
 }

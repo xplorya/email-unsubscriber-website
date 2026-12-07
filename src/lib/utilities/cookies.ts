@@ -3,8 +3,11 @@ const MAX_AGE_SECONDS = 34560000 // ~400 days
 function getCookieDomain(): string {
   if (typeof location === 'undefined') return ''
   const host = location.hostname
-  if (host === 'localhost' || host === '127.0.0.1') return ''
-  return '.email-unsubscriber.com'
+  // Share the cookie across the production subdomains only. On any other host
+  // (localhost, a LAN address, a preview URL) the browser refuses a cookie for
+  // a foreign domain, so use a host-only cookie there.
+  const isProductionHost = host === 'email-unsubscriber.com' || host.endsWith('.email-unsubscriber.com')
+  return isProductionHost ? '.email-unsubscriber.com' : ''
 }
 
 export function setCookie(name: string, value: string, maxAgeSec?: number): void {
